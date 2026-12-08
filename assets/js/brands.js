@@ -153,3 +153,4 @@ function init(){
 }
 init();
 })(this);
+;(function(){var h=document.documentElement;h.setAttribute('data-ran',(h.getAttribute('data-ran')||'')+' brands')})();

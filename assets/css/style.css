@@ -103,3 +103,7 @@ footer.site a{color:#fff}footer.site p{max-width:55ch;margin:var(--sp-2) 0}
 .bd-brands{list-style:none;margin:var(--sp-3) 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:var(--sp-2)}@media(min-width:600px){.bd-brands{grid-template-columns:repeat(2,1fr)}}@media(min-width:900px){.bd-brands{grid-template-columns:repeat(3,1fr)}}
 .bcard{display:flex;gap:var(--sp-3);align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);padding:var(--sp-3)}.bt{display:flex;flex-direction:column;gap:2px;min-width:0}.bt span{font-size:var(--fs-xs);color:var(--text-2)}.bt a{font-size:var(--fs-xs);color:var(--link)}
 .sdeal{padding:var(--sp-4)}.sdeal h3{margin:0 0 var(--sp-2);font-size:var(--fs-md)}.smeta{margin:0;color:var(--text-2)}
+.diag{max-width:1200px;margin:0 auto;padding:0 var(--sp-4)}.diag p{margin:var(--sp-2) 0;padding:var(--sp-2) var(--sp-3);border:1px solid var(--deal);border-radius:var(--r-sm);background:var(--surface)}
+.diag .dg[data-for]{display:block}
+html[data-ran~="boot"] .dg[data-for="boot"],html[data-ran~="i18n"] .dg[data-for="i18n"],html[data-ran~="dealfilter"] .dg[data-for="dealfilter"],html[data-ran~="app"] .dg[data-for="app"],html[data-ran~="brands"] .dg[data-for="brands"]{display:none}
+.diag #diag-err[hidden]{display:none}

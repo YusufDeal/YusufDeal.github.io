@@ -1,1 +1,5 @@
 try{var t=localStorage.getItem('yd-theme');if(t)document.documentElement.dataset.theme=t;var l=localStorage.getItem('yd-lang');if(l){document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr'}}catch(e){}
+;(function(){var h=document.documentElement;h.setAttribute('data-ran',(h.getAttribute('data-ran')||'')+' boot');
+function show(t){try{var d=document.getElementById('diag-err');if(!d){var w=document.getElementById('diag');if(!w)return;d=document.createElement('p');d.id='diag-err';w.appendChild(d)}d.hidden=false;d.textContent=(d.textContent?d.textContent+' | ':'')+t}catch(e){}}
+window.addEventListener('error',function(e){var t=e.target;if(t&&(t.src||t.href)&&t!==window){show('Failed to load: '+(t.src||t.href))}else{show('Script error: '+(e.message||'?')+' ('+String(e.filename||'').split('/').pop()+':'+(e.lineno||0)+')')}},true);
+window.addEventListener('unhandledrejection',function(e){show('Promise error: '+String(e.reason&&e.reason.message||e.reason||'?'))});})();
