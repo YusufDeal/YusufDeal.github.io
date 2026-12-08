@@ -3,7 +3,7 @@
 Polite: one request per endpoint per run, descriptive User-Agent, no loops."""
 import os, sys, time, json, urllib.request, urllib.parse
 D = os.path.join(os.path.dirname(__file__), '..', 'data')
-UA = 'YusufDeal/0.1 (local build; contact: yusuffezzat.wedding3@gmail.com)'
+UA = 'YusufDeal/0.3 (+https://YusufDeal.github.io; open-source deals aggregator)'
 SOURCES = {
  'gamerpower-pc.json': 'https://www.gamerpower.com/api/giveaways?platform=pc&type=game&sort-by=popularity',
  'gamerpower-android.json': 'https://www.gamerpower.com/api/giveaways?platform=android&type=game',

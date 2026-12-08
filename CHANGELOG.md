@@ -11,3 +11,6 @@
 
 ## 0.2.1 (local)
 - SEO files (robots, sitemap, 404, .nojekyll), CSP, removed inline script/handler. docs/READINESS_REPORT.md.
+
+## 0.3.0
+- Hourly GitHub Action (.github/workflows/refresh.yml) runs engine/refresh.sh: fetch, normalize, commit only if data changed. No keys, stdlib only.

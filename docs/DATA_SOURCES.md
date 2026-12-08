@@ -16,3 +16,6 @@ Quality rules in `engine/normalize.py`:
 - Apple (applemarketingtools RSS top-paid + iTunes Lookup API): official Apple endpoints, no key. Limit about 20 calls/min, we batch lookups. Apple gives no price history, so a drop is reported only when our own price-history.json shows a higher earlier price. Until history builds up, no iOS deal appears (empty state is honest).
 - Deal RSS feeds (Slickdeals, mydealz, Dealabs, Chollometro): used only for headline candidates in data/candidates.json. Never shown on the site and never counted as verified. Titles and links only, with attribution.
 - Link check (engine/check_links.py): ok / broken / unverifiable. Cloudflare answers scripted checks with 403 on CheapShark and GamerPower redirect links, so those are "unverifiable", not broken. Only broken links are dropped.
+
+## Automatic refresh (v0.3.0)
+Hourly (minute 23 UTC) GitHub Action. One request per endpoint per run, descriptive User-Agent with the site URL. GamerPower: attribution kept on site. CheapShark: its redirect links are used. Epic's endpoint is undocumented and may change. Link checking is not run in CI (too many requests); it runs manually. A commit is made only when deals, price history or candidates changed.
