@@ -1,5 +1,5 @@
 try{var t=localStorage.getItem('yd-theme');document.documentElement.dataset.theme=t||'light';var l=localStorage.getItem('yd-lang');if(l){document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr'}}catch(e){}
 ;(function(){if(typeof document==='undefined')return;var h=document.documentElement;h.setAttribute('data-ran',(h.getAttribute('data-ran')||'')+' boot');
-function show(t){try{var d=document.getElementById('diag-err');if(!d){var w=document.getElementById('diag');if(!w)return;d=document.createElement('p');d.id='diag-err';w.appendChild(d)}d.hidden=false;d.textContent=(d.textContent?d.textContent+' | ':'')+t}catch(e){}}
-window.addEventListener('error',function(e){var t=e.target;if(t&&(t.src||t.href)&&t!==window){show('Failed to load: '+(t.src||t.href))}else{show('Script error: '+(e.message||'?')+' ('+String(e.filename||'').split('/').pop()+':'+(e.lineno||0)+')')}},true);
-window.addEventListener('unhandledrejection',function(e){show('Promise error: '+String(e.reason&&e.reason.message||e.reason||'?'))});})();
+/* Never show error text to visitors. A failed image is hidden (its alt text stays); real errors go to the console only. */
+window.addEventListener('error',function(e){var t=e.target;try{if(t&&t.tagName==='IMG'){t.style.visibility='hidden';return}if(window.console)console.warn('yd:',e.message||(t&&(t.src||t.href))||'error')}catch(x){}},true);
+window.addEventListener('unhandledrejection',function(e){try{if(window.console)console.warn('yd: promise',e.reason)}catch(x){}});})();

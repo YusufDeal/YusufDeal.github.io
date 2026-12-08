@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T13:30:08.420Z",
+ "run": "2026-12-08T13:57:43.555Z",
  "passed": 82,
  "total": 82,
  "results": [
@@ -231,7 +231,7 @@
   {
    "test": "REAL data loaded",
    "pass": true,
-   "detail": "959 deals"
+   "detail": "972 deals"
   },
   {
    "test": "REAL tab now: every result satisfies its rule",
@@ -241,7 +241,7 @@
   {
    "test": "REAL tab best: every result satisfies its rule",
    "pass": true,
-   "detail": "909 results"
+   "detail": "923 results"
   },
   {
    "test": "REAL tab android: every result satisfies its rule",
@@ -256,7 +256,7 @@
   {
    "test": "REAL tab pc: every result satisfies its rule",
    "pass": true,
-   "detail": "958 results"
+   "detail": "971 results"
   },
   {
    "test": "REAL tab mac: every result satisfies its rule",
@@ -266,7 +266,7 @@
   {
    "test": "REAL tab games: every result satisfies its rule",
    "pass": true,
-   "detail": "959 results"
+   "detail": "972 results"
   },
   {
    "test": "REAL tab ai: every result satisfies its rule",
@@ -286,12 +286,12 @@
   {
    "test": "REAL tab latest: every result satisfies its rule",
    "pass": true,
-   "detail": "959 results"
+   "detail": "972 results"
   },
   {
    "test": "REAL category games only",
    "pass": true,
-   "detail": "959"
+   "detail": "972"
   },
   {
    "test": "REAL os android only",
@@ -301,7 +301,7 @@
   {
    "test": "REAL os pc only",
    "pass": true,
-   "detail": "958"
+   "detail": "971"
   },
   {
    "test": "REAL country GLOBAL only",
@@ -311,7 +311,7 @@
   {
    "test": "REAL country US only",
    "pass": true,
-   "detail": "942"
+   "detail": "955"
   },
   {
    "test": "REAL store Fanatical only",
@@ -321,7 +321,7 @@
   {
    "test": "REAL store GOG only",
    "pass": true,
-   "detail": "193"
+   "detail": "194"
   },
   {
    "test": "REAL store GamerPower only",
@@ -336,7 +336,7 @@
   {
    "test": "REAL store GreenManGaming only",
    "pass": true,
-   "detail": "84"
+   "detail": "96"
   },
   {
    "test": "REAL store Steam only",
@@ -346,17 +346,17 @@
   {
    "test": "REAL discount 25%+",
    "pass": true,
-   "detail": "959"
+   "detail": "972"
   },
   {
    "test": "REAL discount 50%+",
    "pass": true,
-   "detail": "909"
+   "detail": "923"
   },
   {
    "test": "REAL discount 75%+",
    "pass": true,
-   "detail": "780"
+   "detail": "796"
   },
   {
    "test": "REAL discount 100%+",
