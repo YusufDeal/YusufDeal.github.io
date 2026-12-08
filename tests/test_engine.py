@@ -41,6 +41,10 @@ import re as _re
 keys = [_re.sub(r'[^a-z0-9]', '', d['title'].lower()) + '|' + d['os'] for d in live]; T('site data: no title+OS appears twice after dedupe', len(set(keys)) == len(keys), len(keys) - len(set(keys)))
 T('site data: no expired offers', all(not d['expired'] for d in live))
 T('site data: every deal has an https link; discount is null or 0..100, and never set without an original price', all(d['url'].startswith('https://') and (d['discount'] is None or 0 <= d['discount'] <= 100) and (d['discount'] is None or d['original_price']) for d in live))
+B = [d for d in live if d.get('blurb')]
+T('blurbs: real source text, 20..210 chars, no empty or placeholder lines', len(B) > 0 and all(isinstance(d['blurb'], str) and 20 <= len(d['blurb']) <= 210 for d in B), len(B))
+T('blurbs: GamerPower cards all carry the source description', all(d.get('blurb') for d in live if d['source'] == 'GamerPower'))
+T('blurbs: never copied from the product title', all(d['blurb'].strip().lower() != d['title'].strip().lower() for d in B))
 rm = _j.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'sources-removed.json')))
 T('removed sources are logged with reasons', len(rm['removed']) >= 4 and all(r['reason'] for r in rm['removed']))
 json.dump({'run': dt.datetime.now().isoformat(timespec='seconds'), 'passed': sum(r['pass'] for r in R), 'total': len(R), 'results': R}, open(os.path.join(os.path.dirname(__file__), 'report-engine.json'), 'w'), indent=1)

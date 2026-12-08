@@ -52,6 +52,7 @@ function card(d){
   var e=d.ends?ts(d.ends):null;if(e&&e-Date.now()<2*DAY&&e>Date.now())bg.appendChild(el('span','badge b-end',T.end));
   im.appendChild(bg);c.appendChild(im);
   var b=el('div','body');b.appendChild(el('h3',null,d.title));
+  if(d.blurb){var bl=el('p','blurb',d.blurb);bl.lang='en';bl.dir='ltr';b.appendChild(bl)}
   var m=el('div','meta');m.appendChild(el('span',null,d.developer||T.dev));m.appendChild(el('span',null,d.platforms||T.osn[d.os]));
   m.appendChild(el('span',null,T.cn[d.country]||d.country));b.appendChild(m);
   var p=el('div','price');p.appendChild(el('span','now',d.current_price==null?T.priceNa:(d.current_price===0?T.free:money(d.current_price,d.currency))));

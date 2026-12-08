@@ -1,7 +1,7 @@
 {
- "run": "2026-12-08T20:58:08",
- "passed": 18,
- "total": 18,
+ "run": "2026-12-08T21:01:48",
+ "passed": 21,
+ "total": 21,
  "results": [
   {
    "test": "first sight of a paid app is not a deal",
@@ -85,6 +85,21 @@
   },
   {
    "test": "site data: every deal has an https link; discount is null or 0..100, and never set without an original price",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "blurbs: real source text, 20..210 chars, no empty or placeholder lines",
+   "pass": true,
+   "detail": "219"
+  },
+  {
+   "test": "blurbs: GamerPower cards all carry the source description",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "blurbs: never copied from the product title",
    "pass": true,
    "detail": ""
   },

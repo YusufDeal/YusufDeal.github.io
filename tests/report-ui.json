@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T17:58:47.012Z",
+ "run": "2026-12-08T18:03:28.957Z",
  "browser": "Chrome/157.0.8103.78",
  "passed": 640,
  "total": 640,
@@ -228,7 +228,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=android: applied in 1.6 ms (<150)",
+   "test": "filter os=android: applied in 2.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -288,7 +288,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=mac: applied in 1.9 ms (<150)",
+   "test": "filter os=mac: applied in 2.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -318,7 +318,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=pc: applied in 6.0 ms (<150)",
+   "test": "filter os=pc: applied in 5.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -348,7 +348,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=web: applied in 1.8 ms (<150)",
+   "test": "filter os=web: applied in 1.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -378,7 +378,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=ai: applied in 1.6 ms (<150)",
+   "test": "filter cat=ai: applied in 1.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -408,7 +408,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=devices: applied in 2.0 ms (<150)",
+   "test": "filter cat=devices: applied in 2.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -438,7 +438,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=games: applied in 5.1 ms (<150)",
+   "test": "filter cat=games: applied in 6.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -468,7 +468,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=saas: applied in 6.4 ms (<150)",
+   "test": "filter cat=saas: applied in 2.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -498,7 +498,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=software: applied in 1.3 ms (<150)",
+   "test": "filter cat=software: applied in 1.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -528,7 +528,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=GLOBAL: applied in 6.8 ms (<150)",
+   "test": "filter country=GLOBAL: applied in 3.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -558,7 +558,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=US: applied in 5.8 ms (<150)",
+   "test": "filter country=US: applied in 7.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -588,7 +588,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=AWS: applied in 2.1 ms (<150)",
+   "test": "filter store=AWS: applied in 2.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -618,7 +618,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Apple: applied in 1.9 ms (<150)",
+   "test": "filter store=Apple: applied in 2.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -648,7 +648,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Epic Games: applied in 1.1 ms (<150)",
+   "test": "filter store=Epic Games: applied in 1.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -678,7 +678,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Fanatical: applied in 4.2 ms (<150)",
+   "test": "filter store=Fanatical: applied in 5.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -708,7 +708,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=GOG: applied in 5.0 ms (<150)",
+   "test": "filter store=GOG: applied in 3.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -738,7 +738,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=GamerPower: applied in 2.2 ms (<150)",
+   "test": "filter store=GamerPower: applied in 1.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -768,7 +768,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Gamesplanet: applied in 3.5 ms (<150)",
+   "test": "filter store=Gamesplanet: applied in 3.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -798,7 +798,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=GitHub: applied in 1.2 ms (<150)",
+   "test": "filter store=GitHub: applied in 3.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -828,7 +828,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Google Cloud: applied in 1.0 ms (<150)",
+   "test": "filter store=Google Cloud: applied in 1.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -858,7 +858,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=GreenManGaming: applied in 8.1 ms (<150)",
+   "test": "filter store=GreenManGaming: applied in 4.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -888,7 +888,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=IBM Cloud: applied in 1.5 ms (<150)",
+   "test": "filter store=IBM Cloud: applied in 1.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -918,7 +918,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Microsoft: applied in 1.7 ms (<150)",
+   "test": "filter store=Microsoft: applied in 1.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -948,7 +948,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Microsoft Azure: applied in 1.3 ms (<150)",
+   "test": "filter store=Microsoft Azure: applied in 2.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -978,7 +978,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Spotify: applied in 1.9 ms (<150)",
+   "test": "filter store=Spotify: applied in 1.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1008,7 +1008,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Steam: applied in 5.0 ms (<150)",
+   "test": "filter store=Steam: applied in 7.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1038,7 +1038,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=itch.io: applied in 2.0 ms (<150)",
+   "test": "filter store=itch.io: applied in 2.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1068,7 +1068,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=25: applied in 4.7 ms (<150)",
+   "test": "filter disc=25: applied in 13.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1098,7 +1098,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=50: applied in 6.8 ms (<150)",
+   "test": "filter disc=50: applied in 5.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1128,7 +1128,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=75: applied in 8.2 ms (<150)",
+   "test": "filter disc=75: applied in 4.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1158,7 +1158,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=100: applied in 2.2 ms (<150)",
+   "test": "filter disc=100: applied in 2.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1188,7 +1188,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter rate=3: applied in 6.7 ms (<150)",
+   "test": "filter rate=3: applied in 5.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1218,7 +1218,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter rate=4: applied in 6.1 ms (<150)",
+   "test": "filter rate=4: applied in 4.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1248,7 +1248,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter rate=4.5: applied in 5.7 ms (<150)",
+   "test": "filter rate=4.5: applied in 4.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1278,7 +1278,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=5: applied in 13.3 ms (<150)",
+   "test": "filter pmax=5: applied in 5.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1308,7 +1308,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=15: applied in 8.7 ms (<150)",
+   "test": "filter pmax=15: applied in 8.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1338,7 +1338,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=30: applied in 4.7 ms (<150)",
+   "test": "filter pmax=30: applied in 5.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1368,7 +1368,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=60: applied in 8.9 ms (<150)",
+   "test": "filter pmax=60: applied in 6.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1398,7 +1398,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter endsin=3: applied in 1.8 ms (<150)",
+   "test": "filter endsin=3: applied in 3.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1428,7 +1428,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter endsin=7: applied in 2.1 ms (<150)",
+   "test": "filter endsin=7: applied in 1.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1458,7 +1458,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter endsin=30: applied in 2.7 ms (<150)",
+   "test": "filter endsin=30: applied in 3.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1488,7 +1488,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter currency=USD: applied in 5.9 ms (<150)",
+   "test": "filter currency=USD: applied in 14.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2100,7 +2100,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=android: applied in 2.3 ms (<150)",
+   "test": "filter os=android: applied in 1.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2130,7 +2130,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=ios: applied in 2.0 ms (<150)",
+   "test": "filter os=ios: applied in 3.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2160,7 +2160,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=mac: applied in 2.1 ms (<150)",
+   "test": "filter os=mac: applied in 2.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2190,7 +2190,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=pc: applied in 5.9 ms (<150)",
+   "test": "filter os=pc: applied in 12.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2220,7 +2220,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=web: applied in 1.7 ms (<150)",
+   "test": "filter os=web: applied in 1.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2250,7 +2250,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=ai: applied in 2.2 ms (<150)",
+   "test": "filter cat=ai: applied in 3.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2280,7 +2280,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=devices: applied in 2.4 ms (<150)",
+   "test": "filter cat=devices: applied in 2.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2310,7 +2310,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=games: applied in 5.6 ms (<150)",
+   "test": "filter cat=games: applied in 5.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2340,7 +2340,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=saas: applied in 7.0 ms (<150)",
+   "test": "filter cat=saas: applied in 2.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2370,7 +2370,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=software: applied in 1.3 ms (<150)",
+   "test": "filter cat=software: applied in 1.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2400,7 +2400,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=GLOBAL: applied in 9.9 ms (<150)",
+   "test": "filter country=GLOBAL: applied in 8.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2430,7 +2430,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=US: applied in 6.7 ms (<150)",
+   "test": "filter country=US: applied in 5.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2460,7 +2460,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=AWS: applied in 2.3 ms (<150)",
+   "test": "filter store=AWS: applied in 2.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2490,7 +2490,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Apple: applied in 2.5 ms (<150)",
+   "test": "filter store=Apple: applied in 2.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2520,7 +2520,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Epic Games: applied in 1.5 ms (<150)",
+   "test": "filter store=Epic Games: applied in 2.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2550,7 +2550,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Fanatical: applied in 8.5 ms (<150)",
+   "test": "filter store=Fanatical: applied in 4.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2580,7 +2580,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GOG: applied in 3.1 ms (<150)",
+   "test": "filter store=GOG: applied in 7.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2610,7 +2610,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GamerPower: applied in 1.6 ms (<150)",
+   "test": "filter store=GamerPower: applied in 2.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2640,7 +2640,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Gamesplanet: applied in 3.2 ms (<150)",
+   "test": "filter store=Gamesplanet: applied in 3.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2670,7 +2670,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GitHub: applied in 1.4 ms (<150)",
+   "test": "filter store=GitHub: applied in 3.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2700,7 +2700,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Google Cloud: applied in 2.6 ms (<150)",
+   "test": "filter store=Google Cloud: applied in 1.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2730,7 +2730,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GreenManGaming: applied in 6.1 ms (<150)",
+   "test": "filter store=GreenManGaming: applied in 3.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2760,7 +2760,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=IBM Cloud: applied in 1.0 ms (<150)",
+   "test": "filter store=IBM Cloud: applied in 1.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2820,7 +2820,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Microsoft Azure: applied in 1.3 ms (<150)",
+   "test": "filter store=Microsoft Azure: applied in 1.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2850,7 +2850,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Spotify: applied in 1.6 ms (<150)",
+   "test": "filter store=Spotify: applied in 1.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2880,7 +2880,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Steam: applied in 3.2 ms (<150)",
+   "test": "filter store=Steam: applied in 3.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2910,7 +2910,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=itch.io: applied in 1.8 ms (<150)",
+   "test": "filter store=itch.io: applied in 2.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2940,7 +2940,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=25: applied in 5.2 ms (<150)",
+   "test": "filter disc=25: applied in 6.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2970,7 +2970,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=50: applied in 10.8 ms (<150)",
+   "test": "filter disc=50: applied in 7.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3000,7 +3000,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=75: applied in 6.5 ms (<150)",
+   "test": "filter disc=75: applied in 6.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3030,7 +3030,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=100: applied in 2.0 ms (<150)",
+   "test": "filter disc=100: applied in 5.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3060,7 +3060,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter rate=3: applied in 7.1 ms (<150)",
+   "test": "filter rate=3: applied in 5.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3090,7 +3090,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter rate=4: applied in 5.0 ms (<150)",
+   "test": "filter rate=4: applied in 3.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3120,7 +3120,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter rate=4.5: applied in 5.0 ms (<150)",
+   "test": "filter rate=4.5: applied in 9.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3150,7 +3150,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=5: applied in 8.4 ms (<150)",
+   "test": "filter pmax=5: applied in 4.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3180,7 +3180,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=15: applied in 6.9 ms (<150)",
+   "test": "filter pmax=15: applied in 7.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3210,7 +3210,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=30: applied in 7.4 ms (<150)",
+   "test": "filter pmax=30: applied in 4.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3240,7 +3240,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=60: applied in 7.0 ms (<150)",
+   "test": "filter pmax=60: applied in 9.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3270,7 +3270,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter endsin=3: applied in 2.0 ms (<150)",
+   "test": "filter endsin=3: applied in 2.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3330,7 +3330,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter endsin=30: applied in 10.1 ms (<150)",
+   "test": "filter endsin=30: applied in 5.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3360,7 +3360,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter currency=USD: applied in 5.2 ms (<150)",
+   "test": "filter currency=USD: applied in 6.7 ms (<150)",
    "pass": true,
    "detail": ""
   },

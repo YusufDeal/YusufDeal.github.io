@@ -3,8 +3,9 @@
 Each source is an adapter returning a list of unified deal dicts. Add a source = add one function to ADAPTERS."""
 import json, sys, os, re, time, hashlib
 sys.path.insert(0, os.path.dirname(__file__))
-import sources_extra
+import sources_extra, descriptions
 from datetime import datetime, timezone
+DESC_STEAM = descriptions.steam_cache()
 D = os.path.join(os.path.dirname(__file__), '..', 'data')
 NOW = datetime.now(timezone.utc)
 def load(n):
@@ -33,7 +34,7 @@ def gamerpower(fname):
             kind='free_claim', original_price=money(g.get('worth')), current_price=0.0, currency='USD', discount=100 if money(g.get('worth')) else None,
             rating=None, downloads=None, popularity=g.get('users'), published=iso(g.get('published_date')),
             ends=iso(g['end_date']) if g.get('end_date') not in (None, 'N/A') else None,
-            url=g.get('open_giveaway_url'), country='GLOBAL', verified='source-reported',
+            url=g.get('open_giveaway_url'), country='GLOBAL', verified='source-reported', blurb=descriptions.clean(g.get('description')),
             note='Free claim reported by GamerPower; confirm on the store page before relying on it.'))
     return out
 
@@ -47,11 +48,12 @@ def cheapshark():
         lab = CS_STORE.get(str(d.get('storeID')), 'Store %s' % d.get('storeID')); st(lab, 'raw')
         if d.get('isOnSale') != '1': continue
         sale, norm = float(d['salePrice']), float(d['normalPrice'])
+        steam_info = descriptions.entry(DESC_STEAM, d.get('steamAppID'))
         if norm <= 0: continue
         pct = round((1 - sale / norm) * 100)
         if sale > 0 and (pct < MIN_DISCOUNT or norm < MIN_ORIGINAL): st(lab, 'below_threshold'); continue
         store = CS_STORE.get(str(d.get('storeID')), 'Store %s' % d.get('storeID'))
-        out.append(dict(source='CheapShark', store=store, source_url='https://www.cheapshark.com', title=d['title'], developer=None,
+        out.append(dict(source='CheapShark', store=store, source_url='https://www.cheapshark.com', title=d['title'],
             image=d.get('thumb'), os='pc', platforms='PC (%s)' % store, category='games',
             kind='free_claim' if sale == 0 else 'discount', original_price=norm, current_price=sale, currency='USD', discount=pct,
             rating=int(d['steamRatingPercent']) / 20 if d.get('steamRatingPercent') not in (None, '0') else None,
@@ -59,6 +61,7 @@ def cheapshark():
             downloads=None, popularity=int(d.get('steamRatingCount') or 0),
             published=datetime.fromtimestamp(int(d['lastChange']), timezone.utc).isoformat() if d.get('lastChange') else None,
             ends=None, url='https://www.cheapshark.com/redirect?dealID=' + d['dealID'], country='US', verified='source-reported',
+            blurb=steam_info[0], developer=steam_info[1] or None,
             note='Price in USD via CheapShark (%s); other countries can differ.' % store))
     return out
 

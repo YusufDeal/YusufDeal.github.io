@@ -2,6 +2,8 @@
 """Network step. Fetches raw public data (no keys) into data/. Run before normalize.py.
 Polite: one request per endpoint per run, descriptive User-Agent, no loops."""
 import os, sys, time, json, urllib.request, urllib.parse
+sys.path.insert(0, os.path.dirname(__file__))
+import descriptions
 D = os.path.join(os.path.dirname(__file__), '..', 'data')
 UA = 'YusufDeal/0.3 (+https://YusufDeal.github.io; open-source deals aggregator)'
 SOURCES = {
@@ -42,6 +44,8 @@ def main():
         except Exception as e: status[name] = 'FAILED: %s' % e   # keep the previous file if any
         time.sleep(0.5)
     cheapshark_multi(status)
+    try: descriptions.steam_blurbs(status)
+    except Exception as e: status['desc-steam.json'] = 'FAILED: %s' % e
     # Apple official lookup for the charted ids (price, developer, rating, icon)
     try:
         ids = [a['id'] for a in json.load(open(os.path.join(D, 'apple-top-paid.json')))['feed']['results']]

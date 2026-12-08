@@ -1,6 +1,7 @@
 """Extra adapters: Apple iTunes (official, with local price history) and RSS discovery (candidates only)."""
 import json, os, re
 import xml.etree.ElementTree as ET
+import descriptions
 from datetime import datetime, timezone
 D = os.path.join(os.path.dirname(__file__), '..', 'data')
 def _load(n):
@@ -29,7 +30,7 @@ def itunes(history_path=None, lookup_path=None, now=None):
                 developer=r.get('sellerName'), image=r.get('artworkUrl512') or r.get('artworkUrl100'), os='ios', platforms='iPhone / iPad', category='software' if r.get('primaryGenreName') not in ('Games',) else 'games',
                 kind='free_claim' if price == 0 else 'discount', original_price=prev_max, current_price=float(price), currency=r.get('currency', 'USD'), discount=disc,
                 rating=round(r['averageUserRating'], 2) if r.get('averageUserRating') else None, rating_count=r.get('userRatingCount'), downloads=None,
-                popularity=r.get('userRatingCount'), published=started, ends=None, url=r.get('trackViewUrl', '').replace('?uo=4', ''), country='US', verified='official-api+own-history',
+                popularity=r.get('userRatingCount'), published=started, ends=None, url=r.get('trackViewUrl', '').replace('?uo=4', ''), country='US', verified='official-api+own-history', blurb=descriptions.clean(r.get('description')),
                 note='Price drop seen by comparing two official Apple API readings.'))
     json.dump(hist, open(hp, 'w'), indent=1)
     return out
@@ -64,7 +65,7 @@ def itch(path=None, now=None):
             kind='free_claim' if cur == 0 else 'discount', original_price=full, current_price=cur,
             currency=t('currency') or 'USD', discount=round((1 - cur / full) * 100),
             rating=None, downloads=None, popularity=None, published=pub, ends=ends,
-            url=link, country='GLOBAL', verified='source-reported',
+            url=link, country='GLOBAL', verified='source-reported', blurb=descriptions.clean(t('description')),
             note='Official itch.io sales feed; confirm the price on the game page.'))
     return out
 
