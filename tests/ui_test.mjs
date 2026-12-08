@@ -139,7 +139,7 @@ override={body:JSON.stringify({generated:new Date().toISOString(),count:6,deals:
 for(const [lab,w,h,m,lg] of [['desktop EN',1280,900,false,'en'],['mobile AR',390,844,true,'ar']]){override={delay:1500,pass:true};
  const P=await newPage(w,h,m,lg);await P.send('Page.navigate',{url:`http://localhost:${PORT}/index.html`});await sleep(700);
  const a=await P.ev_("(function(){var x=document.getElementById('loading');return {exists:!!x,vis:!!x&&!x.hidden&&x.getBoundingClientRect().height>0,txt:x?x.textContent:'',cards:document.querySelectorAll('#grid .card').length}})()");
- T('loading state visible while data is pending ('+lab+')',a.exists&&a.vis&&a.cards===0&&a.txt.length>5,JSON.stringify(a));
+ T('loading state visible while data is pending; only pre-rendered static cards present ('+lab+')',a.exists&&a.vis&&a.cards<=24&&a.txt.length>5,JSON.stringify(a));
  await sleep(2500);for(let i=0;i<30;i++){if(await P.ev_("document.querySelectorAll('#grid .card').length>0"))break;await sleep(200)}const b=await P.ev_("(function(){var x=document.getElementById('loading');return {hid:x.hidden||x.getBoundingClientRect().height===0,cards:document.querySelectorAll('#grid .card').length}})()");
  T('loading state hidden and cards shown after slow data arrives ('+lab+')',b.hid&&b.cards>0,JSON.stringify(b));P.close()}
 override={status:500,body:'oops'};

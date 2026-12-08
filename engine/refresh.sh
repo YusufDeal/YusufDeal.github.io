@@ -26,6 +26,7 @@ if [ -z "$changed" ]; then
 fi
 echo "changed: $changed"
 n=$(python3 -c "import json;print(json.load(open('data/deals.json'))['count'])")
-git add data
+python3 engine/prerender.py || echo "prerender failed (page still works via scripts)"
+git add data index.html
 git -c user.name="yusufdeal-bot" -c user.email="yusufdeal-bot@users.noreply.github.com" commit -q -m "data: refresh deals ($n deals) $(date -u +%Y-%m-%dT%H:%MZ)"
 if [ "${PUSH:-1}" = "1" ]; then git push -q; fi
