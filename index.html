@@ -61,6 +61,32 @@
  <div class="empty" id="empty" hidden><p id="emptymsg"></p><button type="button" class="resetbtn" id="emptyreset" hidden></button></div>
 <noscript><p class="loadmsg">يتطلب الموقع تفعيل JavaScript لعرض العروض. | This site needs JavaScript to show deals.</p></noscript>
 </main>
+<section class="bd wrap" id="bd" aria-labelledby="bd-h">
+ <h2 id="bd-h">عروض الشركات الرسمية | Official Brand Deals</h2>
+ <p class="bd-sub" id="bd-sub"></p>
+ <div class="stats bd-dash" id="bd-dash" aria-label="Brand tracking dashboard"></div>
+ <p class="bd-stale" id="bd-stale" hidden></p>
+ <nav class="tabs bd-tabs" id="bd-tabs" aria-label="Official deals views"></nav>
+ <form class="filters bd-filters" id="bd-form">
+  <input class="search" id="bd-q" type="search" autocomplete="off">
+  <select id="bd-brand" aria-label="Brand"></select>
+  <select id="bd-ptype" aria-label="Product type"></select>
+  <select id="bd-dtype" aria-label="Deal type"></select>
+  <select id="bd-disc" aria-label="Discount value"></select>
+  <select id="bd-region" aria-label="Region"></select>
+  <select id="bd-aud" aria-label="Audience"></select>
+  <select id="bd-status" aria-label="Deal status"></select>
+  <select id="bd-sort" aria-label="Sort"></select>
+  <button type="button" class="resetbtn" id="bd-reset" hidden></button>
+ </form>
+ <p class="count" id="bd-count" aria-live="polite"></p>
+ <p class="loadmsg" id="bd-loading" role="status">جارٍ تحميل العروض الرسمية… | Loading official deals…</p>
+ <p class="empty" id="bd-error" role="alert" hidden></p>
+ <div class="grid" id="bd-grid"></div>
+ <div class="empty" id="bd-empty" hidden><p id="bd-emptymsg"></p></div>
+ <div class="more" id="bd-more-wrap" hidden><button type="button" class="resetbtn" id="bd-more"></button></div>
+ <details class="bd-dir"><summary id="bd-dirsum">Brands we track | الشركات التي نتابعها</summary><ul class="bd-brands" id="bd-brands"></ul></details>
+</section>
 <section class="follow" id="follow" aria-labelledby="follow-h"><div class="wrap">
   <h2 id="follow-h">تابع يوسف عزت | Follow Yusuf Ezzat</h2>
   <p id="follow-p"></p>
@@ -94,5 +120,6 @@
 <script src="assets/js/i18n.js"></script>
 <script src="assets/js/dealfilter.js"></script>
 <script src="assets/js/app.js"></script>
+<script src="assets/js/brands.js"></script>
 </body>
 </html>

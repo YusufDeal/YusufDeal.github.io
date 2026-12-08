@@ -1,0 +1,1273 @@
+{
+ "run": "2026-12-08T11:14:48.064Z",
+ "passed": 211,
+ "total": 211,
+ "results": [
+  {
+   "group": "data integrity",
+   "test": "deals exist and come from at least 3 working official sources",
+   "pass": true,
+   "detail": "542 deals, 5 ok sources"
+  },
+  {
+   "group": "data integrity",
+   "test": "no duplicate deal ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "data integrity",
+   "test": "no duplicate (brand, product, url) triples",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "data integrity",
+   "test": "every deal link is https",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "data integrity",
+   "test": "every deal names its official source and a verification time",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "data integrity",
+   "test": "every deal belongs to a tracked brand",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "data integrity",
+   "test": "discount % only when both prices exist and the % matches them (+-1)",
+   "pass": true,
+   "detail": "12 discounts checked"
+  },
+  {
+   "group": "data integrity",
+   "test": "no invented prices: priced deals have currency",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "data integrity",
+   "test": "upcoming only with a documented start date",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "data integrity",
+   "test": "all 53 tracked entries present (user list incl. product lines)",
+   "pass": true,
+   "detail": "53"
+  },
+  {
+   "group": "data integrity",
+   "test": "all names requested by the user are present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "data integrity",
+   "test": "Android is classed as an ecosystem under Google, not an independent company",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "data integrity",
+   "test": "brands without a source have no deals (no fake deals)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "data integrity",
+   "test": "every source has a status of ok or FAILED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "default view = active deals only (expired excluded)",
+   "pass": true,
+   "detail": "541 vs 541"
+  },
+  {
+   "group": "filter logic",
+   "test": "brand filter correct for every brand with deals (10 brands)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "product type filter correct for all 10 types",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "deal type filter correct for all 6 types",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "discount filter 10%+",
+   "pass": true,
+   "detail": "12"
+  },
+  {
+   "group": "filter logic",
+   "test": "discount filter 20%+",
+   "pass": true,
+   "detail": "10"
+  },
+  {
+   "group": "filter logic",
+   "test": "discount filter 30%+",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "group": "filter logic",
+   "test": "discount filter 40%+",
+   "pass": true,
+   "detail": "6"
+  },
+  {
+   "group": "filter logic",
+   "test": "discount filter 50%+",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "group": "filter logic",
+   "test": "discount filter 70%+",
+   "pass": true,
+   "detail": "2"
+  },
+  {
+   "group": "filter logic",
+   "test": "fully free filter = current price 0",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "group": "filter logic",
+   "test": "region filter: US includes US-only and global offers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "region filter: Global shows only global offers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "region filter: Saudi Arabia shows global offers but never US-only ones",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "audience filter: Students",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "group": "filter logic",
+   "test": "audience filter: New Customers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "combined: Apple + Refurbished + Laptops",
+   "pass": true,
+   "detail": "55"
+  },
+  {
+   "group": "filter logic",
+   "test": "combined: Cloud Services + Free Trial + New Customers + Global",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "combined filters that cannot match return 0 (Steam + Refurbished)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "search by brand (apple) matches the independent expectation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "search with several words is AND (macbook pro)",
+   "pass": true,
+   "detail": "39"
+  },
+  {
+   "group": "filter logic",
+   "test": "search with no result returns 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "Technology tab keeps only tech product types (no Gaming/Subscriptions)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "sort: highest discount is non-increasing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "sort: brand A-Z is non-decreasing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "sort: ending soon puts dated offers first, ascending",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "fixture: expired excluded from active list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "fixture: ending soon status",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "fixture: upcoming only with documented start",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "fixture: expired status shows expired only",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "fixture: active list includes ending-soon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "fixture: 50%+ only the verified 60% deal",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "fixture: deal with unknown prices never passes a discount filter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "filter logic",
+   "test": "activeFilters lists only changed filters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "Official Brand Deals section is shown, after the main deals and before the follow section/footer",
+   "pass": true,
+   "detail": "Official Brand Deals"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "dashboard has 7 figures",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "brand directory lists all 53 brands",
+   "pass": true,
+   "detail": "53"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "two views: all official deals + Technology Deals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "every filter has a label and options (none empty)",
+   "pass": true,
+   "detail": "11,11,7,8,8,9,5,4"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "language direction correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "official deals render by default: count equals independent expected value",
+   "pass": true,
+   "detail": "541 (cards 36)"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "main deals (games/apps) still render alongside",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "loading text hidden after load",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: brand = Apple",
+   "pass": true,
+   "detail": "392 vs 392"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: brand = AWS",
+   "pass": true,
+   "detail": "132 vs 132"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: product type = Laptops",
+   "pass": true,
+   "detail": "55 vs 55"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: deal type = Free Trial",
+   "pass": true,
+   "detail": "86 vs 86"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: deal type = Student Discount",
+   "pass": true,
+   "detail": "3 vs 3"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: discount 20%+",
+   "pass": true,
+   "detail": "10 vs 10"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: fully free",
+   "pass": true,
+   "detail": "1 vs 1"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: region = United States",
+   "pass": true,
+   "detail": "541 vs 541"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: region = Egypt",
+   "pass": true,
+   "detail": "137 vs 137"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: audience = Students",
+   "pass": true,
+   "detail": "3 vs 3"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: status = Expired",
+   "pass": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: status = Upcoming",
+   "pass": true,
+   "detail": "1 vs 1"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser filter: status = Ending soon",
+   "pass": true,
+   "detail": "4 vs 4"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser combined: Apple + Refurbished + Tablets",
+   "pass": true,
+   "detail": "165 vs 165"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser combined: Cloud Services + Free Trial + New Customers",
+   "pass": true,
+   "detail": "71 vs 71"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "browser search: \"refurbished ipad\"",
+   "pass": true,
+   "detail": "165 vs 165"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "search with no result: empty message + reset button",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "clear filters restores the full active list and hides the reset button",
+   "pass": true,
+   "detail": "541"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "sort by highest discount puts the top verified discount first",
+   "pass": true,
+   "detail": "-100% vs -100%"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "sort by brand A-Z starts with the first brand name",
+   "pass": true,
+   "detail": "Apple"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "Technology Deals view: count equals independent expected",
+   "pass": true,
+   "detail": "529"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "every card link is https, opens in a new tab with noopener noreferrer and an accessible label",
+   "pass": true,
+   "detail": "36"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "brand directory links are https + new tab + noopener",
+   "pass": true,
+   "detail": "53"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "no horizontal overflow",
+   "pass": true,
+   "detail": "1265 vs 1280"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "keyboard: search field focusable; selects and buttons are native controls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "price blocks show a number or Free; none shown for unpriced deals",
+   "pass": true,
+   "detail": "{\"n\":36,\"bad\":0}"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "live language switch re-labels the section without reload",
+   "pass": true,
+   "detail": "عروض الشركات الرسمية|مسح الفلاتر|نشط"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "after language switch the deals are still shown",
+   "pass": true,
+   "detail": "541"
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "console clean (no errors/warnings)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 EN dark",
+   "test": "requests outside localhost are only deal images (no scripts/trackers/fonts/APIs)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "Official Brand Deals section is shown, after the main deals and before the follow section/footer",
+   "pass": true,
+   "detail": "عروض الشركات الرسمية"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "dashboard has 7 figures",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "brand directory lists all 53 brands",
+   "pass": true,
+   "detail": "53"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "two views: all official deals + Technology Deals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "every filter has a label and options (none empty)",
+   "pass": true,
+   "detail": "11,11,7,8,8,9,5,4"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "language direction correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "official deals render by default: count equals independent expected value",
+   "pass": true,
+   "detail": "541 (cards 36)"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "main deals (games/apps) still render alongside",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "loading text hidden after load",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: brand = Apple",
+   "pass": true,
+   "detail": "392 vs 392"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: brand = AWS",
+   "pass": true,
+   "detail": "132 vs 132"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: product type = Laptops",
+   "pass": true,
+   "detail": "55 vs 55"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: deal type = Free Trial",
+   "pass": true,
+   "detail": "86 vs 86"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: deal type = Student Discount",
+   "pass": true,
+   "detail": "3 vs 3"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: discount 20%+",
+   "pass": true,
+   "detail": "10 vs 10"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: fully free",
+   "pass": true,
+   "detail": "1 vs 1"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: region = United States",
+   "pass": true,
+   "detail": "541 vs 541"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: region = Egypt",
+   "pass": true,
+   "detail": "137 vs 137"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: audience = Students",
+   "pass": true,
+   "detail": "3 vs 3"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: status = Expired",
+   "pass": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: status = Upcoming",
+   "pass": true,
+   "detail": "1 vs 1"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser filter: status = Ending soon",
+   "pass": true,
+   "detail": "4 vs 4"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser combined: Apple + Refurbished + Tablets",
+   "pass": true,
+   "detail": "165 vs 165"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser combined: Cloud Services + Free Trial + New Customers",
+   "pass": true,
+   "detail": "71 vs 71"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "browser search: \"refurbished ipad\"",
+   "pass": true,
+   "detail": "165 vs 165"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "search with no result: empty message + reset button",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "clear filters restores the full active list and hides the reset button",
+   "pass": true,
+   "detail": "541"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "sort by highest discount puts the top verified discount first",
+   "pass": true,
+   "detail": "-100% vs -100%"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "sort by brand A-Z starts with the first brand name",
+   "pass": true,
+   "detail": "Apple"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "Technology Deals view: count equals independent expected",
+   "pass": true,
+   "detail": "529"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "every card link is https, opens in a new tab with noopener noreferrer and an accessible label",
+   "pass": true,
+   "detail": "36"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "brand directory links are https + new tab + noopener",
+   "pass": true,
+   "detail": "53"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "no horizontal overflow",
+   "pass": true,
+   "detail": "1265 vs 1280"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "keyboard: search field focusable; selects and buttons are native controls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "price blocks show a number or Free; none shown for unpriced deals",
+   "pass": true,
+   "detail": "{\"n\":36,\"bad\":0}"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "live language switch re-labels the section without reload",
+   "pass": true,
+   "detail": "Official Brand Deals|Clear filters|Active"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "after language switch the deals are still shown",
+   "pass": true,
+   "detail": "541"
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "console clean (no errors/warnings)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui desktop 1280 AR light",
+   "test": "requests outside localhost are only deal images (no scripts/trackers/fonts/APIs)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "Official Brand Deals section is shown, after the main deals and before the follow section/footer",
+   "pass": true,
+   "detail": "عروض الشركات الرسمية"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "dashboard has 7 figures",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "brand directory lists all 53 brands",
+   "pass": true,
+   "detail": "53"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "two views: all official deals + Technology Deals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "every filter has a label and options (none empty)",
+   "pass": true,
+   "detail": "11,11,7,8,8,9,5,4"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "language direction correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "official deals render by default: count equals independent expected value",
+   "pass": true,
+   "detail": "541 (cards 36)"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "main deals (games/apps) still render alongside",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "loading text hidden after load",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: brand = Apple",
+   "pass": true,
+   "detail": "392 vs 392"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: brand = AWS",
+   "pass": true,
+   "detail": "132 vs 132"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: product type = Laptops",
+   "pass": true,
+   "detail": "55 vs 55"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: deal type = Free Trial",
+   "pass": true,
+   "detail": "86 vs 86"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: deal type = Student Discount",
+   "pass": true,
+   "detail": "3 vs 3"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: discount 20%+",
+   "pass": true,
+   "detail": "10 vs 10"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: fully free",
+   "pass": true,
+   "detail": "1 vs 1"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: region = United States",
+   "pass": true,
+   "detail": "541 vs 541"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: region = Egypt",
+   "pass": true,
+   "detail": "137 vs 137"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: audience = Students",
+   "pass": true,
+   "detail": "3 vs 3"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: status = Expired",
+   "pass": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: status = Upcoming",
+   "pass": true,
+   "detail": "1 vs 1"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser filter: status = Ending soon",
+   "pass": true,
+   "detail": "4 vs 4"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser combined: Apple + Refurbished + Tablets",
+   "pass": true,
+   "detail": "165 vs 165"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser combined: Cloud Services + Free Trial + New Customers",
+   "pass": true,
+   "detail": "71 vs 71"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "browser search: \"refurbished ipad\"",
+   "pass": true,
+   "detail": "165 vs 165"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "search with no result: empty message + reset button",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "clear filters restores the full active list and hides the reset button",
+   "pass": true,
+   "detail": "541"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "sort by highest discount puts the top verified discount first",
+   "pass": true,
+   "detail": "-100% vs -100%"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "sort by brand A-Z starts with the first brand name",
+   "pass": true,
+   "detail": "Apple"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "Technology Deals view: count equals independent expected",
+   "pass": true,
+   "detail": "529"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "every card link is https, opens in a new tab with noopener noreferrer and an accessible label",
+   "pass": true,
+   "detail": "36"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "brand directory links are https + new tab + noopener",
+   "pass": true,
+   "detail": "53"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "no horizontal overflow",
+   "pass": true,
+   "detail": "390 vs 390"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "keyboard: search field focusable; selects and buttons are native controls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "price blocks show a number or Free; none shown for unpriced deals",
+   "pass": true,
+   "detail": "{\"n\":36,\"bad\":0}"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "live language switch re-labels the section without reload",
+   "pass": true,
+   "detail": "Official Brand Deals|Clear filters|Active"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "after language switch the deals are still shown",
+   "pass": true,
+   "detail": "541"
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "console clean (no errors/warnings)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 AR dark",
+   "test": "requests outside localhost are only deal images (no scripts/trackers/fonts/APIs)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "Official Brand Deals section is shown, after the main deals and before the follow section/footer",
+   "pass": true,
+   "detail": "Official Brand Deals"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "dashboard has 7 figures",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "brand directory lists all 53 brands",
+   "pass": true,
+   "detail": "53"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "two views: all official deals + Technology Deals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "every filter has a label and options (none empty)",
+   "pass": true,
+   "detail": "11,11,7,8,8,9,5,4"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "language direction correct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "official deals render by default: count equals independent expected value",
+   "pass": true,
+   "detail": "541 (cards 36)"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "main deals (games/apps) still render alongside",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "loading text hidden after load",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: brand = Apple",
+   "pass": true,
+   "detail": "392 vs 392"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: brand = AWS",
+   "pass": true,
+   "detail": "132 vs 132"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: product type = Laptops",
+   "pass": true,
+   "detail": "55 vs 55"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: deal type = Free Trial",
+   "pass": true,
+   "detail": "86 vs 86"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: deal type = Student Discount",
+   "pass": true,
+   "detail": "3 vs 3"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: discount 20%+",
+   "pass": true,
+   "detail": "10 vs 10"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: fully free",
+   "pass": true,
+   "detail": "1 vs 1"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: region = United States",
+   "pass": true,
+   "detail": "541 vs 541"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: region = Egypt",
+   "pass": true,
+   "detail": "137 vs 137"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: audience = Students",
+   "pass": true,
+   "detail": "3 vs 3"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: status = Expired",
+   "pass": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: status = Upcoming",
+   "pass": true,
+   "detail": "1 vs 1"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser filter: status = Ending soon",
+   "pass": true,
+   "detail": "4 vs 4"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser combined: Apple + Refurbished + Tablets",
+   "pass": true,
+   "detail": "165 vs 165"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser combined: Cloud Services + Free Trial + New Customers",
+   "pass": true,
+   "detail": "71 vs 71"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "browser search: \"refurbished ipad\"",
+   "pass": true,
+   "detail": "165 vs 165"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "search with no result: empty message + reset button",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "clear filters restores the full active list and hides the reset button",
+   "pass": true,
+   "detail": "541"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "sort by highest discount puts the top verified discount first",
+   "pass": true,
+   "detail": "-100% vs -100%"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "sort by brand A-Z starts with the first brand name",
+   "pass": true,
+   "detail": "Apple"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "Technology Deals view: count equals independent expected",
+   "pass": true,
+   "detail": "529"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "every card link is https, opens in a new tab with noopener noreferrer and an accessible label",
+   "pass": true,
+   "detail": "36"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "brand directory links are https + new tab + noopener",
+   "pass": true,
+   "detail": "53"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "no horizontal overflow",
+   "pass": true,
+   "detail": "390 vs 390"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "keyboard: search field focusable; selects and buttons are native controls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "price blocks show a number or Free; none shown for unpriced deals",
+   "pass": true,
+   "detail": "{\"n\":36,\"bad\":0}"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "live language switch re-labels the section without reload",
+   "pass": true,
+   "detail": "عروض الشركات الرسمية|مسح الفلاتر|نشط"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "after language switch the deals are still shown",
+   "pass": true,
+   "detail": "541"
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "console clean (no errors/warnings)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui mobile 390 EN light",
+   "test": "requests outside localhost are only deal images (no scripts/trackers/fonts/APIs)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui failure and loading",
+   "test": "brands.json fails (HTTP 500): clear error shown, loading hidden",
+   "pass": true,
+   "detail": "Could not load the official brand deals. The rest of the site is not affected. Try again later."
+  },
+  {
+   "group": "ui failure and loading",
+   "test": "brands.json fails: main games/apps deals still show",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "group": "ui failure and loading",
+   "test": "brands.json has a wrong shape: error message, no crash, main deals still show",
+   "pass": true,
+   "detail": "تعذر تحميل عروض الشركات الرسمية. باقي الموقع لا يتأثر. حاول لاحقًا."
+  },
+  {
+   "group": "ui failure and loading",
+   "test": "wrong shape: no uncaught exceptions",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui failure and loading",
+   "test": "loading state visible while brands.json is pending",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "ui failure and loading",
+   "test": "after slow data arrives: deals shown, loading hidden",
+   "pass": true,
+   "detail": "36"
+  },
+  {
+   "group": "live link check",
+   "test": "deal links checked: 156 of 542 distinct (all non-Apple links + 6 Apple); 154 ok, 2 blocked, 0 broken",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

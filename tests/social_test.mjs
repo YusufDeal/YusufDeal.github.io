@@ -36,7 +36,7 @@ for(const [lab,w,h,m,th] of [['desktop dark',1280,900,false,'dark'],['desktop li
  T('no horizontal overflow',d.sw<=d.iw+1,d.sw+' vs '+d.iw);
  // keyboard
  let reached=new Set();await P.e("document.activeElement&&document.activeElement.blur();window.scrollTo(0,0)");
- for(let i=0;i<80;i++){await P.s('Input.dispatchKeyEvent',{type:'keyDown',key:'Tab',code:'Tab',windowsVirtualKeyCode:9});await P.s('Input.dispatchKeyEvent',{type:'keyUp',key:'Tab',code:'Tab',windowsVirtualKeyCode:9});const k=await P.e("document.activeElement&&document.activeElement.dataset&&document.activeElement.dataset.social||''");if(k)reached.add(k)}
+ for(let i=0;i<500;i++){await P.s('Input.dispatchKeyEvent',{type:'keyDown',key:'Tab',code:'Tab',windowsVirtualKeyCode:9});await P.s('Input.dispatchKeyEvent',{type:'keyUp',key:'Tab',code:'Tab',windowsVirtualKeyCode:9});const k=await P.e("document.activeElement&&document.activeElement.dataset&&document.activeElement.dataset.social||''");if(k)reached.add(k)}
  T('keyboard Tab reaches all 7 accounts (and Linktree)',['facebook','instagram','tiktok','youtube','x','threads','snapchat'].every(k=>reached.has(k)),[...reached].join());
  // filters still work
  const f=await P.e(`(function(){var c=function(){return document.getElementById('count').dataset.total};document.querySelector('#tabs [data-tab=latest]').click();var a=c();var s=document.getElementById('store');s.value='GOG';s.dispatchEvent(new Event('change',{bubbles:true}));var b=c();document.getElementById('reset').click();var r=c();var q=document.getElementById('q');q.value='steam';q.dispatchEvent(new Event('input',{bubbles:true}));return [a,b,r]})()`);

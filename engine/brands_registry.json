@@ -1,0 +1,581 @@
+[
+ {
+  "id": "microsoft",
+  "name": "Microsoft",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.microsoft.com/en-us/store/b/sale",
+   "https://www.microsoft.com/en-us/store/b/shop"
+  ]
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.apple.com/shop/refurbished",
+   "https://www.apple.com/shop/buy-iphone",
+   "https://www.apple.com/"
+  ]
+ },
+ {
+  "id": "google",
+  "name": "Google",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://store.google.com/us/category/offers",
+   "https://store.google.com/"
+  ]
+ },
+ {
+  "id": "android",
+  "name": "Android",
+  "group": "A",
+  "kind": "ecosystem",
+  "parent": "google",
+  "candidates": [
+   "https://www.android.com/",
+   "https://www.android.com/phones/"
+  ]
+ },
+ {
+  "id": "samsung",
+  "name": "Samsung",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.samsung.com/us/offer/",
+   "https://www.samsung.com/"
+  ]
+ },
+ {
+  "id": "huawei",
+  "name": "Huawei",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://consumer.huawei.com/en/offer/",
+   "https://consumer.huawei.com/en/"
+  ]
+ },
+ {
+  "id": "xiaomi",
+  "name": "Xiaomi",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.mi.com/global/",
+   "https://www.mi.com/"
+  ]
+ },
+ {
+  "id": "lenovo",
+  "name": "Lenovo",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.lenovo.com/us/en/d/deals/",
+   "https://www.lenovo.com/"
+  ]
+ },
+ {
+  "id": "dell",
+  "name": "Dell",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.dell.com/en-us/shop/deals",
+   "https://www.dell.com/"
+  ]
+ },
+ {
+  "id": "hp",
+  "name": "HP",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.hp.com/us-en/shop/sitemap/deals",
+   "https://www.hp.com/us-en/home.html"
+  ]
+ },
+ {
+  "id": "asus",
+  "name": "ASUS",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.asus.com/us/deals/",
+   "https://www.asus.com/"
+  ]
+ },
+ {
+  "id": "acer",
+  "name": "Acer",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://store.acer.com/en-us/deals",
+   "https://www.acer.com/us-en"
+  ]
+ },
+ {
+  "id": "intel",
+  "name": "Intel",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.intel.com/content/www/us/en/products/sku-promotions.html",
+   "https://www.intel.com/"
+  ]
+ },
+ {
+  "id": "amd",
+  "name": "AMD",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.amd.com/en/where-to-buy/deals.html",
+   "https://www.amd.com/en.html"
+  ]
+ },
+ {
+  "id": "nvidia",
+  "name": "NVIDIA",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.nvidia.com/en-us/geforce/buy/",
+   "https://www.nvidia.com/"
+  ]
+ },
+ {
+  "id": "qualcomm",
+  "name": "Qualcomm",
+  "group": "A",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.qualcomm.com/"
+  ]
+ },
+ {
+  "id": "iphone",
+  "name": "Apple iPhone",
+  "group": "B",
+  "kind": "product_line",
+  "parent": "apple",
+  "candidates": [
+   "https://www.apple.com/shop/buy-iphone",
+   "https://www.apple.com/iphone/"
+  ]
+ },
+ {
+  "id": "galaxy",
+  "name": "Samsung Galaxy",
+  "group": "B",
+  "kind": "product_line",
+  "parent": "samsung",
+  "candidates": [
+   "https://www.samsung.com/us/smartphones/",
+   "https://www.samsung.com/us/mobile/"
+  ]
+ },
+ {
+  "id": "pixel",
+  "name": "Google Pixel",
+  "group": "B",
+  "kind": "product_line",
+  "parent": "google",
+  "candidates": [
+   "https://store.google.com/us/category/phones",
+   "https://store.google.com/"
+  ]
+ },
+ {
+  "id": "redmi",
+  "name": "Xiaomi Redmi",
+  "group": "B",
+  "kind": "product_line",
+  "parent": "xiaomi",
+  "candidates": [
+   "https://www.mi.com/global/product-list/redmi/",
+   "https://www.mi.com/global/"
+  ]
+ },
+ {
+  "id": "huawei-mate",
+  "name": "Huawei Mate / P Series",
+  "group": "B",
+  "kind": "product_line",
+  "parent": "huawei",
+  "candidates": [
+   "https://consumer.huawei.com/en/phones/",
+   "https://consumer.huawei.com/en/"
+  ]
+ },
+ {
+  "id": "oneplus",
+  "name": "OnePlus",
+  "group": "B",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.oneplus.com/us/deals",
+   "https://www.oneplus.com/us"
+  ]
+ },
+ {
+  "id": "motorola",
+  "name": "Motorola",
+  "group": "B",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.motorola.com/us/deals",
+   "https://www.motorola.com/us/en/homepage"
+  ]
+ },
+ {
+  "id": "nothing",
+  "name": "Nothing",
+  "group": "B",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://us.nothing.tech/"
+  ]
+ },
+ {
+  "id": "windows",
+  "name": "Microsoft Windows",
+  "group": "C",
+  "kind": "product_line",
+  "parent": "microsoft",
+  "candidates": [
+   "https://www.microsoft.com/en-us/windows",
+   "https://www.microsoft.com/windows"
+  ]
+ },
+ {
+  "id": "m365",
+  "name": "Microsoft 365",
+  "group": "C",
+  "kind": "product_line",
+  "parent": "microsoft",
+  "candidates": [
+   "https://www.microsoft.com/en-us/microsoft-365",
+   "https://www.microsoft.com/microsoft-365"
+  ]
+ },
+ {
+  "id": "copilot",
+  "name": "Microsoft Copilot",
+  "group": "C",
+  "kind": "product_line",
+  "parent": "microsoft",
+  "candidates": [
+   "https://copilot.microsoft.com/",
+   "https://www.microsoft.com/en-us/microsoft-copilot"
+  ]
+ },
+ {
+  "id": "workspace",
+  "name": "Google Workspace",
+  "group": "C",
+  "kind": "product_line",
+  "parent": "google",
+  "candidates": [
+   "https://workspace.google.com/pricing",
+   "https://workspace.google.com/"
+  ]
+ },
+ {
+  "id": "google-one",
+  "name": "Google One",
+  "group": "C",
+  "kind": "product_line",
+  "parent": "google",
+  "candidates": [
+   "https://one.google.com/about/plans",
+   "https://one.google.com/"
+  ]
+ },
+ {
+  "id": "icloud",
+  "name": "Apple iCloud",
+  "group": "C",
+  "kind": "product_line",
+  "parent": "apple",
+  "candidates": [
+   "https://www.apple.com/icloud/",
+   "https://support.apple.com/icloud"
+  ]
+ },
+ {
+  "id": "apple-services",
+  "name": "Apple Services",
+  "group": "C",
+  "kind": "product_line",
+  "parent": "apple",
+  "candidates": [
+   "https://www.apple.com/services/",
+   "https://www.apple.com/apple-one/"
+  ]
+ },
+ {
+  "id": "adobe",
+  "name": "Adobe Creative Cloud",
+  "group": "C",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.adobe.com/creativecloud/plans.html",
+   "https://www.adobe.com/offers/promojs.html",
+   "https://www.adobe.com/"
+  ]
+ },
+ {
+  "id": "autodesk",
+  "name": "Autodesk",
+  "group": "C",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.autodesk.com/campaigns/special-offers",
+   "https://www.autodesk.com/"
+  ]
+ },
+ {
+  "id": "canva",
+  "name": "Canva",
+  "group": "C",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.canva.com/pricing/",
+   "https://www.canva.com/"
+  ]
+ },
+ {
+  "id": "jetbrains",
+  "name": "JetBrains",
+  "group": "C",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.jetbrains.com/store/",
+   "https://www.jetbrains.com/"
+  ]
+ },
+ {
+  "id": "azure",
+  "name": "Microsoft Azure",
+  "group": "D",
+  "kind": "product_line",
+  "parent": "microsoft",
+  "candidates": [
+   "https://azure.microsoft.com/en-us/pricing/free-services/"
+  ]
+ },
+ {
+  "id": "gcloud",
+  "name": "Google Cloud",
+  "group": "D",
+  "kind": "product_line",
+  "parent": "google",
+  "candidates": [
+   "https://cloud.google.com/free"
+  ]
+ },
+ {
+  "id": "aws",
+  "name": "AWS",
+  "group": "D",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://aws.amazon.com/free/"
+  ]
+ },
+ {
+  "id": "oracle",
+  "name": "Oracle Cloud",
+  "group": "D",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.oracle.com/cloud/free/"
+  ]
+ },
+ {
+  "id": "ibm",
+  "name": "IBM Cloud",
+  "group": "D",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.ibm.com/products/cloud/free",
+   "https://www.ibm.com/cloud/free"
+  ]
+ },
+ {
+  "id": "github",
+  "name": "GitHub",
+  "group": "D",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://education.github.com/pack",
+   "https://github.com/pricing"
+  ]
+ },
+ {
+  "id": "openai",
+  "name": "OpenAI",
+  "group": "D",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://openai.com/pricing",
+   "https://openai.com/"
+  ]
+ },
+ {
+  "id": "elevenlabs",
+  "name": "ElevenLabs",
+  "group": "D",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://elevenlabs.io/pricing",
+   "https://elevenlabs.io/"
+  ]
+ },
+ {
+  "id": "anthropic",
+  "name": "Anthropic",
+  "group": "D",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.anthropic.com/pricing",
+   "https://www.anthropic.com/"
+  ]
+ },
+ {
+  "id": "perplexity",
+  "name": "Perplexity",
+  "group": "D",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.perplexity.ai/pro",
+   "https://www.perplexity.ai/"
+  ]
+ },
+ {
+  "id": "playstation",
+  "name": "PlayStation",
+  "group": "E",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://store.playstation.com/en-us/pages/deals",
+   "https://www.playstation.com/en-us/"
+  ]
+ },
+ {
+  "id": "xbox",
+  "name": "Xbox",
+  "group": "E",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.xbox.com/en-US/games/all-games",
+   "https://www.xbox.com/"
+  ]
+ },
+ {
+  "id": "nintendo",
+  "name": "Nintendo",
+  "group": "E",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.nintendo.com/us/store/sales-and-deals/",
+   "https://www.nintendo.com/"
+  ]
+ },
+ {
+  "id": "steam",
+  "name": "Steam",
+  "group": "E",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://store.steampowered.com/specials",
+   "https://store.steampowered.com/"
+  ]
+ },
+ {
+  "id": "epic",
+  "name": "Epic Games",
+  "group": "E",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://store.epicgames.com/en-US/free-games",
+   "https://store.epicgames.com/"
+  ]
+ },
+ {
+  "id": "spotify",
+  "name": "Spotify",
+  "group": "E",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.spotify.com/us/student/",
+   "https://www.spotify.com/us/premium/"
+  ]
+ },
+ {
+  "id": "youtube-premium",
+  "name": "YouTube Premium",
+  "group": "E",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://www.youtube.com/premium/student",
+   "https://www.youtube.com/premium"
+  ]
+ },
+ {
+  "id": "netflix",
+  "name": "Netflix",
+  "group": "E",
+  "kind": "company",
+  "parent": null,
+  "candidates": [
+   "https://help.netflix.com/en",
+   "https://www.netflix.com/"
+  ]
+ }
+]
