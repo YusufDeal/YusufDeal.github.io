@@ -1,0 +1,101 @@
+{
+ "generated": "2026-12-08T09:54:07.055125+00:00",
+ "sources": [
+  {
+   "source": "Apple App Store (iTunes API)",
+   "raw": 50,
+   "file": "itunes-lookup.json",
+   "last_ok": "2026-12-08T09:53Z",
+   "fetch_status": "ok",
+   "valid": 0,
+   "duplicate": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "Epic Games Store",
+   "duplicate": 1,
+   "raw": 12,
+   "file": "epic-free.json",
+   "last_ok": "2026-12-08T09:53Z",
+   "fetch_status": "ok",
+   "valid": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "Fanatical",
+   "valid": 225,
+   "raw": 240,
+   "below_threshold": 1,
+   "duplicate": 14,
+   "file": "cheapshark-all.json",
+   "last_ok": "2026-12-08T09:53Z",
+   "fetch_status": "ok (1200 deals, 20 requests)",
+   "expired": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "GOG",
+   "valid": 193,
+   "raw": 240,
+   "duplicate": 47,
+   "file": "cheapshark-all.json",
+   "last_ok": "2026-12-08T09:53Z",
+   "fetch_status": "ok (1200 deals, 20 requests)",
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "GamerPower",
+   "valid": 17,
+   "rejected_other": 84,
+   "expired": 4,
+   "raw": 105,
+   "file": "gamerpower-all.json",
+   "last_ok": "2026-12-08T09:53Z",
+   "fetch_status": "ok",
+   "duplicate": 0,
+   "below_threshold": 0
+  },
+  {
+   "source": "Gamesplanet",
+   "valid": 222,
+   "raw": 240,
+   "duplicate": 18,
+   "file": "cheapshark-all.json",
+   "last_ok": "2026-12-08T09:53Z",
+   "fetch_status": "ok (1200 deals, 20 requests)",
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "GreenManGaming",
+   "valid": 84,
+   "raw": 240,
+   "below_threshold": 155,
+   "duplicate": 1,
+   "file": "cheapshark-all.json",
+   "last_ok": "2026-12-08T09:53Z",
+   "fetch_status": "ok (1200 deals, 20 requests)",
+   "expired": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "Steam",
+   "valid": 218,
+   "raw": 240,
+   "below_threshold": 1,
+   "duplicate": 21,
+   "file": "cheapshark-all.json",
+   "last_ok": "2026-12-08T09:53Z",
+   "fetch_status": "ok (1200 deals, 20 requests)",
+   "expired": 0,
+   "rejected_other": 0
+  }
+ ]
+}

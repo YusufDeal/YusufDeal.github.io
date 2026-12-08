@@ -1,0 +1,53 @@
+{
+ "note": "Sources removed from the live pipeline. Removal never deletes product history: old raw files stay in the repo and in git history, so a source can be restored by re-adding its URL to engine/fetch.py SOURCES.",
+ "removed": [
+  {
+   "source": "Slickdeals RSS",
+   "url": "https://www.slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1",
+   "removed": "2026-12-08",
+   "class": "B (works, but no usable products)",
+   "reason": "Feed loads (25 items on 2026-12-08) but items have no structured original price, so the engine can never turn them into a verified deal. 0 products were ever shown on the site. Mostly physical US retail goods.",
+   "restore": "data/rss-slickdeals.xml kept; re-add the URL to SOURCES"
+  },
+  {
+   "source": "mydealz RSS",
+   "url": "https://www.mydealz.de/rss",
+   "removed": "2026-12-08",
+   "class": "B (works, but no usable products)",
+   "reason": "Feed loads (30 items) but no structured price and German-language, not the user's target region. 0 products shown.",
+   "restore": "data/rss-mydealz.xml kept"
+  },
+  {
+   "source": "Dealabs RSS",
+   "url": "https://www.dealabs.com/rss",
+   "removed": "2026-12-08",
+   "class": "B (works, but no usable products)",
+   "reason": "Feed loads (30 items) but no structured price and French-language. 0 products shown.",
+   "restore": "data/rss-dealabs.xml kept"
+  },
+  {
+   "source": "Chollometro RSS",
+   "url": "https://www.chollometro.com/rss",
+   "removed": "2026-12-08",
+   "class": "B (works, but no usable products)",
+   "reason": "Feed loads (30 items) but no structured price and Spanish-language. 0 products shown.",
+   "restore": "data/rss-chollometro.xml kept"
+  },
+  {
+   "source": "GamerPower per-platform calls (pc, android, ios)",
+   "url": "https://www.gamerpower.com/api/giveaways?platform=...",
+   "removed": "2026-12-08 (step 1)",
+   "class": "duplicate",
+   "reason": "Replaced by one call for all active giveaways (same source, fewer requests).",
+   "restore": "git history before commit 8dc5970"
+  },
+  {
+   "source": "CheapShark Steam-only single page",
+   "url": "https://www.cheapshark.com/api/1.0/deals?storeID=1...",
+   "removed": "2026-12-08 (step 1)",
+   "class": "duplicate",
+   "reason": "Replaced by 5 stores x 4 pages (same source).",
+   "restore": "git history before commit 8dc5970"
+  }
+ ]
+}

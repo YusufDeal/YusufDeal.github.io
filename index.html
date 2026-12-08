@@ -47,18 +47,24 @@
   <select id="country" aria-label="Country"></select>
   <select id="disc" aria-label="Discount"></select>
   <select id="rate" aria-label="Rating"></select>
+  <select id="store" aria-label="Store"></select>
+  <select id="ptype" aria-label="Type" hidden></select>
   <select id="sort" aria-label="Sort"></select>
   <label class="chk"><input type="checkbox" id="freeonly"><span id="freelabel"></span></label>
+  <button type="button" class="resetbtn" id="reset" hidden></button>
  </form>
+ <div class="chips" id="chips" aria-label="Active filters"></div>
  <p class="count" id="count" aria-live="polite"></p>
  <div class="grid" id="grid"></div>
- <div class="empty" id="empty" hidden></div>
+ <div class="more" id="morewrap" hidden><button type="button" class="resetbtn" id="more"></button></div>
+ <div class="empty" id="empty" hidden><p id="emptymsg"></p><button type="button" class="resetbtn" id="emptyreset" hidden></button></div>
 </main>
 <footer class="site"><div class="wrap cols">
  <div><img src="assets/img/logo-full-160.webp" width="72" height="72" alt="YUSUF DEAL"><p id="fdesc"></p><p id="fgen"></p></div>
  <div><p><strong id="fsrc"></strong></p><p><a href="https://www.gamerpower.com" rel="noopener">GamerPower</a> · <a href="https://www.cheapshark.com" rel="noopener">CheapShark</a> · <a href="https://store.epicgames.com/free-games" rel="noopener">Epic Games Store</a></p><p id="fcopy"></p></div>
 </div></footer>
 <script src="assets/js/i18n.js"></script>
+<script src="assets/js/filters.js"></script>
 <script src="assets/js/app.js"></script>
 </body>
 </html>

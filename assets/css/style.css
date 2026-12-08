@@ -53,3 +53,13 @@ footer.site a{color:#fff}footer.site p{max-width:55ch;margin:var(--sp-2) 0}
 @media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}.hero h1{font-size:var(--fs-2xl)}}
 @media(min-width:1200px){.grid{grid-template-columns:repeat(4,1fr)}}
 @media(prefers-reduced-motion:no-preference){.card{transition:transform .15s}.card:hover{transform:translateY(-3px)}}
+
+.filters select[hidden]{display:none}
+.resetbtn{min-height:44px;padding:0 var(--sp-4);border-radius:var(--r-md);border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.resetbtn:hover{border-color:var(--accent)}
+.chips{display:flex;gap:var(--sp-2);flex-wrap:wrap;margin:0 0 var(--sp-3)}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 var(--sp-3);border-radius:var(--r-pill);background:var(--surface-2);border:1px solid var(--border);color:var(--text);font:inherit;font-size:var(--fs-sm);cursor:pointer}
+.chip span{font-weight:800}
+.more{text-align:center;padding-bottom:var(--sp-7)}
+.empty .resetbtn{margin-top:var(--sp-3)}
+.tabs button:focus-visible,.chip:focus-visible,.resetbtn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}

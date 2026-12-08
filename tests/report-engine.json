@@ -1,7 +1,7 @@
 {
- "run": "2026-12-08T12:38:34",
- "passed": 9,
- "total": 9,
+ "run": "2026-12-08T12:58:19",
+ "passed": 18,
+ "total": 18,
  "results": [
   {
    "test": "first sight of a paid app is not a deal",
@@ -45,6 +45,51 @@
   },
   {
    "test": "no synthetic fixture leaked into data/",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "failed download does not truncate the previous data file",
+   "pass": true,
+   "detail": "[{\"keep\":1}]"
+  },
+  {
+   "test": "empty response is rejected and previous file kept",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "fetch status records FAILED and keeps last_ok map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "source report lists every connected source with counts",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "test": "site data: ids are unique (no duplicate rows)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "site data: no title+OS appears twice after dedupe",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "test": "site data: no expired offers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "site data: every deal has https link, price and discount 0..100",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "removed sources are logged with reasons",
    "pass": true,
    "detail": ""
   }

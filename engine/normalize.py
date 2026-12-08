@@ -17,10 +17,14 @@ def iso(s):
     try: return datetime.strptime(s, '%Y-%m-%d %H:%M:%S').replace(tzinfo=timezone.utc).isoformat()
     except Exception: return None
 
+STATS = {}   # per source label: raw rows read, dropped by editorial thresholds, merged as duplicates, rejected (with reasons)
+def st(label, key, k=1): STATS.setdefault(label, {}).setdefault(key, 0); STATS[label][key] += k
 def gamerpower(fname):
     out = []
     for g in load(fname) or []:
-        if not isinstance(g, dict) or g.get('status') != 'Active': continue
+        if not isinstance(g, dict): continue
+        st('GamerPower', 'raw')
+        if g.get('status') != 'Active': st('GamerPower', 'inactive'); continue
         plats = g.get('platforms', '')
         os_ = 'pc' if 'PC' in plats else 'android' if 'Android' in plats else 'ios' if 'iOS' in plats else 'pc'
         out.append(dict(source='GamerPower', source_url='https://www.gamerpower.com', title=re.sub(r'\s*\((?:[^)]*)\)?\s*Giveaway$|\s*Giveaway$', '', g['title']).strip(),
@@ -39,11 +43,13 @@ MIN_ORIGINAL = 4.99
 def cheapshark():
     out = []
     for d in load('cheapshark-all.json') or []:
-        if not isinstance(d, dict) or d.get('isOnSale') != '1': continue
+        if not isinstance(d, dict): continue
+        lab = CS_STORE.get(str(d.get('storeID')), 'Store %s' % d.get('storeID')); st(lab, 'raw')
+        if d.get('isOnSale') != '1': continue
         sale, norm = float(d['salePrice']), float(d['normalPrice'])
         if norm <= 0: continue
         pct = round((1 - sale / norm) * 100)
-        if sale > 0 and (pct < MIN_DISCOUNT or norm < MIN_ORIGINAL): continue
+        if sale > 0 and (pct < MIN_DISCOUNT or norm < MIN_ORIGINAL): st(lab, 'below_threshold'); continue
         store = CS_STORE.get(str(d.get('storeID')), 'Store %s' % d.get('storeID'))
         out.append(dict(source='CheapShark', store=store, source_url='https://www.cheapshark.com', title=d['title'], developer=None,
             image=d.get('thumb'), os='pc', platforms='PC (%s)' % store, category='games',
@@ -79,6 +85,25 @@ def epic():
 
 ADAPTERS = [sources_extra.itunes, lambda: gamerpower('gamerpower-all.json'), cheapshark, epic]
 
+def write_source_report(shown, rejected):
+    fs = load('fetch-status.json') or {}; last_ok = fs.get('last_ok', {}); status = fs.get('status', {})
+    lc = (load('link-check.json') or {}).get('results', {})
+    rows = {}
+    def row(l): return rows.setdefault(l, dict(source=l))
+    for d in shown: r = row(d.get('store') or d['source']); r['valid'] = r.get('valid', 0) + 1
+    for d in rejected:
+        r = row(d.get('store') or d['source']); k = 'expired' if d.get('rejected_reason') == 'expired' else 'rejected_other'; r[k] = r.get(k, 0) + 1
+    try: st('Epic Games Store', 'raw', len(load('epic-free.json')['data']['Catalog']['searchStore']['elements']))
+    except Exception: pass
+    try: st('Apple App Store (iTunes API)', 'raw', len((load('itunes-lookup.json') or {}).get('results', [])))
+    except Exception: pass
+    for lab, s in STATS.items(): row(lab).update(s)
+    FILES = {'GamerPower': 'gamerpower-all.json', 'Steam': 'cheapshark-all.json', 'GOG': 'cheapshark-all.json', 'Fanatical': 'cheapshark-all.json',
+             'Gamesplanet': 'cheapshark-all.json', 'GreenManGaming': 'cheapshark-all.json', 'Epic Games Store': 'epic-free.json', 'Apple App Store (iTunes API)': 'itunes-lookup.json'}
+    for lab, r in rows.items():
+        f = FILES.get(lab); r['file'] = f; r['last_ok'] = last_ok.get(f); r['fetch_status'] = status.get(f)
+        for k in ('valid', 'raw', 'duplicate', 'expired', 'below_threshold', 'rejected_other'): r.setdefault(k, 0)
+    json.dump(dict(generated=NOW.isoformat(), sources=sorted(rows.values(), key=lambda r: r['source'])), open(os.path.join(D, 'source-report.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 def main():
     deals, report = [], []
     for a in ADAPTERS:
@@ -90,7 +115,7 @@ def main():
         k = re.sub(r'[^a-z0-9]', '', d['title'].lower()) + '|' + d['os']
         lab = d.get('store') or d['source']
         if k in seen:
-            o = uniq[seen[k]]; alts = set(filter(None, (o.get('also_seen_in') or '').split(', ')))
+            o = uniq[seen[k]]; st(lab if (d['discount'], -d['current_price']) <= (o['discount'], -o['current_price']) else (o.get('store') or o['source']), 'duplicate'); alts = set(filter(None, (o.get('also_seen_in') or '').split(', ')))
             if (d['discount'], -d['current_price']) > (o['discount'], -o['current_price']):
                 alts.add(o.get('store') or o['source']); alts.discard(lab); d['also_seen_in'] = ', '.join(sorted(alts)); uniq[seen[k]] = d
             else:
@@ -98,6 +123,7 @@ def main():
             continue
         seen[k] = len(uniq); uniq.append(d)
     for d in uniq:
+        d['product_type'] = 'digital'   # every connected source sells digital goods; physical goods need a physical-goods source
         d['id'] = hashlib.sha1((d['title'] + d['os'] + d['source'] + (d.get('store') or '')).encode()).hexdigest()[:10]
         if d['ends']:
             try: d['expired'] = datetime.fromisoformat(d['ends'].replace('Z', '+00:00')) < NOW
@@ -121,7 +147,7 @@ def main():
         for d in [x for x in uniq if x['id'] in bad]: d['rejected_reason'] = 'link check failed'; rejected.append(d)
         uniq = [x for x in uniq if x['id'] not in bad]
     sources_extra.update_history(uniq, NOW)
-    json.dump(sources_extra.rss_candidates(), open(os.path.join(D, 'candidates.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    write_source_report(uniq, rejected)
     json.dump(dict(generated=NOW.isoformat(), count=len(rejected), deals=rejected), open(os.path.join(D, 'rejected.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(dict(generated=NOW.isoformat(), count=len(uniq), errors=report, deals=uniq), open(os.path.join(D, 'deals.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('deals', len(uniq), 'raw', len(deals), 'errors', report)

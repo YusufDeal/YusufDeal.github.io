@@ -8,10 +8,7 @@ SOURCES = {
  'gamerpower-all.json': 'https://www.gamerpower.com/api/giveaways?sort-by=popularity',   # one call: all active giveaways (games, DLC/loot, beta)
  'epic-free.json': 'https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US',
  'apple-top-paid.json': 'https://rss.applemarketingtools.com/api/v2/us/apps/top-paid/50/apps.json',
- 'rss-slickdeals.xml': 'https://www.slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1',
- 'rss-mydealz.xml': 'https://www.mydealz.de/rss',
- 'rss-dealabs.xml': 'https://www.dealabs.com/rss',
- 'rss-chollometro.xml': 'https://www.chollometro.com/rss',
+ # RSS feeds (Slickdeals, mydealz, Dealabs, Chollometro) removed from the pipeline: see data/sources-removed.json
 }
 def get(url):
     req = urllib.request.Request(url, headers={'User-Agent': UA})
@@ -37,15 +34,26 @@ def cheapshark_multi(status):
 def main():
     status = {}
     for name, url in SOURCES.items():
-        try: open(os.path.join(D, name), 'wb').write(get(url)); status[name] = 'ok'
+        try:
+            body = get(url)
+            if not body.strip(): raise ValueError('empty response')
+            open(os.path.join(D, name), 'wb').write(body); status[name] = 'ok'   # fetch first, write after: a failed request must never truncate the previous file
         except Exception as e: status[name] = 'FAILED: %s' % e   # keep the previous file if any
         time.sleep(0.5)
     cheapshark_multi(status)
     # Apple official lookup for the charted ids (price, developer, rating, icon)
     try:
         ids = [a['id'] for a in json.load(open(os.path.join(D, 'apple-top-paid.json')))['feed']['results']]
-        open(os.path.join(D, 'itunes-lookup.json'), 'wb').write(get('https://itunes.apple.com/lookup?country=us&id=' + ','.join(ids)))
+        body = get('https://itunes.apple.com/lookup?country=us&id=' + ','.join(ids))
+        json.loads(body)
+        open(os.path.join(D, 'itunes-lookup.json'), 'wb').write(body)
         status['itunes-lookup.json'] = 'ok'
     except Exception as e: status['itunes-lookup.json'] = 'FAILED: %s' % e
-    json.dump(status, open(os.path.join(D, 'fetch-status.json'), 'w'), indent=1); print(json.dumps(status, indent=1))
+    prev = {}
+    try: prev = json.load(open(os.path.join(D, 'fetch-status.json'))).get('last_ok', {})
+    except Exception: pass
+    now = time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime())
+    for k, v in status.items():
+        if v.startswith('ok'): prev[k] = now
+    json.dump(dict(status=status, last_ok=prev), open(os.path.join(D, 'fetch-status.json'), 'w'), indent=1); status = dict(status=status, last_ok=prev); print(json.dumps(status, indent=1))
 if __name__ == '__main__': main()

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T09:38:39.677646+00:00",
+ "generated": "2026-12-08T09:54:07.055125+00:00",
  "count": 88,
  "deals": [
   {
@@ -26,6 +26,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "79ae1ad1e3",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 73 days ago"
@@ -54,6 +55,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "930dbf50b9",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 235 days ago"
@@ -82,6 +84,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "5caa3a44ba",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 987 days ago"
@@ -110,6 +113,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "72263cc62f",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 49 days ago"
@@ -138,6 +142,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "20fe2c2095",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 3123 days ago"
@@ -166,6 +171,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "fafa324324",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 3123 days ago"
@@ -194,6 +200,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "c4970cd3d7",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 3123 days ago"
@@ -222,6 +229,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "62c13ef691",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 852 days ago"
@@ -250,6 +258,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "8de73891ba",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 234 days ago"
@@ -278,6 +287,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "defc5f3d23",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 3123 days ago"
@@ -306,6 +316,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "ad672c8534",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 42 days ago"
@@ -334,6 +345,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "96f2079597",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2138 days ago"
@@ -362,6 +374,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "c62e331e45",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1340 days ago"
@@ -390,6 +403,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "13e97ee41c",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 657 days ago"
@@ -418,6 +432,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "865ecf28e2",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2512 days ago"
@@ -446,6 +461,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "57d2762cb5",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2080 days ago"
@@ -474,6 +490,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "d611abff47",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 38 days ago"
@@ -502,6 +519,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "bcd9e16768",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 952 days ago"
@@ -530,6 +548,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "1263d96545",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1575 days ago"
@@ -558,6 +577,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "1550b60e87",
    "expired": true,
    "rejected_reason": "expired"
@@ -586,9 +606,10 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "8ede341218",
    "expired": false,
-   "rejected_reason": "unconfirmed: free claim with no end date, published 1314 days ago"
+   "rejected_reason": "unconfirmed: free claim with no end date, published 1315 days ago"
   },
   {
    "source": "GamerPower",
@@ -614,6 +635,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "6092a156d4",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2481 days ago"
@@ -642,6 +664,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "13288b6c27",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 626 days ago"
@@ -670,6 +693,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "f551c98c5f",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 216 days ago"
@@ -698,6 +722,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "d95f4db6fd",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2543 days ago"
@@ -726,6 +751,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "7b4d861080",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2204 days ago"
@@ -754,6 +780,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "aab0d30e85",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 384 days ago"
@@ -782,6 +809,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "de659cbf9c",
    "expired": true,
    "rejected_reason": "expired"
@@ -810,6 +838,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "d56fea5323",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 910 days ago"
@@ -838,6 +867,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "c241725e1f",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 903 days ago"
@@ -866,6 +896,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "425c4dd1a5",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1599 days ago"
@@ -894,6 +925,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "f86c788863",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 585 days ago"
@@ -922,6 +954,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "40f362a9ad",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 438 days ago"
@@ -950,6 +983,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "59663f6fe2",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 357 days ago"
@@ -978,6 +1012,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "b664424887",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1911 days ago"
@@ -1006,6 +1041,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "14818108ef",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1124 days ago"
@@ -1034,6 +1070,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "c11b3efc7c",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1076 days ago"
@@ -1062,6 +1099,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "e1efc9055e",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 182 days ago"
@@ -1090,6 +1128,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "4c68248114",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1555 days ago"
@@ -1118,6 +1157,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "29bbda75ec",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2037 days ago"
@@ -1146,6 +1186,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "dee815c5fd",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1273 days ago"
@@ -1174,6 +1215,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "efc59b2cc3",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1903 days ago"
@@ -1202,6 +1244,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "44771065fc",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 341 days ago"
@@ -1230,6 +1273,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "901ac733d2",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 154 days ago"
@@ -1258,6 +1302,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "8be5845a17",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2268 days ago"
@@ -1286,6 +1331,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "e78adcb820",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 144 days ago"
@@ -1314,6 +1360,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "2299d1836a",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 144 days ago"
@@ -1342,6 +1389,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "85b98417b5",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 144 days ago"
@@ -1370,6 +1418,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "e566decb05",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1238 days ago"
@@ -1398,6 +1447,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "8a096055bd",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 312 days ago"
@@ -1426,6 +1476,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "d9c9a2a1ca",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 784 days ago"
@@ -1454,6 +1505,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "fa61c9da21",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2533 days ago"
@@ -1482,6 +1534,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "e27f3fd9c2",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1236 days ago"
@@ -1510,6 +1563,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "c7e665db1b",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 307 days ago"
@@ -1538,6 +1592,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "6e22fbc210",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1420 days ago"
@@ -1566,6 +1621,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "1adf03d4ff",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2357 days ago"
@@ -1594,6 +1650,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "9c6bb79323",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 304 days ago"
@@ -1622,6 +1679,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "e810d0df36",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 300 days ago"
@@ -1650,6 +1708,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "4ab040c4af",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 300 days ago"
@@ -1678,6 +1737,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "e3d192b569",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1064 days ago"
@@ -1706,6 +1766,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "1c5a423af9",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1064 days ago"
@@ -1734,6 +1795,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "cce35622db",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 483 days ago"
@@ -1762,6 +1824,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "9ccb200c4e",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 285 days ago"
@@ -1790,6 +1853,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "92aa922972",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1209 days ago"
@@ -1818,6 +1882,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "48dea7c777",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 279 days ago"
@@ -1846,6 +1911,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "b53dee1945",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 2241 days ago"
@@ -1874,6 +1940,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "248c264343",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 77 days ago"
@@ -1902,6 +1969,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "75d536f004",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1201 days ago"
@@ -1930,6 +1998,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "ae43c42a3b",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 75 days ago"
@@ -1958,6 +2027,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "16ed0b53a1",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1852 days ago"
@@ -1986,6 +2056,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "ca215376dc",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 70 days ago"
@@ -2014,6 +2085,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "400b6190ae",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1669 days ago"
@@ -2042,6 +2114,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "e66cf042ab",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 63 days ago"
@@ -2070,6 +2143,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "9344793780",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 62 days ago"
@@ -2098,6 +2172,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "dac6df4f73",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1977 days ago"
@@ -2126,6 +2201,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "9e6596233f",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 440 days ago"
@@ -2154,6 +2230,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "6faa6fcbb3",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1192 days ago"
@@ -2182,6 +2259,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "6238b4404b",
    "expired": true,
    "rejected_reason": "expired"
@@ -2210,6 +2288,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "f206536e87",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1845 days ago"
@@ -2238,6 +2317,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "9eb44fd335",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 245 days ago"
@@ -2266,6 +2346,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "79b5251df0",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1840 days ago"
@@ -2294,6 +2375,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "6209032b07",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1840 days ago"
@@ -2322,6 +2404,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "3dff8dc51f",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 104 days ago"
@@ -2350,6 +2433,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "a2dbc378d9",
    "expired": true,
    "rejected_reason": "expired"
@@ -2378,6 +2462,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "7636bd6889",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 424 days ago"
@@ -2406,6 +2491,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "8b0cc1aa1f",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 1641 days ago"
@@ -2434,9 +2520,10 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "bfc37e57fd",
    "expired": false,
-   "rejected_reason": "unconfirmed: free claim with no end date, published 96 days ago"
+   "rejected_reason": "unconfirmed: free claim with no end date, published 97 days ago"
   },
   {
    "source": "GamerPower",
@@ -2462,6 +2549,7 @@
    "country": "GLOBAL",
    "verified": "source-reported",
    "note": "Free claim reported by GamerPower; confirm on the store page before relying on it.",
+   "product_type": "digital",
    "id": "17b9b1fa4d",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 235 days ago"

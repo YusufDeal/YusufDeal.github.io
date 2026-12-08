@@ -20,5 +20,28 @@ c = S.rss_candidates(); T('RSS adapter returns candidates only (status unverifie
 site = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'deals.json')))['deals']
 T('RSS candidates are not in the site data', not ({x['title'] for x in c} & {d['title'] for d in site}))
 T('no synthetic fixture leaked into data/', not [d for d in site if d['title'] == 'Test App'] and 'ios:us:1' not in json.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'price-history.json'))))
+
+# ---- fetch safety, source report, dedupe (added in the cleanup task)
+import importlib, json as _j, subprocess
+F = importlib.import_module('fetch'); N = importlib.import_module('normalize')
+dd = tempfile.mkdtemp(); F.D = dd; keep = os.path.join(dd, 'gamerpower-all.json'); open(keep, 'w').write('[{"keep":1}]')
+F.SOURCES = {'gamerpower-all.json': 'https://example.invalid/x'}
+F.get = lambda url: (_ for _ in ()).throw(OSError('simulated 504'))
+F.cheapshark_multi = lambda status: None
+F.main()
+T('failed download does not truncate the previous data file', open(keep).read() == '[{"keep":1}]', open(keep).read())
+F.get = lambda url: b'   '
+F.main(); T('empty response is rejected and previous file kept', open(keep).read() == '[{"keep":1}]')
+st = _j.load(open(os.path.join(dd, 'fetch-status.json'))); T('fetch status records FAILED and keeps last_ok map', st['status']['gamerpower-all.json'].startswith('FAILED') and isinstance(st['last_ok'], dict))
+rp = _j.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'source-report.json')))['sources']
+T('source report lists every connected source with counts', {'Steam', 'GOG', 'GamerPower', 'Epic Games Store'} <= {r['source'] for r in rp} and all(k in rp[0] for k in ('raw', 'valid', 'duplicate', 'expired', 'last_ok')), len(rp))
+live = _j.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'deals.json')))['deals']
+T('site data: ids are unique (no duplicate rows)', len({d['id'] for d in live}) == len(live))
+import re as _re
+keys = [_re.sub(r'[^a-z0-9]', '', d['title'].lower()) + '|' + d['os'] for d in live]; T('site data: no title+OS appears twice after dedupe', len(set(keys)) == len(keys), len(keys) - len(set(keys)))
+T('site data: no expired offers', all(not d['expired'] for d in live))
+T('site data: every deal has https link, price and discount 0..100', all(d['url'].startswith('https://') and d['current_price'] is not None and 0 <= d['discount'] <= 100 for d in live))
+rm = _j.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'sources-removed.json')))
+T('removed sources are logged with reasons', len(rm['removed']) >= 4 and all(r['reason'] for r in rm['removed']))
 json.dump({'run': dt.datetime.now().isoformat(timespec='seconds'), 'passed': sum(r['pass'] for r in R), 'total': len(R), 'results': R}, open(os.path.join(os.path.dirname(__file__), 'report-engine.json'), 'w'), indent=1)
 print('ENGINE PASSED %d / %d' % (sum(r['pass'] for r in R), len(R)))

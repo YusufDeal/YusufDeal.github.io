@@ -1,0 +1,2360 @@
+{
+ "run": "2026-12-08T09:58:45.652Z",
+ "browser": "Chrome/157.0.8103.78",
+ "passed": 392,
+ "total": 392,
+ "results": [
+  {
+   "viewport": "desktop 1280x900",
+   "test": "page loads and shows default tab (now)",
+   "pass": true,
+   "detail": "total=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab now: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab now: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab now: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab best: count = 909",
+   "pass": true,
+   "detail": "ui=909 expected=909"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab best: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab best: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab android: count = 1",
+   "pass": true,
+   "detail": "ui=1 expected=1"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab android: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=1"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab android: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ios: count = 0",
+   "pass": true,
+   "detail": "ui=0 expected=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ios: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ios: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ios: empty state with message shown",
+   "pass": true,
+   "detail": "No confirmed deals in this section yet. No source for it is "
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab pc: count = 958",
+   "pass": true,
+   "detail": "ui=958 expected=958"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab pc: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab pc: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab mac: count = 0",
+   "pass": true,
+   "detail": "ui=0 expected=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab mac: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab mac: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab mac: empty state with message shown",
+   "pass": true,
+   "detail": "No confirmed deals in this section yet. No source for it is "
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab games: count = 959",
+   "pass": true,
+   "detail": "ui=959 expected=959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab games: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab games: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ai: count = 0",
+   "pass": true,
+   "detail": "ui=0 expected=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ai: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ai: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ai: empty state with message shown",
+   "pass": true,
+   "detail": "No confirmed deals in this section yet. No source for it is "
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab saas: count = 0",
+   "pass": true,
+   "detail": "ui=0 expected=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab saas: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab saas: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab saas: empty state with message shown",
+   "pass": true,
+   "detail": "No confirmed deals in this section yet. No source for it is "
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ending: count = 6",
+   "pass": true,
+   "detail": "ui=6 expected=6"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ending: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=6"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab ending: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab latest: count = 959",
+   "pass": true,
+   "detail": "ui=959 expected=959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab latest: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "tab latest: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter os=android: count = 1",
+   "pass": true,
+   "detail": "ui=1 expected=1"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter os=android: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=1"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter os=android: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter os=android: applied in 1.7 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter os=android: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter os=pc: count = 958",
+   "pass": true,
+   "detail": "ui=958 expected=958"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter os=pc: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter os=pc: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter os=pc: applied in 6.8 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter os=pc: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter cat=games: count = 959",
+   "pass": true,
+   "detail": "ui=959 expected=959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter cat=games: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter cat=games: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter cat=games: applied in 6.7 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter cat=games: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter country=GLOBAL: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter country=GLOBAL: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter country=GLOBAL: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter country=GLOBAL: applied in 2.4 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter country=GLOBAL: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter country=US: count = 942",
+   "pass": true,
+   "detail": "ui=942 expected=942"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter country=US: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter country=US: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter country=US: applied in 6.5 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter country=US: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Fanatical: count = 225",
+   "pass": true,
+   "detail": "ui=225 expected=225"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Fanatical: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Fanatical: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Fanatical: applied in 6.1 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Fanatical: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GOG: count = 193",
+   "pass": true,
+   "detail": "ui=193 expected=193"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GOG: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GOG: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GOG: applied in 4.8 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GOG: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GamerPower: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GamerPower: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GamerPower: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GamerPower: applied in 2.4 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GamerPower: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Gamesplanet: count = 222",
+   "pass": true,
+   "detail": "ui=222 expected=222"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Gamesplanet: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Gamesplanet: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Gamesplanet: applied in 5.1 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Gamesplanet: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GreenManGaming: count = 84",
+   "pass": true,
+   "detail": "ui=84 expected=84"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GreenManGaming: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GreenManGaming: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GreenManGaming: applied in 5.8 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=GreenManGaming: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Steam: count = 218",
+   "pass": true,
+   "detail": "ui=218 expected=218"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Steam: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Steam: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Steam: applied in 5.0 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter store=Steam: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=25: count = 959",
+   "pass": true,
+   "detail": "ui=959 expected=959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=25: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=25: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=25: applied in 11.0 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=25: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=50: count = 909",
+   "pass": true,
+   "detail": "ui=909 expected=909"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=50: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=50: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=50: applied in 7.1 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=50: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=75: count = 780",
+   "pass": true,
+   "detail": "ui=780 expected=780"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=75: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=75: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=75: applied in 7.5 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=75: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=100: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=100: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=100: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=100: applied in 1.9 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter disc=100: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=3: count = 723",
+   "pass": true,
+   "detail": "ui=723 expected=723"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=3: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=3: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=3: applied in 7.2 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=3: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=4: count = 445",
+   "pass": true,
+   "detail": "ui=445 expected=445"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=4: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=4: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=4: applied in 5.9 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=4: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=4.5: count = 183",
+   "pass": true,
+   "detail": "ui=183 expected=183"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=4.5: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=4.5: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=4.5: applied in 6.9 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter rate=4.5: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "category dropdown offers only categories that exist in the data",
+   "pass": true,
+   "detail": "games"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "type filter hidden while data has a single type",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "free-now checkbox (real click): count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "free-now checkbox (real click): every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "free checkbox: chip shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "free checkbox: every card shows Free price",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "free checkbox: unchecking restores all",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search \"mysterious\": count = 2",
+   "pass": true,
+   "detail": "ui=2 expected=2"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search \"mysterious\": every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=2"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search: chip shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search partial \"myst\": count = 3",
+   "pass": true,
+   "detail": "ui=3 expected=3"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search partial \"myst\": every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=3"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search by store name (case-insensitive): count = 244",
+   "pass": true,
+   "detail": "ui=244 expected=244"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search by store name (case-insensitive): every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search Arabic word (games) returns games only",
+   "pass": true,
+   "detail": "total=959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search with no result: empty state + message + reset button",
+   "pass": true,
+   "detail": "No deals match these filters."
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "empty-state reset button restores results",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search + category together: count = 2",
+   "pass": true,
+   "detail": "ui=2 expected=2"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "search + category together: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=2"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo games + free now: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo games + free now: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo games + free now: one chip per active filter",
+   "pass": true,
+   "detail": "freeonly"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo android + free now: count = 1",
+   "pass": true,
+   "detail": "ui=1 expected=1"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo android + free now: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=1"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo android + free now: one chip per active filter",
+   "pass": true,
+   "detail": "os,freeonly"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo AI + free: count = 0",
+   "pass": true,
+   "detail": "ui=0 expected=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo AI + free: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo AI + free: one chip per active filter",
+   "pass": true,
+   "detail": "freeonly"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo GLOBAL + free + games: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo GLOBAL + free + games: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo GLOBAL + free + games: one chip per active filter",
+   "pass": true,
+   "detail": "country,freeonly"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo discount 50 + newest: count = 909",
+   "pass": true,
+   "detail": "ui=909 expected=909"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo discount 50 + newest: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo discount 50 + newest: newest first order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo discount 50 + newest: one chip per active filter",
+   "pass": true,
+   "detail": "disc"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo games + US + discount 75: count = 763",
+   "pass": true,
+   "detail": "ui=763 expected=763"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo games + US + discount 75: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo games + US + discount 75: one chip per active filter",
+   "pass": true,
+   "detail": "country,disc"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo store GOG + discount 50 + pc: count = 193",
+   "pass": true,
+   "detail": "ui=193 expected=193"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo store GOG + discount 50 + pc: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo store GOG + discount 50 + pc: one chip per active filter",
+   "pass": true,
+   "detail": "os,store,disc"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo digital + active offers: count = 959",
+   "pass": true,
+   "detail": "ui=959 expected=959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "combo digital + active offers: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "sort discount: non-increasing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "sort free first: free cards precede paid",
+   "pass": true,
+   "detail": "first card free=true"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "sort newest: renders without error",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "sort ending soon: renders (no NaN ordering)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "sort best value: renders",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "sort + filter together keep filter (all >=50%)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "reset button clears every control",
+   "pass": true,
+   "detail": "chips=0"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "reset: results back to unfiltered total",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "\"showing 60 of N\" + show-more button",
+   "pass": true,
+   "detail": "Showing 60 of 959 deals"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "show more adds 60 cards",
+   "pass": true,
+   "detail": "120"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "repeat click on active tab is a no-op",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "language switch to Arabic keeps results and sets RTL",
+   "pass": true,
+   "detail": "المعروض 120 من 959 عرض"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter works in Arabic UI: count = 958",
+   "pass": true,
+   "detail": "ui=958 expected=958"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "filter works in Arabic UI: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "theme toggle works",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "no horizontal page overflow",
+   "pass": true,
+   "detail": "scrollWidth=1265 width=1280"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "touch targets >= 40px high",
+   "pass": true,
+   "detail": "min=40"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "console: no errors or warnings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "network: deals.json requested exactly once (filters do not refetch)",
+   "pass": true,
+   "detail": "requests=1"
+  },
+  {
+   "viewport": "desktop 1280x900",
+   "test": "network: no third-party script/css/api calls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "page loads and shows default tab (now)",
+   "pass": true,
+   "detail": "total=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab now: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab now: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab now: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab best: count = 909",
+   "pass": true,
+   "detail": "ui=909 expected=909"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab best: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab best: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab android: count = 1",
+   "pass": true,
+   "detail": "ui=1 expected=1"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab android: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=1"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab android: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ios: count = 0",
+   "pass": true,
+   "detail": "ui=0 expected=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ios: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ios: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ios: empty state with message shown",
+   "pass": true,
+   "detail": "No confirmed deals in this section yet. No source for it is "
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab pc: count = 958",
+   "pass": true,
+   "detail": "ui=958 expected=958"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab pc: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab pc: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab mac: count = 0",
+   "pass": true,
+   "detail": "ui=0 expected=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab mac: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab mac: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab mac: empty state with message shown",
+   "pass": true,
+   "detail": "No confirmed deals in this section yet. No source for it is "
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab games: count = 959",
+   "pass": true,
+   "detail": "ui=959 expected=959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab games: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab games: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ai: count = 0",
+   "pass": true,
+   "detail": "ui=0 expected=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ai: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ai: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ai: empty state with message shown",
+   "pass": true,
+   "detail": "No confirmed deals in this section yet. No source for it is "
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab saas: count = 0",
+   "pass": true,
+   "detail": "ui=0 expected=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab saas: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab saas: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab saas: empty state with message shown",
+   "pass": true,
+   "detail": "No confirmed deals in this section yet. No source for it is "
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ending: count = 6",
+   "pass": true,
+   "detail": "ui=6 expected=6"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ending: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=6"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab ending: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab latest: count = 959",
+   "pass": true,
+   "detail": "ui=959 expected=959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab latest: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "tab latest: selected state visible (aria-current)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter os=android: count = 1",
+   "pass": true,
+   "detail": "ui=1 expected=1"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter os=android: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=1"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter os=android: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter os=android: applied in 1.9 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter os=android: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter os=pc: count = 958",
+   "pass": true,
+   "detail": "ui=958 expected=958"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter os=pc: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter os=pc: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter os=pc: applied in 7.5 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter os=pc: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter cat=games: count = 959",
+   "pass": true,
+   "detail": "ui=959 expected=959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter cat=games: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter cat=games: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter cat=games: applied in 6.9 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter cat=games: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter country=GLOBAL: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter country=GLOBAL: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter country=GLOBAL: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter country=GLOBAL: applied in 2.7 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter country=GLOBAL: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter country=US: count = 942",
+   "pass": true,
+   "detail": "ui=942 expected=942"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter country=US: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter country=US: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter country=US: applied in 7.3 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter country=US: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Fanatical: count = 225",
+   "pass": true,
+   "detail": "ui=225 expected=225"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Fanatical: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Fanatical: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Fanatical: applied in 4.7 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Fanatical: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GOG: count = 193",
+   "pass": true,
+   "detail": "ui=193 expected=193"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GOG: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GOG: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GOG: applied in 4.7 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GOG: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GamerPower: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GamerPower: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GamerPower: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GamerPower: applied in 2.1 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GamerPower: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Gamesplanet: count = 222",
+   "pass": true,
+   "detail": "ui=222 expected=222"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Gamesplanet: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Gamesplanet: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Gamesplanet: applied in 4.6 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Gamesplanet: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GreenManGaming: count = 84",
+   "pass": true,
+   "detail": "ui=84 expected=84"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GreenManGaming: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GreenManGaming: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GreenManGaming: applied in 4.4 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=GreenManGaming: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Steam: count = 218",
+   "pass": true,
+   "detail": "ui=218 expected=218"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Steam: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Steam: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Steam: applied in 7.0 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter store=Steam: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=25: count = 959",
+   "pass": true,
+   "detail": "ui=959 expected=959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=25: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=25: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=25: applied in 8.9 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=25: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=50: count = 909",
+   "pass": true,
+   "detail": "ui=909 expected=909"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=50: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=50: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=50: applied in 9.7 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=50: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=75: count = 780",
+   "pass": true,
+   "detail": "ui=780 expected=780"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=75: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=75: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=75: applied in 6.8 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=75: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=100: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=100: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=100: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=100: applied in 2.9 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter disc=100: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=3: count = 723",
+   "pass": true,
+   "detail": "ui=723 expected=723"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=3: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=3: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=3: applied in 30.6 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=3: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=4: count = 445",
+   "pass": true,
+   "detail": "ui=445 expected=445"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=4: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=4: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=4: applied in 7.3 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=4: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=4.5: count = 183",
+   "pass": true,
+   "detail": "ui=183 expected=183"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=4.5: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=4.5: chip shown + reset shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=4.5: applied in 11.5 ms (<150)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter rate=4.5: removable via chip (back to all)",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "category dropdown offers only categories that exist in the data",
+   "pass": true,
+   "detail": "games"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "type filter hidden while data has a single type",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "free-now checkbox (real click): count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "free-now checkbox (real click): every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "free checkbox: chip shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "free checkbox: every card shows Free price",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "free checkbox: unchecking restores all",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search \"mysterious\": count = 2",
+   "pass": true,
+   "detail": "ui=2 expected=2"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search \"mysterious\": every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=2"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search: chip shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search partial \"myst\": count = 3",
+   "pass": true,
+   "detail": "ui=3 expected=3"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search partial \"myst\": every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=3"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search by store name (case-insensitive): count = 244",
+   "pass": true,
+   "detail": "ui=244 expected=244"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search by store name (case-insensitive): every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search Arabic word (games) returns games only",
+   "pass": true,
+   "detail": "total=959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search with no result: empty state + message + reset button",
+   "pass": true,
+   "detail": "No deals match these filters."
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "empty-state reset button restores results",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search + category together: count = 2",
+   "pass": true,
+   "detail": "ui=2 expected=2"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "search + category together: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=2"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo games + free now: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo games + free now: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo games + free now: one chip per active filter",
+   "pass": true,
+   "detail": "freeonly"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo android + free now: count = 1",
+   "pass": true,
+   "detail": "ui=1 expected=1"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo android + free now: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=1"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo android + free now: one chip per active filter",
+   "pass": true,
+   "detail": "os,freeonly"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo AI + free: count = 0",
+   "pass": true,
+   "detail": "ui=0 expected=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo AI + free: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo AI + free: one chip per active filter",
+   "pass": true,
+   "detail": "freeonly"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo GLOBAL + free + games: count = 17",
+   "pass": true,
+   "detail": "ui=17 expected=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo GLOBAL + free + games: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=17"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo GLOBAL + free + games: one chip per active filter",
+   "pass": true,
+   "detail": "country,freeonly"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo discount 50 + newest: count = 909",
+   "pass": true,
+   "detail": "ui=909 expected=909"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo discount 50 + newest: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo discount 50 + newest: newest first order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo discount 50 + newest: one chip per active filter",
+   "pass": true,
+   "detail": "disc"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo games + US + discount 75: count = 763",
+   "pass": true,
+   "detail": "ui=763 expected=763"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo games + US + discount 75: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo games + US + discount 75: one chip per active filter",
+   "pass": true,
+   "detail": "country,disc"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo store GOG + discount 50 + pc: count = 193",
+   "pass": true,
+   "detail": "ui=193 expected=193"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo store GOG + discount 50 + pc: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo store GOG + discount 50 + pc: one chip per active filter",
+   "pass": true,
+   "detail": "os,store,disc"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo digital + active offers: count = 959",
+   "pass": true,
+   "detail": "ui=959 expected=959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "combo digital + active offers: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "sort discount: non-increasing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "sort free first: free cards precede paid",
+   "pass": true,
+   "detail": "first card free=true"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "sort newest: renders without error",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "sort ending soon: renders (no NaN ordering)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "sort best value: renders",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "sort + filter together keep filter (all >=50%)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "reset button clears every control",
+   "pass": true,
+   "detail": "chips=0"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "reset: results back to unfiltered total",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "\"showing 60 of N\" + show-more button",
+   "pass": true,
+   "detail": "Showing 60 of 959 deals"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "show more adds 60 cards",
+   "pass": true,
+   "detail": "120"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "repeat click on active tab is a no-op",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "language switch to Arabic keeps results and sets RTL",
+   "pass": true,
+   "detail": "المعروض 120 من 959 عرض"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter works in Arabic UI: count = 958",
+   "pass": true,
+   "detail": "ui=958 expected=958"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "filter works in Arabic UI: every visible card matches the filter",
+   "pass": true,
+   "detail": "cards=60"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "theme toggle works",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "no horizontal page overflow",
+   "pass": true,
+   "detail": "scrollWidth=390 width=390"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "touch targets >= 40px high",
+   "pass": true,
+   "detail": "min=40"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "console: no errors or warnings",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "network: deals.json requested exactly once (filters do not refetch)",
+   "pass": true,
+   "detail": "requests=1"
+  },
+  {
+   "viewport": "mobile 390x844",
+   "test": "network: no third-party script/css/api calls",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "expired offer not shown",
+   "pass": true,
+   "detail": "cards=6"
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "product without image renders without <img>",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "product without previous price renders without strike price",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "product without end date shows \"no end date\" text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "non-https link: no \"view\" button (unsafe link not clickable)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "duplicate across sources shows the other stores",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "record with missing fields renders (no crash)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "edge fixture: console clean",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "search finds duplicate-source product by other store name",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "data load failure shows a clear message (no blank page)",
+   "pass": true,
+   "detail": "Could not load the deals. Try again later."
+  }
+ ]
+}

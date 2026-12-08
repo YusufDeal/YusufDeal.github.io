@@ -1,0 +1,417 @@
+{
+ "run": "2026-12-08T09:58:18.413Z",
+ "passed": 82,
+ "total": 82,
+ "results": [
+  {
+   "test": "expired offers are never shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "tab now = free claims only",
+   "pass": true,
+   "detail": "Alpha Quest"
+  },
+  {
+   "test": "tab best = discount >= 50",
+   "pass": true,
+   "detail": "Alpha Quest,Delta,Gamma AI Writer,Epsilon"
+  },
+  {
+   "test": "tab android / ios / pc by os",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "test": "tab games / ai by category",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "tab ending = ends within 7 days, future only",
+   "pass": true,
+   "detail": "Alpha Quest,Beta Tool"
+  },
+  {
+   "test": "tab mac / saas with no data is empty",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "os filter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "category filter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "country filter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "store filter uses store, falls back to source",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "discount threshold 50",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "discount 100 = free-level only",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "rating filter excludes unrated",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "free only",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "product type digital matches all (default)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "search by title part",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "search by company (developer)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "search by store",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "search is case-insensitive",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "search multi-word is AND",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "Arabic search: games word matches game category",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "test": "Arabic search: free word matches free deals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "Arabic search: AI word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "search with no match returns empty",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "search + filters together (AND)",
+   "pass": true,
+   "detail": "Alpha Quest,Gamma AI Writer"
+  },
+  {
+   "test": "games + free now",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "apps(software) + android",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "ai + free (no overlap -> empty, not wrong results)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "global + free + games (3 filters)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "discount>=50 + newest: all >=50 and ordered by date desc",
+   "pass": true,
+   "detail": "Alpha Quest,Epsilon,Gamma AI Writer,Delta"
+  },
+  {
+   "test": "removing one filter widens results (no stuck state)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "sort newest: null date goes last",
+   "pass": true,
+   "detail": "Alpha Quest,Epsilon,Beta Tool,Gamma AI Writer,Delta,Broken"
+  },
+  {
+   "test": "sort discount desc",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "sort ending soon: ends ascending, no end date last, no NaN",
+   "pass": true,
+   "detail": "Alpha Quest,Beta Tool,Epsilon,Gamma AI Writer,Delta,Broken"
+  },
+  {
+   "test": "sort free first",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "sort best value: free first, then by value",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "sort popularity",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "every sort key is deterministic and complete",
+   "pass": true,
+   "detail": "pop,new,disc,end,free,value"
+  },
+  {
+   "test": "deal without original price is handled (no crash, value defined)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "deal with missing discount field does not crash filters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "duplicate product from two sources: filters keep one row per id",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "active filters list excludes tab and defaults",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "reset = defaults returns same as no filters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "data updated while filters active: same state re-applied to new data stays consistent",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL data loaded",
+   "pass": true,
+   "detail": "959 deals"
+  },
+  {
+   "test": "REAL tab now: every result satisfies its rule",
+   "pass": true,
+   "detail": "17 results"
+  },
+  {
+   "test": "REAL tab best: every result satisfies its rule",
+   "pass": true,
+   "detail": "909 results"
+  },
+  {
+   "test": "REAL tab android: every result satisfies its rule",
+   "pass": true,
+   "detail": "1 results"
+  },
+  {
+   "test": "REAL tab ios: every result satisfies its rule",
+   "pass": true,
+   "detail": "0 results"
+  },
+  {
+   "test": "REAL tab pc: every result satisfies its rule",
+   "pass": true,
+   "detail": "958 results"
+  },
+  {
+   "test": "REAL tab mac: every result satisfies its rule",
+   "pass": true,
+   "detail": "0 results"
+  },
+  {
+   "test": "REAL tab games: every result satisfies its rule",
+   "pass": true,
+   "detail": "959 results"
+  },
+  {
+   "test": "REAL tab ai: every result satisfies its rule",
+   "pass": true,
+   "detail": "0 results"
+  },
+  {
+   "test": "REAL tab saas: every result satisfies its rule",
+   "pass": true,
+   "detail": "0 results"
+  },
+  {
+   "test": "REAL tab ending: every result satisfies its rule",
+   "pass": true,
+   "detail": "6 results"
+  },
+  {
+   "test": "REAL tab latest: every result satisfies its rule",
+   "pass": true,
+   "detail": "959 results"
+  },
+  {
+   "test": "REAL category games only",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "test": "REAL os android only",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "test": "REAL os pc only",
+   "pass": true,
+   "detail": "958"
+  },
+  {
+   "test": "REAL country GLOBAL only",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "test": "REAL country US only",
+   "pass": true,
+   "detail": "942"
+  },
+  {
+   "test": "REAL store Fanatical only",
+   "pass": true,
+   "detail": "225"
+  },
+  {
+   "test": "REAL store GOG only",
+   "pass": true,
+   "detail": "193"
+  },
+  {
+   "test": "REAL store GamerPower only",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "test": "REAL store Gamesplanet only",
+   "pass": true,
+   "detail": "222"
+  },
+  {
+   "test": "REAL store GreenManGaming only",
+   "pass": true,
+   "detail": "84"
+  },
+  {
+   "test": "REAL store Steam only",
+   "pass": true,
+   "detail": "218"
+  },
+  {
+   "test": "REAL discount 25%+",
+   "pass": true,
+   "detail": "959"
+  },
+  {
+   "test": "REAL discount 50%+",
+   "pass": true,
+   "detail": "909"
+  },
+  {
+   "test": "REAL discount 75%+",
+   "pass": true,
+   "detail": "780"
+  },
+  {
+   "test": "REAL discount 100%+",
+   "pass": true,
+   "detail": "17"
+  },
+  {
+   "test": "REAL discount filters nest (25>=50>=75>=100)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL games + discount 50 + free off = subset of games",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL free only + games",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL search matches title/store/dev",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL search no results",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL sort discount desc",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL sort newest desc",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL sort free first: all free before any paid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL no expired offers in any result",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL speed: 20 filter runs < 400 ms total",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
