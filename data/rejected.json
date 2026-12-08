@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08T19:33:55.975488+00:00",
- "count": 88,
+ "generated": "2026-12-08T19:48:16.522949+00:00",
+ "count": 89,
  "deals": [
   {
    "source": "GamerPower",
@@ -1260,7 +1260,7 @@
    "product_type": "digital",
    "id": "efc59b2cc3",
    "expired": false,
-   "rejected_reason": "unconfirmed: free claim with no end date, published 1903 days ago"
+   "rejected_reason": "unconfirmed: free claim with no end date, published 1904 days ago"
   },
   {
    "source": "GamerPower",
@@ -2641,6 +2641,35 @@
    "id": "17b9b1fa4d",
    "expired": false,
    "rejected_reason": "unconfirmed: free claim with no end date, published 236 days ago"
+  },
+  {
+   "source": "itch.io",
+   "source_url": "https://itch.io/games/on-sale",
+   "title": "Tiny Logic",
+   "developer": "whoismuzzy",
+   "image": "https://img.itch.zone/aW1nLzMzMDc1MDAzLnBuZw==/315x250%23c/6oZUIY.png",
+   "os": "pc",
+   "platforms": "PC (itch.io)",
+   "category": "games",
+   "kind": "discount",
+   "original_price": 9.99,
+   "current_price": 7.99,
+   "currency": "USD",
+   "discount": 20,
+   "rating": null,
+   "downloads": null,
+   "popularity": null,
+   "published": "2026-11-30T16:09:02+00:00",
+   "ends": "2026-12-08T19:44:00+00:00",
+   "url": "https://whoismuzzy.itch.io/tinylogic",
+   "country": "GLOBAL",
+   "verified": "source-reported",
+   "blurb": "Build a computer from transistors up, then make it run DOOM.",
+   "note": "Official itch.io sales feed; confirm the price on the game page.",
+   "product_type": "digital",
+   "id": "1a39decfeb",
+   "expired": true,
+   "rejected_reason": "expired"
   }
  ]
 }

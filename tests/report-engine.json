@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T22:47:17",
+ "run": "2026-12-08T22:49:29",
  "passed": 25,
  "total": 25,
  "results": [
@@ -111,7 +111,7 @@
   {
    "test": "blurbs: real source text, 20..210 chars, no empty or placeholder lines",
    "pass": true,
-   "detail": "242"
+   "detail": "612"
   },
   {
    "test": "blurbs: GamerPower cards all carry the source description",

@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T19:47:17.435Z",
+ "run": "2026-12-08T19:49:29.899Z",
  "passed": 110,
  "total": 110,
  "results": [
@@ -251,7 +251,7 @@
   {
    "test": "REAL data loaded",
    "pass": true,
-   "detail": "1431 deals"
+   "detail": "1424 deals"
   },
   {
    "test": "REAL tab now: every result satisfies its rule",
@@ -261,7 +261,7 @@
   {
    "test": "REAL tab best: every result satisfies its rule",
    "pass": true,
-   "detail": "940 results"
+   "detail": "939 results"
   },
   {
    "test": "REAL tab android: every result satisfies its rule",
@@ -271,22 +271,22 @@
   {
    "test": "REAL tab ios: every result satisfies its rule",
    "pass": true,
-   "detail": "216 results"
+   "detail": "213 results"
   },
   {
    "test": "REAL tab pc: every result satisfies its rule",
    "pass": true,
-   "detail": "1011 results"
+   "detail": "1010 results"
   },
   {
    "test": "REAL tab mac: every result satisfies its rule",
    "pass": true,
-   "detail": "64 results"
+   "detail": "62 results"
   },
   {
    "test": "REAL tab games: every result satisfies its rule",
    "pass": true,
-   "detail": "1012 results"
+   "detail": "1011 results"
   },
   {
    "test": "REAL tab ai: every result satisfies its rule",
@@ -306,7 +306,7 @@
   {
    "test": "REAL tab latest: every result satisfies its rule",
    "pass": true,
-   "detail": "1430 results"
+   "detail": "1424 results"
   },
   {
    "test": "REAL category ai only",
@@ -316,12 +316,12 @@
   {
    "test": "REAL category devices only",
    "pass": true,
-   "detail": "280"
+   "detail": "275"
   },
   {
    "test": "REAL category games only",
    "pass": true,
-   "detail": "1012"
+   "detail": "1011"
   },
   {
    "test": "REAL category saas only",
@@ -341,17 +341,17 @@
   {
    "test": "REAL os ios only",
    "pass": true,
-   "detail": "216"
+   "detail": "213"
   },
   {
    "test": "REAL os mac only",
    "pass": true,
-   "detail": "64"
+   "detail": "62"
   },
   {
    "test": "REAL os pc only",
    "pass": true,
-   "detail": "1011"
+   "detail": "1010"
   },
   {
    "test": "REAL os web only",
@@ -366,7 +366,7 @@
   {
    "test": "REAL country US only",
    "pass": true,
-   "detail": "1430"
+   "detail": "1424"
   },
   {
    "test": "GLOBAL selection shows only global deals",
@@ -406,7 +406,7 @@
   {
    "test": "REAL store Apple only",
    "pass": true,
-   "detail": "280"
+   "detail": "275"
   },
   {
    "test": "REAL store Epic Games only",
@@ -476,7 +476,7 @@
   {
    "test": "REAL store Steam only",
    "pass": true,
-   "detail": "226"
+   "detail": "225"
   },
   {
    "test": "REAL store itch.io only",
@@ -486,12 +486,12 @@
   {
    "test": "REAL discount 25%+",
    "pass": true,
-   "detail": "997"
+   "detail": "996"
   },
   {
    "test": "REAL discount 50%+",
    "pass": true,
-   "detail": "940"
+   "detail": "939"
   },
   {
    "test": "REAL discount 75%+",

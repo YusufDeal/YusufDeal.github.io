@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T19:33:55.975488+00:00",
+ "generated": "2026-12-08T19:48:16.522949+00:00",
  "sources": [
   {
    "source": "AWS",
@@ -15,8 +15,8 @@
   },
   {
    "source": "Apple",
-   "valid": 280,
-   "duplicate": 111,
+   "valid": 275,
+   "duplicate": 119,
    "file": null,
    "last_ok": null,
    "fetch_status": null,
@@ -195,10 +195,10 @@
   },
   {
    "source": "Steam",
-   "valid": 226,
+   "valid": 225,
    "raw": 240,
    "below_threshold": 1,
-   "duplicate": 23,
+   "duplicate": 24,
    "file": "cheapshark-all.json",
    "last_ok": "2026-12-08T19:33Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
@@ -207,13 +207,13 @@
   },
   {
    "source": "itch.io",
-   "valid": 32,
+   "valid": 31,
+   "expired": 1,
    "file": "itch-on-sale.xml",
    "last_ok": "2026-12-08T19:33Z",
    "fetch_status": "ok",
    "raw": 0,
    "duplicate": 0,
-   "expired": 0,
    "below_threshold": 0,
    "rejected_other": 0
   }
