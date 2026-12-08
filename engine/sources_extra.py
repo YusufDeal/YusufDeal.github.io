@@ -58,8 +58,9 @@ def update_history(deals, now, path=None):
     for d in deals:
         e = h.setdefault(d['id'], dict(title=d['title'], store=d.get('store') or d['source'], os=d['os'], first=t, prices=[]))
         e['last'] = t
-        if not e['prices'] or e['prices'][-1][1] != d['current_price']: e['prices'].append([t, d['current_price']])
-        e['min'] = min(x[1] for x in e['prices'])
+        if d['current_price'] is not None:   # offers with unpublished prices are tracked for freshness only
+            if not e['prices'] or e['prices'][-1][1] != d['current_price']: e['prices'].append([t, d['current_price']])
+            e['min'] = min(x[1] for x in e['prices'])
     cutoff = (now - __import__('datetime').timedelta(days=HIST_KEEP_DAYS)).isoformat(timespec='minutes')
     h = {k: v for k, v in h.items() if v['last'] >= cutoff}
     json.dump(h, open(p, 'w'), separators=(',', ':'))

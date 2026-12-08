@@ -40,7 +40,7 @@ T('site data: ids are unique (no duplicate rows)', len({d['id'] for d in live}) 
 import re as _re
 keys = [_re.sub(r'[^a-z0-9]', '', d['title'].lower()) + '|' + d['os'] for d in live]; T('site data: no title+OS appears twice after dedupe', len(set(keys)) == len(keys), len(keys) - len(set(keys)))
 T('site data: no expired offers', all(not d['expired'] for d in live))
-T('site data: every deal has https link, price and discount 0..100', all(d['url'].startswith('https://') and d['current_price'] is not None and 0 <= d['discount'] <= 100 for d in live))
+T('site data: every deal has an https link; discount is null or 0..100, and never set without an original price', all(d['url'].startswith('https://') and (d['discount'] is None or 0 <= d['discount'] <= 100) and (d['discount'] is None or d['original_price']) for d in live))
 rm = _j.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'sources-removed.json')))
 T('removed sources are logged with reasons', len(rm['removed']) >= 4 and all(r['reason'] for r in rm['removed']))
 json.dump({'run': dt.datetime.now().isoformat(timespec='seconds'), 'passed': sum(r['pass'] for r in R), 'total': len(R), 'results': R}, open(os.path.join(os.path.dirname(__file__), 'report-engine.json'), 'w'), indent=1)

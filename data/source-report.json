@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-08T13:43:19.293230+00:00",
+ "generated": "2026-12-08T15:47:14.855895+00:00",
  "sources": [
+  {
+   "source": "AWS",
+   "valid": 132,
+   "file": null,
+   "last_ok": null,
+   "fetch_status": null,
+   "raw": 0,
+   "duplicate": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "Apple",
+   "valid": 280,
+   "duplicate": 111,
+   "file": null,
+   "last_ok": null,
+   "fetch_status": null,
+   "raw": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
   {
    "source": "Apple App Store (iTunes API)",
    "raw": 50,
@@ -9,6 +33,18 @@
    "fetch_status": "ok",
    "valid": 0,
    "duplicate": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "Epic Games",
+   "valid": 1,
+   "duplicate": 1,
+   "file": null,
+   "last_ok": null,
+   "fetch_status": null,
+   "raw": 0,
    "expired": 0,
    "below_threshold": 0,
    "rejected_other": 0
@@ -39,9 +75,9 @@
   },
   {
    "source": "GOG",
-   "valid": 194,
+   "valid": 193,
    "raw": 240,
-   "duplicate": 46,
+   "duplicate": 47,
    "file": "cheapshark-all.json",
    "last_ok": "2026-12-08T13:43Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
@@ -74,11 +110,35 @@
    "rejected_other": 0
   },
   {
+   "source": "GitHub",
+   "valid": 1,
+   "file": null,
+   "last_ok": null,
+   "fetch_status": null,
+   "raw": 0,
+   "duplicate": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "Google Cloud",
+   "valid": 1,
+   "file": null,
+   "last_ok": null,
+   "fetch_status": null,
+   "raw": 0,
+   "duplicate": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
    "source": "GreenManGaming",
-   "valid": 96,
+   "valid": 84,
    "raw": 240,
-   "below_threshold": 140,
-   "duplicate": 4,
+   "below_threshold": 155,
+   "duplicate": 1,
    "file": "cheapshark-all.json",
    "last_ok": "2026-12-08T13:43Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
@@ -86,11 +146,59 @@
    "rejected_other": 0
   },
   {
+   "source": "IBM Cloud",
+   "valid": 1,
+   "file": null,
+   "last_ok": null,
+   "fetch_status": null,
+   "raw": 0,
+   "duplicate": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "Microsoft",
+   "valid": 1,
+   "file": null,
+   "last_ok": null,
+   "fetch_status": null,
+   "raw": 0,
+   "duplicate": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "Microsoft Azure",
+   "valid": 1,
+   "file": null,
+   "last_ok": null,
+   "fetch_status": null,
+   "raw": 0,
+   "duplicate": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "Spotify",
+   "valid": 1,
+   "file": null,
+   "last_ok": null,
+   "fetch_status": null,
+   "raw": 0,
+   "duplicate": 0,
+   "expired": 0,
+   "below_threshold": 0,
+   "rejected_other": 0
+  },
+  {
    "source": "Steam",
-   "valid": 218,
+   "valid": 226,
    "raw": 240,
    "below_threshold": 1,
-   "duplicate": 21,
+   "duplicate": 23,
    "file": "cheapshark-all.json",
    "last_ok": "2026-12-08T13:43Z",
    "fetch_status": "ok (1200 deals, 20 requests)",

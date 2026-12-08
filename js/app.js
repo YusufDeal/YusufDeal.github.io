@@ -8,9 +8,9 @@ var TABS=F.TABS;
 var DAY=864e5;
 function ts(s){var t=Date.parse(s);return isNaN(t)?null:t}
 function safeUrl(u){try{var x=new URL(u);return x.protocol==='https:'?x.href:null}catch(e){return null}}
-function rel(t){var d=(t-Date.now())/1000,u=[['day',86400],['hour',3600],['minute',60]],f=new Intl.RelativeTimeFormat(lang,{numeric:'auto'});
+var RTF={};function rel(t){var d=(t-Date.now())/1000,u=[['day',86400],['hour',3600],['minute',60]],f=RTF[lang]||(RTF[lang]=new Intl.RelativeTimeFormat(lang,{numeric:'auto'}));
   for(var i=0;i<u.length;i++){if(Math.abs(d)>=u[i][1])return f.format(Math.round(d/u[i][1]),u[i][0])}return f.format(0,'minute')}
-function money(v,c){try{return new Intl.NumberFormat(lang,{style:'currency',currency:c||'USD'}).format(v)}catch(e){return v+' '+c}}
+var FMT={};function money(v,c){var k=lang+'|'+(c||'USD');try{return (FMT[k]||(FMT[k]=new Intl.NumberFormat(lang,{style:'currency',currency:c||'USD'}))).format(v)}catch(e){return v+' '+c}}
 function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 function setLang(l){lang=l;T=window.I18N[l];document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
   try{localStorage.setItem('yd-lang',l)}catch(e){} $('langlabel').textContent=l==='ar'?'EN':'عربي';buildStatic();render()}
@@ -26,7 +26,7 @@ function buildStatic(){
   opts('os',[['',T.os]].concat(F.options(D,'os').map(function(v){return [v,T.osn[v]||v]})));
   opts('cat',[['',T.cat]].concat(F.options(D,'category').map(function(v){return [v,T.cats[v]||v]})));
   opts('store',[['',T.store]].concat(F.options(D,'store').map(function(v){return [v,v]})));
-  var pts=F.options(D,'ptype');opts('ptype',[['',T.ptype]].concat(pts.map(function(v){return [v,T.pt[v]||v]})));$('ptype').hidden=pts.length<2;   /* a type filter with one value would do nothing */
+  var pts=F.options(D,'ptype');opts('ptype',[['',T.ptype]].concat(pts.map(function(v){return [v,T.pt[v]||(T.ptx&&T.ptx[v])||v]})));$('ptype').hidden=pts.length<2;   /* a type filter with one value would do nothing */
   opts('country',[['',T.country]].concat(F.options(D,'country').map(function(v){return [v,T.cn[v]||v]})));
   opts('disc',[['',T.disc],['25','25%+'],['50','50%+'],['75','75%+'],['100','100%']]);
   opts('rate',[['',T.rate],['3','3+'],['4','4+'],['4.5','4.5+']]);
@@ -45,14 +45,15 @@ function card(d){
   if(d.image&&safeUrl(d.image)){var i=el('img');i.src=safeUrl(d.image);i.alt='';i.loading='lazy';i.decoding='async';i.onerror=function(){i.remove()};im.appendChild(i)}
   var bg=el('div','badges');
   if(d.current_price===0)bg.appendChild(el('span','badge b-free',T.free));else if(d.discount>=75)bg.appendChild(el('span','badge b-hot',T.hot));
+  if(d.deal_type)bg.appendChild(el('span','badge b-type',(T.dt&&T.dt[d.deal_type])||d.deal_type));
   var e=d.ends?ts(d.ends):null;if(e&&e-Date.now()<2*DAY&&e>Date.now())bg.appendChild(el('span','badge b-end',T.end));
   im.appendChild(bg);c.appendChild(im);
   var b=el('div','body');b.appendChild(el('h3',null,d.title));
   var m=el('div','meta');m.appendChild(el('span',null,d.developer||T.dev));m.appendChild(el('span',null,d.platforms||T.osn[d.os]));
   m.appendChild(el('span',null,T.cn[d.country]||d.country));b.appendChild(m);
-  var p=el('div','price');p.appendChild(el('span','now',d.current_price===0?T.free:money(d.current_price,d.currency)));
+  var p=el('div','price');p.appendChild(el('span','now',d.current_price==null?T.priceNa:(d.current_price===0?T.free:money(d.current_price,d.currency))));
   if(d.original_price)p.appendChild(el('s',null,money(d.original_price,d.currency)));
-  p.appendChild(el('span','off','-'+d.discount+'%'));b.appendChild(p);
+  if(d.discount!=null)p.appendChild(el('span','off','-'+d.discount+'%'));b.appendChild(p);
   var m2=el('div','meta');
   m2.appendChild(el('span',null,T.rating+': '+(d.rating?d.rating.toFixed(1)+'/5'+(d.rating_label?' ('+d.rating_label+')':''):'n/a')));
   m2.appendChild(el('span',null,d.downloads?String(d.downloads):T.dl));b.appendChild(m2);

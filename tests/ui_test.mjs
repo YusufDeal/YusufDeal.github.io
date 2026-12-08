@@ -10,6 +10,7 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 // static server with request log
 const reqlog=[];let override=null;
 const LIVE=process.env.LIVE_URL||'';
+const ONLY=(process.env.UI_ONLY||'').toLowerCase();   /* optional: run only the pass whose label contains this text */
 const srv=http.createServer(async(q,s)=>{const u=decodeURIComponent(q.url.split('?')[0]);reqlog.push(u);
   if(override&&u==='/data/deals.json'){if(override.delay)await sleep(override.delay);if(override.pass){const b=LIVE?Buffer.from(await (await fetch(LIVE+u,{cache:'no-store'})).arrayBuffer()):fs.readFileSync(path.join(ROOT,u));s.writeHead(200,{'content-type':'application/json'});return s.end(b)}s.writeHead(override.status||200,{'content-type':'application/json'});return s.end(override.body||'')}
   if(LIVE){const r=await fetch(LIVE+(u==='/'?'/index.html':u),{cache:'no-store'});s.writeHead(r.status,{'content-type':r.headers.get('content-type')||'application/octet-stream'});return s.end(Buffer.from(await r.arrayBuffer()))}
@@ -68,7 +69,9 @@ async function suite(P,label){
       T('filter '+id+'='+v+': chip shown + reset shown',s.chips.includes(id)&&s.resetShown);T('filter '+id+'='+v+': applied in '+r[1].toFixed(1)+' ms (<150)',r[0]&&r[1]<150);
       await P.click(`#chips .chip[data-filter="${id}"]`);s=await P.state();T('filter '+id+'='+v+': removable via chip (back to all)',s.total===E().length&&!s.chips.includes(id),s.total)}}
   T('category dropdown offers only categories that exist in the data',JSON.stringify((await optsOf('cat')).sort())===JSON.stringify([...new Set(live.map(d=>d.category))].sort()),(await optsOf('cat')).join());
-  T('type filter hidden while data has a single type',await P.ev_("document.getElementById('ptype').hidden===true"));
+  const ptypes=[...new Set(live.map(d=>d.product_type||'digital'))];
+  T('type filter visibility matches the data (hidden only when a single type exists)',(await P.ev_("document.getElementById('ptype').hidden"))===(ptypes.length<2),ptypes.length+' types');
+  if(ptypes.length>1)T('type dropdown offers only types that exist in the data',JSON.stringify((await optsOf('ptype')).sort())===JSON.stringify(ptypes.slice().sort()),(await optsOf('ptype')).join());
   await P.click('#freeonly');s=await P.state();check('free-now checkbox (real click)',s,{free:true});T('free checkbox: chip shown',s.chips.includes('freeonly'));
   s=await P.state();T('free checkbox: every card shows Free price',s.cards.every(c=>c.free));
   await P.click('#freeonly');s=await P.state();T('free checkbox: unchecking restores all',s.total===E().length);
@@ -119,7 +122,7 @@ async function suite(P,label){
   const dataReq=P.ev.net.filter(u=>u.includes('data/deals.json')).length;T('network: deals.json requested exactly once (filters do not refetch)',dataReq===1,'requests='+dataReq);
   T('network: no third-party script/css/api calls',P.ev.net.filter(u=>!u.startsWith('http://localhost')&&!u.startsWith('data:')&&!u.startsWith('about:')&&!/\.(jpg|jpeg|png|webp|gif|ico)(\?|$)/i.test(u)).length===0,P.ev.net.filter(u=>!u.startsWith('http://localhost')&&!/\.(jpg|jpeg|png|webp|gif|ico)(\?|$)/i.test(u)).slice(0,3).join(' '));
 }
-for(const [lab,w,h,m] of [['desktop 1280x900',1280,900,false],['mobile 390x844',390,844,true]]){const P=await newPage(w,h,m);try{await suite(P,lab)}catch(e){CUR=lab;T('suite crashed',false,e.message+' | console: '+P.ev.console.concat(P.ev.exc).join(' || '))}P.close()}
+for(const [lab,w,h,m] of [['desktop 1280x900',1280,900,false],['mobile 390x844',390,844,true]]){if(ONLY&&!lab.toLowerCase().includes(ONLY))continue;const P=await newPage(w,h,m);try{await suite(P,lab)}catch(e){CUR=lab;T('suite crashed',false,e.message+' | console: '+P.ev.console.concat(P.ev.exc).join(' || '))}P.close()}
 // ---- edge-case fixtures (SYNTHETIC, tests only): served through the same server by overriding deals.json for this page only
 CUR='edge cases (synthetic fixture)';
 const fx=(o)=>Object.assign({source:'FixSrc',store:'FixStore',title:'x',developer:null,image:null,os:'pc',platforms:'PC',category:'games',kind:'discount',original_price:10,current_price:5,currency:'USD',discount:50,rating:null,popularity:1,published:null,ends:null,url:'https://example.com/a',country:'US',verified:'source-reported',id:Math.random().toString(36).slice(2)},o);
@@ -136,7 +139,7 @@ override={body:JSON.stringify({generated:new Date().toISOString(),count:6,deals:
  await P.type('dup');const s2=await P.state();T('search finds duplicate-source product by other store name',s2.total===1);
  P.close()}
 // loading state (YDS): visible while data is pending, hidden after load, hidden on failure; also with a slow source, in AR and EN, desktop and mobile
-for(const [lab,w,h,m,lg] of [['desktop EN',1280,900,false,'en'],['mobile AR',390,844,true,'ar']]){override={delay:1500,pass:true};
+for(const [lab,w,h,m,lg] of [['desktop EN',1280,900,false,'en'],['mobile AR',390,844,true,'ar']]){if(ONLY&&!lab.toLowerCase().includes(ONLY))continue;override={delay:1500,pass:true};
  const P=await newPage(w,h,m,lg);await P.send('Page.navigate',{url:`http://localhost:${PORT}/index.html`});await sleep(700);
  const a=await P.ev_("(function(){var x=document.getElementById('loading');return {exists:!!x,vis:!!x&&!x.hidden&&x.getBoundingClientRect().height>0,txt:x?x.textContent:'',cards:document.querySelectorAll('#grid .card').length}})()");
  T('loading state visible while data is pending; only pre-rendered static cards present ('+lab+')',a.exists&&a.vis&&a.cards<=24&&a.txt.length>5,JSON.stringify(a));

@@ -30,7 +30,7 @@ def gamerpower(fname):
         out.append(dict(source='GamerPower', source_url='https://www.gamerpower.com', title=re.sub(r'\s*\((?:[^)]*)\)?\s*Giveaway$|\s*Giveaway$', '', g['title']).strip(),
             developer=None, image=g.get('image') or g.get('thumbnail'), os=os_, platforms=plats,
             category='games', gp_type={'Game': 'game', 'DLC': 'dlc_loot', 'Loot': 'dlc_loot', 'Early Access': 'early_access', 'Beta': 'early_access'}.get(g.get('type'), 'other'),
-            kind='free_claim', original_price=money(g.get('worth')), current_price=0.0, currency='USD', discount=100,
+            kind='free_claim', original_price=money(g.get('worth')), current_price=0.0, currency='USD', discount=100 if money(g.get('worth')) else None,
             rating=None, downloads=None, popularity=g.get('users'), published=iso(g.get('published_date')),
             ends=iso(g['end_date']) if g.get('end_date') not in (None, 'N/A') else None,
             url=g.get('open_giveaway_url'), country='GLOBAL', verified='source-reported',
@@ -85,6 +85,30 @@ def epic():
 
 ADAPTERS = [sources_extra.itunes, lambda: gamerpower('gamerpower-all.json'), cheapshark, epic]
 
+# Brand offers (data/brands.json) merged into the main feed so the iOS, Mac, AI and SaaS sections are not empty.
+# Mapping is mechanical and honest: nothing is invented, unknown prices stay null, and 'now free' stays claim-only.
+BRAND_OS = {'Tablets': 'ios', 'Smartphones': 'ios', 'Accessories': 'ios', 'Desktops': 'mac', 'Laptops': 'mac',
+            'Gaming': 'pc', 'AI Tools': 'web', 'Cloud Services': 'web', 'Software': 'web', 'Subscriptions': 'web'}
+BRAND_CAT = {'Gaming': 'games', 'AI Tools': 'ai', 'Cloud Services': 'saas', 'Subscriptions': 'saas', 'Software': 'software'}
+BRAND_KIND = {'Free Plan': 'free_plan', 'Free Trial': 'free_trial'}
+BRAND_SRC = {'aws-free-tier': 'AWS Free Tier', 'steam-specials': 'Steam Specials', 'epic-free': 'Epic Games', 'apple-refurb': 'Apple Refurbished', 'programs': 'Official Program'}
+def brand_deals():
+    out = []
+    for b in (load('brands.json') or {}).get('deals', []):
+        if not isinstance(b, dict) or not b.get('url') or not b.get('product'): continue
+        op, cp = b.get('original_price'), b.get('current_price')
+        disc = b.get('discount') if (op and cp is not None) else None   # discount only when both prices are published
+        out.append(dict(source=BRAND_SRC.get(b.get('source_id'), b.get('source_id') or 'Brand'), store=b.get('brand_name'),
+            source_url=b.get('source_url'), title=b['product'], developer=b.get('brand_name'), image=None,
+            os=BRAND_OS.get(b.get('product_type'), 'web'), platforms=None,
+            category=BRAND_CAT.get(b.get('product_type'), 'devices'),
+            kind=BRAND_KIND.get(b.get('deal_type'), 'offer'), deal_type=b.get('deal_type'),
+            original_price=op, current_price=cp, currency=b.get('currency') or 'USD', discount=disc,
+            rating=None, downloads=None, popularity=0, published=b.get('first_seen'), ends=b.get('ends'),
+            url=b['url'], country='GLOBAL' if 'Global' in (b.get('regions') or []) else 'US', verified='source-reported',
+            note=b.get('claim') or 'Official brand offer.'))
+    return out
+
 def write_source_report(shown, rejected):
     fs = load('fetch-status.json') or {}; last_ok = fs.get('last_ok', {}); status = fs.get('status', {})
     lc = (load('link-check.json') or {}).get('results', {})
@@ -110,20 +134,22 @@ def main():
         try: r = a()
         except Exception as ex: r = []; report.append(str(ex))
         deals += r
+    deals += brand_deals()
     seen, uniq = {}, []
     for d in deals:   # dedupe by normalized title + os; keep the better (higher discount, then cheaper); remember every other place
         k = re.sub(r'[^a-z0-9]', '', d['title'].lower()) + '|' + d['os']
         lab = d.get('store') or d['source']
+        dk = (d.get('discount') or 0, -(d['current_price'] or 0))
         if k in seen:
-            o = uniq[seen[k]]; st(lab if (d['discount'], -d['current_price']) <= (o['discount'], -o['current_price']) else (o.get('store') or o['source']), 'duplicate'); alts = set(filter(None, (o.get('also_seen_in') or '').split(', ')))
-            if (d['discount'], -d['current_price']) > (o['discount'], -o['current_price']):
+            o = uniq[seen[k]]; ok_ = (o.get('discount') or 0, -(o['current_price'] or 0)); st(lab if dk <= ok_ else (o.get('store') or o['source']), 'duplicate'); alts = set(filter(None, (o.get('also_seen_in') or '').split(', ')))
+            if dk > ok_:
                 alts.add(o.get('store') or o['source']); alts.discard(lab); d['also_seen_in'] = ', '.join(sorted(alts)); uniq[seen[k]] = d
             else:
                 alts.add(lab); o['also_seen_in'] = ', '.join(sorted(alts - {o.get('store') or o['source']}))
             continue
         seen[k] = len(uniq); uniq.append(d)
     for d in uniq:
-        d['product_type'] = 'digital'   # every connected source sells digital goods; physical goods need a physical-goods source
+        if 'product_type' not in d: d['product_type'] = 'digital'   # store sources sell digital goods; brand offers keep their own product_type
         d['id'] = hashlib.sha1((d['title'] + d['os'] + d['source'] + (d.get('store') or '')).encode()).hexdigest()[:10]
         if d['ends']:
             try: d['expired'] = datetime.fromisoformat(d['ends'].replace('Z', '+00:00')) < NOW
