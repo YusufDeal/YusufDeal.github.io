@@ -1,0 +1,97 @@
+{
+ "when": "2026-12-08T23:14:20.729Z",
+ "passed": 18,
+ "total": 18,
+ "results": [
+  {
+   "test": "expired hidden by default",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "expired shown when asked",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "saudi filter: SA + GLOBAL only",
+   "pass": true,
+   "detail": "a,c,e,f"
+  },
+  {
+   "test": "egypt filter: EG + GLOBAL only",
+   "pass": true,
+   "detail": "b,c,f"
+  },
+  {
+   "test": "confirmed only = confirmed WITH evidence date",
+   "pass": true,
+   "detail": "b"
+  },
+  {
+   "test": "no evidence date means never confirmed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "free delivery filter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "first order excludes existing-customer codes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "discount percent threshold",
+   "pass": true,
+   "detail": "b,f"
+  },
+  {
+   "test": "search by store (arabic-normalized) and code",
+   "pass": true,
+   "detail": "a"
+  },
+  {
+   "test": "sort newest / ending soon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "active filters list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "status: expired only after end date",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "real file: coupons array + probed sources present",
+   "pass": true,
+   "detail": "20 sources"
+  },
+  {
+   "test": "real file: every source has a store, country, url and reason",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "real file: sources cover Saudi and Egypt",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "real file: no confirmed code without verification evidence",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "real file: no expired code without an end date",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

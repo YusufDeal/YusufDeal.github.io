@@ -12,6 +12,7 @@ const reqlog=[];let override=null;
 const LIVE=process.env.LIVE_URL||'';
 const ONLY=(process.env.UI_ONLY||'').toLowerCase();   /* optional: run only the pass whose label contains this text */
 const srv=http.createServer(async(q,s)=>{const u=decodeURIComponent(q.url.split('?')[0]);reqlog.push(u);
+  if(override&&override.cp!==undefined&&u==='/data/coupons.json'){s.writeHead(override.cpStatus||200,{'content-type':'application/json'});return s.end(override.cp||'')}
   if(override&&u==='/data/deals.json'){if(override.delay)await sleep(override.delay);if(override.pass){const b=LIVE?Buffer.from(await (await fetch(LIVE+u,{cache:'no-store'})).arrayBuffer()):fs.readFileSync(path.join(ROOT,u));s.writeHead(200,{'content-type':'application/json'});return s.end(b)}s.writeHead(override.status||200,{'content-type':'application/json'});return s.end(override.body||'')}
   if(LIVE){const r=await fetch(LIVE+(u==='/'?'/index.html':u),{cache:'no-store'});s.writeHead(r.status,{'content-type':r.headers.get('content-type')||'application/octet-stream'});return s.end(Buffer.from(await r.arrayBuffer()))}
   let f=path.join(ROOT,u==='/'?'index.html':u);if(!f.startsWith(ROOT)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){s.writeHead(404);return s.end('nf')}
@@ -145,7 +146,7 @@ async function suite(P,label){
   await P.click('#tabs button[data-tab="latest"]');await P.sel('store','Steam');await P.sel('disc','75');await P.sel('sort','disc');await sleep(300);
   const shot=await P.send('Page.captureScreenshot',{format:'png'});fs.writeFileSync('/downloads/research/filters-'+label.split(' ')[0]+'.png',Buffer.from(shot.result.data,'base64'));await P.click('#reset');
   // layout
-  const lay=await P.ev_("({sw:document.documentElement.scrollWidth,iw:window.innerWidth,minH:Math.min.apply(null,[].slice.call(document.querySelectorAll('.filters select:not([hidden]):not(.geo-native),.filters .geo-btn,.filters input[type=search]:not(.geo-search),   /* the country-picker search lives in the closed panel (height 0 until opened) */.resetbtn:not([hidden]),#tabs button')).map(function(e){return e.getBoundingClientRect().height}))})");
+  const lay=await P.ev_("({sw:document.documentElement.scrollWidth,iw:window.innerWidth,minH:Math.min.apply(null,[].slice.call(document.querySelectorAll('.filters select:not([hidden]):not(.geo-native),.filters .geo-btn,.filters input[type=search]:not(.geo-search),   /* the country-picker search lives in the closed panel (height 0 until opened) */.resetbtn:not([hidden]),#tabs button')).filter(function(e){return !e.closest('[hidden]')}).map(function(e){return e.getBoundingClientRect().height}))})");
   T('no horizontal page overflow',lay.sw<=lay.iw+1,`scrollWidth=${lay.sw} width=${lay.iw}`);T('touch targets >= 40px high',lay.minH>=40,'min='+Math.round(lay.minH));
   T('console: no errors or warnings',P.ev.console.length===0&&P.ev.exc.length===0,P.ev.console.concat(P.ev.exc).slice(0,3).join(' || '));
   const dataReq=P.ev.net.filter(u=>u.includes('data/deals.json')).length;T('network: deals.json requested exactly once (filters do not refetch)',dataReq===1,'requests='+dataReq);
@@ -181,6 +182,65 @@ override=null;
 {const P=await newPage(1280,900,false,'en');await P.send('Network.setBlockedURLs',{urls:['*dealfilter.js']});await P.goto(`http://localhost:${PORT}/index.html`).catch(()=>{});await sleep(800);const b=await P.ev_("(function(){var e=document.getElementById('empty');return {shown:!e.hidden,txt:document.getElementById('emptymsg').textContent}})()");T('script file blocked/missing: clear fallback message, not a blank page',b.shown&&b.txt.length>20,b.txt.slice(0,60));P.close()}
 override={status:500,body:'oops'};
 {const P=await newPage(1280,900,false);await P.goto(`http://localhost:${PORT}/index.html`).catch(()=>{});await sleep(500);const s=await P.state();T('data load failure shows a clear message (no blank page)',s.emptyShown&&s.emptyMsg.length>5,s.emptyMsg);P.close()}
+override=null;
+// ---- coupons section (real data: honest empty state + sources; synthetic fixture: cards, badges, filters, copy, expired)
+CUR='coupons (real data)';
+{const P=await newPage(1280,900,false);await P.goto(`http://localhost:${PORT}/index.html`);await sleep(900);
+ const st=await P.ev_(`(function(){var g=function(i){return document.getElementById(i)};return {
+   loadingHidden:g('cp-loading').hidden,errHidden:g('cp-error').hidden,emptyShown:!g('cp-empty').hidden,emptyMsg:g('cp-emptymsg').textContent,
+   cards:document.querySelectorAll('#cp-grid .cpcard').length,sources:document.querySelectorAll('#cp-sources li').length,
+   filters:['cp-q','cp-store','cp-country','cp-dtype','cp-disc','cp-aud','cp-verified','cp-sort','cp-showexp'].every(function(i){return !!g(i)}),
+   resetHidden:g('cp-reset').hidden,head:g('cp-h').textContent}})()`);
+ T('coupons section loads, loading hidden, no error',st.loadingHidden&&st.errHidden);
+ T('real data has no verified coupons: honest empty state, zero cards (nothing invented)',st.cards===0&&st.emptyShown&&st.emptyMsg.length>20,st.emptyMsg.slice(0,50));
+ T('sources transparency list shows all probed stores',st.sources>=20,st.sources);
+ T('all coupon filters present, reset hidden with no active filters',st.filters&&st.resetHidden);
+ T('coupons section console clean',P.ev.console.length===0&&P.ev.exc.length===0,P.ev.console.concat(P.ev.exc).join(' | '));
+ const h0=st.head;await P.click('#lang');await sleep(200);
+ const h1=await P.ev_("document.getElementById('cp-h').textContent");
+ T('language switch re-renders coupons section (yd-lang event)',h1!==h0&&h1.length>3,h0+' -> '+h1);
+ await P.click('#lang');P.close()}
+CUR='coupons (synthetic fixture)';
+const cpfx=(o)=>Object.assign({id:'c'+Math.random().toString(36).slice(2),store:'Fixture Store',code:'FIX10',title:'fixture',discount_type:'percent',discount_value:10,currency:'SAR',country:['SA'],category:'shopping',ends:new Date(NOW+10*DAY).toISOString(),min_spend:null,terms:'fixture terms',audience:'all',source_url:'https://example.com/x',verified:'unverified',last_verified:null,first_seen:new Date(NOW-2*DAY).toISOString()},o);
+override={pass:true,cp:JSON.stringify({generated:new Date().toISOString(),coupons:[
+ cpfx({id:'ca',store:'Alpha SA',code:'ALPHA25',discount_value:25,verified:'confirmed',last_verified:new Date(NOW-3600e3).toISOString()}),
+ cpfx({id:'cb',store:'Beta EG',code:'BETA20',discount_value:20,country:['EG']}),
+ cpfx({id:'cc',store:'Gamma SA',code:'GAMMA10',discount_value:10}),
+ cpfx({id:'cd',store:'Old SA',code:'OLD10',ends:new Date(NOW-DAY).toISOString()}),
+ cpfx({id:'ce',store:'US Only',code:'US10',country:['US']})],sources:[{store:'Alpha SA',country:'SA',status:'ok',http:200,reason:'fixture'}]})};
+{const P=await newPage(1280,900,false);await P.goto(`http://localhost:${PORT}/index.html`);await sleep(900);
+ const cards=()=>P.ev_("[].slice.call(document.querySelectorAll('#cp-grid .cpcard')).map(function(c){return {store:c.querySelector('.cp-head strong').textContent,ver:c.querySelector('.cp-ver').textContent,ok:c.querySelector('.cp-ver').classList.contains('ok'),code:c.querySelector('.cp-code code').textContent,copy:!!c.querySelector('.cp-copy'),use:!!c.querySelector('.cp-use')}})");
+ let cs=await cards();
+ T('fixture: active coupons render as cards, expired hidden by default',cs.length===4&&!cs.some(c=>c.store==='Old SA'),JSON.stringify(cs.map(c=>c.store)));
+ T('fixture: confirmed-with-evidence badge only on the evidenced code',cs.filter(c=>c.ok).length===1&&cs.find(c=>c.ok).store==='Alpha SA',JSON.stringify(cs.map(c=>c.store+':'+c.ok)));
+ T('fixture: unverified cards carry the unverified badge',cs.filter(c=>!c.ok).length===3&&cs.every(c=>c.ver.length>2));
+ T('fixture: every card has code + copy button + use link',cs.every(c=>c.code.length>3&&c.copy&&c.use));
+ T('fixture: count line shows the coupon count',await P.ev_("/^4 /.test(document.getElementById('cp-count').textContent)"));
+ await P.ev_("(function(){var s=document.getElementById('cp-country');s.value='SA';s.dispatchEvent(new Event('change',{bubbles:true}))})()");await sleep(150);
+ cs=await cards();T('country filter Saudi: SA stores only, US excluded',cs.length===2&&cs.every(c=>/SA/.test(c.store)),JSON.stringify(cs.map(c=>c.store)));
+ T('reset button appears once a filter is active',await P.ev_("!document.getElementById('cp-reset').hidden"));
+ await P.ev_("(function(){var s=document.getElementById('cp-verified');s.value='confirmed';s.dispatchEvent(new Event('change',{bubbles:true}))})()");await sleep(150);
+ cs=await cards();T('confirmed-only filter keeps only the evidenced code',cs.length===1&&cs[0].store==='Alpha SA');
+ await P.click('#cp-reset');await sleep(150);
+ cs=await cards();T('reset restores all active coupons and hides itself',cs.length===4&&await P.ev_("document.getElementById('cp-reset').hidden"));
+ await P.ev_("(function(){var s=document.getElementById('cp-showexp');s.checked=true;s.dispatchEvent(new Event('change',{bubbles:true}))})()");await sleep(150);
+ cs=await cards();T('show-expired reveals the expired code',cs.length===5&&cs.some(c=>c.store==='Old SA'));
+ await P.ev_("(function(){var s=document.getElementById('cp-showexp');s.checked=false;s.dispatchEvent(new Event('change',{bubbles:true}))})()");
+ await P.ev_("(function(){var s=document.getElementById('cp-q');s.value='BETA20';s.dispatchEvent(new Event('input',{bubbles:true}))})()");await sleep(300);
+ cs=await cards();T('search by code finds the coupon',cs.length===1&&cs[0].store==='Beta EG');
+ await P.ev_("(function(){var s=document.getElementById('cp-q');s.value='';s.dispatchEvent(new Event('input',{bubbles:true}))})()");
+ await P.ev_("(function(){var s=document.getElementById('cp-disc');s.value='20';s.dispatchEvent(new Event('change',{bubbles:true}))})()");await sleep(150);
+ cs=await cards();T('minimum discount filter keeps >=20% only',cs.length===2&&cs.every(c=>/Alpha|Beta/.test(c.store)),JSON.stringify(cs.map(c=>c.store)));
+ const cpShot=await P.send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true});fs.writeFileSync('/downloads/research/coupons-fixture-desktop.png',Buffer.from(cpShot.result.data,'base64'));
+ T('fixture UI: console clean',P.ev.console.length===0&&P.ev.exc.length===0,P.ev.console.concat(P.ev.exc).join(' | '));P.close()}
+{const P=await newPage(390,844,true,'ar');await P.send('Page.navigate',{url:`http://localhost:${PORT}/index.html`});await sleep(900);
+ const n=await P.ev_("document.querySelectorAll('#cp-grid .cpcard').length");
+ T('fixture renders on mobile Arabic too',n===4,'cards='+n);
+ const mshot=await P.send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true});fs.writeFileSync('/downloads/research/coupons-fixture-mobile-ar.png',Buffer.from(mshot.result.data,'base64'));P.close()}
+override={pass:true,cp:'oops',cpStatus:500};
+{const P=await newPage(1280,900,false);await P.goto(`http://localhost:${PORT}/index.html`).catch(()=>{});await sleep(900);
+ const b=await P.ev_(`(function(){return {err:!document.getElementById('cp-error').hidden,txt:document.getElementById('cp-error').textContent,deals:document.querySelectorAll('#grid .card').length,ld:document.getElementById('cp-loading').hidden}})()`);
+ T('coupons.json failure: honest error message, loading hidden, main deals unaffected',b.err&&b.txt.length>10&&b.ld&&b.deals>0,b.txt.slice(0,60)+' deals='+b.deals);P.close()}
 override=null;
 const p=R.filter(r=>r.pass).length;fs.writeFileSync(path.join(ROOT,'tests','report-ui.json'),JSON.stringify({run:new Date().toISOString(),browser:ver.Browser,passed:p,total:R.length,results:R},null,1));
 console.log('UI TESTS PASSED '+p+' / '+R.length+' on '+ver.Browser);chrome.kill();srv.close();process.exit(p===R.length?0:1);

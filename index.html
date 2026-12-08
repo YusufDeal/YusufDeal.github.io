@@ -208,6 +208,30 @@
 <script src="js/i18n.js"></script>
 <script src="js/dealfilter.js"></script>
 <script src="js/app.js"></script>
+<section class="bd wrap" id="cp" aria-labelledby="cp-h">
+ <h2 id="cp-h">كوبونات الخصم | Discount Coupons</h2>
+ <p class="bd-sub" id="cp-sub"></p>
+ <form class="filters bd-filters" id="cp-form">
+  <input class="search" id="cp-q" type="search" autocomplete="off">
+  <select id="cp-country" aria-label="Country"></select>
+  <select id="cp-store" aria-label="Store"></select>
+  <select id="cp-dtype" aria-label="Discount type"></select>
+  <select id="cp-disc" aria-label="Discount value"></select>
+  <select id="cp-aud" aria-label="Audience"></select>
+  <select id="cp-verified" aria-label="Verification"></select>
+  <select id="cp-sort" aria-label="Sort"></select>
+  <label class="chk"><input type="checkbox" id="cp-showexp"> <span id="cp-showexp-label"></span></label>
+  <button type="button" class="resetbtn" id="cp-reset" hidden></button>
+ </form>
+ <p class="count" id="cp-count" aria-live="polite"></p>
+ <p class="loadmsg" id="cp-loading" role="status">جارٍ تحميل الكوبونات… | Loading coupons…</p>
+ <p class="empty" id="cp-error" role="alert" hidden></p>
+ <div class="grid" id="cp-grid"></div>
+ <div class="empty" id="cp-empty" hidden><p id="cp-emptymsg"></p></div>
+ <div class="more" id="cp-more-wrap" hidden><button type="button" class="resetbtn" id="cp-more">المزيد | More</button></div>
+ <details class="bd-dir"><summary id="cpsrc">مصادر الكوبونات | Coupon sources</summary><ul class="bd-brands" id="cp-sources"></ul></details>
+</section>
+<script src="js/coupons.js"></script>
 <script src="js/brands.js"></script>
 </body>
 </html>

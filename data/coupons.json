@@ -1,0 +1,186 @@
+{
+ "generated": "2026-12-08T23:17:40.199454+00:00",
+ "coupons": [],
+ "sources": [
+  {
+   "store": "Amazon.sa",
+   "country": "SA",
+   "url": "https://www.amazon.sa/gp/goldbox",
+   "http": 405,
+   "status": "no_lawful_source",
+   "reason": "no public coupons API/RSS; terms forbid extraction",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Noon Saudi",
+   "country": "SA",
+   "url": "https://www.noon.com/saudi-en/",
+   "http": null,
+   "status": "no_lawful_source",
+   "reason": "unreachable from scripts; no public coupons feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Jarir",
+   "country": "SA",
+   "url": "https://www.jarir.com/sa-en",
+   "http": 200,
+   "status": "no_lawful_source",
+   "reason": "bot-blocked (403); no public coupons feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Extra",
+   "country": "SA",
+   "url": "https://www.extra.com/en-sa/offers/c/1",
+   "http": 200,
+   "status": "no_lawful_source",
+   "reason": "page loads; offers are not coupon codes; terms forbid extraction",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Carrefour Saudi",
+   "country": "SA",
+   "url": "https://www.carrefourksa.com/",
+   "http": null,
+   "status": "no_lawful_source",
+   "reason": "SPA with private API; no public coupons feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Namshi",
+   "country": "SA",
+   "url": "https://www.namshi.com/saudi-en/offers/",
+   "http": null,
+   "status": "no_lawful_source",
+   "reason": "unreachable from scripts; no public coupons feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "HungerStation",
+   "country": "SA",
+   "url": "https://hungerstation.com/sa-en",
+   "http": 200,
+   "status": "no_lawful_source",
+   "reason": "vouchers are in-app only; no public feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Jahez",
+   "country": "SA",
+   "url": "https://jahez.sa/",
+   "http": null,
+   "status": "no_lawful_source",
+   "reason": "unreachable from scripts; app-only offers",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "The Chefz",
+   "country": "SA",
+   "url": "https://thechefz.co/",
+   "http": 200,
+   "status": "no_lawful_source",
+   "reason": "app-only offers; no public feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Talabat Saudi",
+   "country": "SA",
+   "url": "https://www.talabat.com/saudi",
+   "http": 404,
+   "status": "no_lawful_source",
+   "reason": "bot-blocked (403); vouchers in-app only",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Alsaif Gallery",
+   "country": "SA",
+   "url": "https://www.alsaifgallery.com/sa_en",
+   "http": 404,
+   "status": "no_lawful_source",
+   "reason": "no public coupons feed found",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Amazon.eg",
+   "country": "EG",
+   "url": "https://www.amazon.eg/gp/goldbox",
+   "http": 405,
+   "status": "no_lawful_source",
+   "reason": "no public coupons API/RSS; terms forbid extraction",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Noon Egypt",
+   "country": "EG",
+   "url": "https://www.noon.com/egypt-en/",
+   "http": null,
+   "status": "no_lawful_source",
+   "reason": "unreachable from scripts; no public coupons feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Jumia Egypt",
+   "country": "EG",
+   "url": "https://www.jumia.com.eg/mlp-deals/",
+   "http": 410,
+   "status": "no_lawful_source",
+   "reason": "bot-blocked (403); no public coupons feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "B.TECH",
+   "country": "EG",
+   "url": "https://btech.com/en/offers",
+   "http": 200,
+   "status": "no_lawful_source",
+   "reason": "page loads; offers are not coupon codes; terms forbid extraction",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Carrefour Egypt",
+   "country": "EG",
+   "url": "https://www.carrefouregypt.com/mafegy/en/offers",
+   "http": null,
+   "status": "no_lawful_source",
+   "reason": "page loads; offers are not coupon codes; terms forbid extraction",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Talabat Egypt",
+   "country": "EG",
+   "url": "https://www.talabat.com/egypt",
+   "http": 200,
+   "status": "no_lawful_source",
+   "reason": "bot-blocked (403); vouchers in-app only",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "elmenus",
+   "country": "EG",
+   "url": "https://www.elmenus.com/",
+   "http": 200,
+   "status": "no_lawful_source",
+   "reason": "app-only offers; no public feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Rabbit",
+   "country": "EG",
+   "url": "https://www.rabbitmart.com/",
+   "http": 200,
+   "status": "no_lawful_source",
+   "reason": "app-only offers; no public feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  },
+  {
+   "store": "Breadfast",
+   "country": "EG",
+   "url": "https://breadfast.com/",
+   "http": 200,
+   "status": "no_lawful_source",
+   "reason": "page loads; no public coupons feed",
+   "checked_at": "2026-12-08T23:17:40.199454+00:00"
+  }
+ ]
+}

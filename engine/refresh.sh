@@ -6,6 +6,8 @@ python3 engine/fetch.py >/dev/null
 python3 engine/normalize.py
 # Official Brand Deals runs on its own: if it fails, the main deals still publish and the failure is logged
 python3 engine/brands.py || echo "brands engine failed (main deals unaffected)"
+# Coupons registry probe: own data file, own failure domain
+python3 engine/coupons.py || echo "coupons probe failed (deals unaffected)"
 changed=$(python3 - << 'PY'
 import json, subprocess
 def head(p):
@@ -14,8 +16,11 @@ def head(p):
 def now(p): return json.load(open(p))
 def core(p, d):
     if isinstance(d, dict) and (p.endswith('deals.json') or p.endswith('brands.json')): d = {k: v for k, v in d.items() if k != 'generated'}
+    if isinstance(d, dict) and p.endswith('coupons.json'):
+        d = dict(d); d.pop('generated', None)
+        d['sources'] = [{k: v for k, v in s.items() if k not in ('checked_at', 'http')} for s in d.get('sources', [])]
     return d
-diff = [p for p in ('data/deals.json', 'data/price-history.json', 'data/source-report.json', 'data/deal-history.json', 'data/brands.json') if core(p, head(p)) != core(p, now(p))]
+diff = [p for p in ('data/deals.json', 'data/price-history.json', 'data/source-report.json', 'data/deal-history.json', 'data/brands.json', 'data/coupons.json') if core(p, head(p)) != core(p, now(p))]
 print(' '.join(diff))
 PY
 )

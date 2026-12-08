@@ -132,3 +132,16 @@ button.geo-head:hover{background:var(--surface-2)}
 .geo-sep{border-top:1px solid var(--border);margin:4px 6px}
 .geo-none{padding:12px;color:var(--text-2);font-size:var(--fs-sm);text-align:center}
 .geo-tag{white-space:nowrap}
+
+/* Coupons */
+.cp-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cp-ver{font-size:var(--fs-xs);font-weight:800;padding:3px 9px;border-radius:var(--r-pill)}
+.cp-ver.ok{background:#157347;color:#fff}
+.cp-ver.no{background:var(--surface-2);color:var(--text-2);box-shadow:inset 0 0 0 1px var(--border)}
+.cp-title{margin:0;font-size:var(--fs-sm);color:var(--text)}
+.cp-code{display:flex;gap:8px;align-items:center}
+.cp-code code{flex:1;background:var(--surface-2);border:1px dashed var(--border);border-radius:8px;padding:8px 10px;font-size:var(--fs-md);font-weight:800;letter-spacing:.06em;text-align:center;direction:ltr}
+.cp-copy{border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:8px;padding:8px 12px;font:inherit;font-size:var(--fs-sm);font-weight:700;cursor:pointer;min-height:44px}
+.cp-copy:hover{border-color:var(--link)}
+.cp-disc{font-weight:800;color:var(--link)}
+.cp-terms{margin:0;font-size:var(--fs-xs);color:var(--text-2)}

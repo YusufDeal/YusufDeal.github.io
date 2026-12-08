@@ -1,8 +1,8 @@
 {
- "run": "2026-12-08T19:43:40.438Z",
+ "run": "2026-12-08T23:16:16.434Z",
  "browser": "Chrome/157.0.8103.78",
- "passed": 742,
- "total": 742,
+ "passed": 763,
+ "total": 763,
  "results": [
   {
    "viewport": "desktop 1280x900",
@@ -30,9 +30,9 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "tab best: count = 940",
+   "test": "tab best: count = 939",
    "pass": true,
-   "detail": "ui=940 expected=940"
+   "detail": "ui=939 expected=939"
   },
   {
    "viewport": "desktop 1280x900",
@@ -66,9 +66,9 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "tab ios: count = 216",
+   "test": "tab ios: count = 213",
    "pass": true,
-   "detail": "ui=216 expected=216"
+   "detail": "ui=213 expected=213"
   },
   {
    "viewport": "desktop 1280x900",
@@ -84,9 +84,9 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "tab pc: count = 1012",
+   "test": "tab pc: count = 1010",
    "pass": true,
-   "detail": "ui=1012 expected=1012"
+   "detail": "ui=1010 expected=1010"
   },
   {
    "viewport": "desktop 1280x900",
@@ -102,9 +102,9 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "tab mac: count = 64",
+   "test": "tab mac: count = 62",
    "pass": true,
-   "detail": "ui=64 expected=64"
+   "detail": "ui=62 expected=62"
   },
   {
    "viewport": "desktop 1280x900",
@@ -120,9 +120,9 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "tab games: count = 1013",
+   "test": "tab games: count = 1011",
    "pass": true,
-   "detail": "ui=1013 expected=1013"
+   "detail": "ui=1011 expected=1011"
   },
   {
    "viewport": "desktop 1280x900",
@@ -174,15 +174,15 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "tab ending: count = 23",
+   "test": "tab ending: count = 22",
    "pass": true,
-   "detail": "ui=23 expected=23"
+   "detail": "ui=22 expected=22"
   },
   {
    "viewport": "desktop 1280x900",
    "test": "tab ending: every visible card matches the filter",
    "pass": true,
-   "detail": "cards=23"
+   "detail": "cards=22"
   },
   {
    "viewport": "desktop 1280x900",
@@ -192,9 +192,9 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "tab latest: count = 1431",
+   "test": "tab latest: count = 1424",
    "pass": true,
-   "detail": "ui=1431 expected=1431"
+   "detail": "ui=1424 expected=1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -228,7 +228,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=android: applied in 1.5 ms (<150)",
+   "test": "filter os=android: applied in 1.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -236,13 +236,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter os=android: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=ios: count = 216",
+   "test": "filter os=ios: count = 213",
    "pass": true,
-   "detail": "ui=216 expected=216"
+   "detail": "ui=213 expected=213"
   },
   {
    "viewport": "desktop 1280x900",
@@ -258,7 +258,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=ios: applied in 2.2 ms (<150)",
+   "test": "filter os=ios: applied in 4.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -266,13 +266,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter os=ios: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=mac: count = 64",
+   "test": "filter os=mac: count = 62",
    "pass": true,
-   "detail": "ui=64 expected=64"
+   "detail": "ui=62 expected=62"
   },
   {
    "viewport": "desktop 1280x900",
@@ -288,7 +288,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=mac: applied in 2.3 ms (<150)",
+   "test": "filter os=mac: applied in 1.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -296,13 +296,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter os=mac: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=pc: count = 1012",
+   "test": "filter os=pc: count = 1010",
    "pass": true,
-   "detail": "ui=1012 expected=1012"
+   "detail": "ui=1010 expected=1010"
   },
   {
    "viewport": "desktop 1280x900",
@@ -318,7 +318,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=pc: applied in 4.8 ms (<150)",
+   "test": "filter os=pc: applied in 7.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -326,7 +326,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter os=pc: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -348,7 +348,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=web: applied in 1.9 ms (<150)",
+   "test": "filter os=web: applied in 2.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -356,7 +356,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter os=web: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -378,7 +378,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=ai: applied in 2.0 ms (<150)",
+   "test": "filter cat=ai: applied in 1.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -386,13 +386,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter cat=ai: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=devices: count = 280",
+   "test": "filter cat=devices: count = 275",
    "pass": true,
-   "detail": "ui=280 expected=280"
+   "detail": "ui=275 expected=275"
   },
   {
    "viewport": "desktop 1280x900",
@@ -416,13 +416,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter cat=devices: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=games: count = 1013",
+   "test": "filter cat=games: count = 1011",
    "pass": true,
-   "detail": "ui=1013 expected=1013"
+   "detail": "ui=1011 expected=1011"
   },
   {
    "viewport": "desktop 1280x900",
@@ -438,7 +438,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=games: applied in 7.0 ms (<150)",
+   "test": "filter cat=games: applied in 5.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -446,7 +446,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter cat=games: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -468,7 +468,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=saas: applied in 1.9 ms (<150)",
+   "test": "filter cat=saas: applied in 1.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -476,7 +476,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter cat=saas: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -498,7 +498,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=software: applied in 1.0 ms (<150)",
+   "test": "filter cat=software: applied in 1.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -506,13 +506,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter cat=software: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=GLOBAL: count = 185",
+   "test": "filter country=GLOBAL: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "desktop 1280x900",
@@ -528,7 +528,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=GLOBAL: applied in 3.2 ms (<150)",
+   "test": "filter country=GLOBAL: applied in 2.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -536,13 +536,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter country=GLOBAL: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=CT:Asia: count = 185",
+   "test": "filter country=CT:Asia: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "desktop 1280x900",
@@ -558,7 +558,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=CT:Asia: applied in 11.9 ms (<150)",
+   "test": "filter country=CT:Asia: applied in 5.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -566,13 +566,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter country=CT:Asia: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=CT:Africa: count = 185",
+   "test": "filter country=CT:Africa: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "desktop 1280x900",
@@ -588,7 +588,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=CT:Africa: applied in 3.9 ms (<150)",
+   "test": "filter country=CT:Africa: applied in 3.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -596,13 +596,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter country=CT:Africa: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=CT:Europe: count = 185",
+   "test": "filter country=CT:Europe: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "desktop 1280x900",
@@ -618,7 +618,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=CT:Europe: applied in 3.4 ms (<150)",
+   "test": "filter country=CT:Europe: applied in 2.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -626,13 +626,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter country=CT:Europe: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=EG: count = 185",
+   "test": "filter country=EG: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "desktop 1280x900",
@@ -648,7 +648,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=EG: applied in 10.5 ms (<150)",
+   "test": "filter country=EG: applied in 2.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -656,13 +656,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter country=EG: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=JP: count = 185",
+   "test": "filter country=JP: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "desktop 1280x900",
@@ -678,7 +678,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=JP: applied in 5.4 ms (<150)",
+   "test": "filter country=JP: applied in 2.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -686,13 +686,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter country=JP: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=SA: count = 185",
+   "test": "filter country=SA: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "desktop 1280x900",
@@ -708,7 +708,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=SA: applied in 4.5 ms (<150)",
+   "test": "filter country=SA: applied in 2.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -716,13 +716,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter country=SA: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=US: count = 1431",
+   "test": "filter country=US: count = 1424",
    "pass": true,
-   "detail": "ui=1431 expected=1431"
+   "detail": "ui=1424 expected=1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -738,7 +738,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=US: applied in 6.0 ms (<150)",
+   "test": "filter country=US: applied in 4.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -746,7 +746,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter country=US: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -768,7 +768,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=AWS: applied in 3.0 ms (<150)",
+   "test": "filter store=AWS: applied in 1.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -776,13 +776,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=AWS: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Apple: count = 280",
+   "test": "filter store=Apple: count = 275",
    "pass": true,
-   "detail": "ui=280 expected=280"
+   "detail": "ui=275 expected=275"
   },
   {
    "viewport": "desktop 1280x900",
@@ -806,7 +806,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=Apple: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -828,7 +828,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Epic Games: applied in 1.2 ms (<150)",
+   "test": "filter store=Epic Games: applied in 1.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -836,7 +836,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=Epic Games: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -858,7 +858,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Epic Games Store: applied in 1.7 ms (<150)",
+   "test": "filter store=Epic Games Store: applied in 1.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -866,7 +866,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=Epic Games Store: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -888,7 +888,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Fanatical: applied in 3.2 ms (<150)",
+   "test": "filter store=Fanatical: applied in 2.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -896,7 +896,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=Fanatical: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -926,7 +926,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=GOG: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -948,7 +948,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=GamerPower: applied in 1.6 ms (<150)",
+   "test": "filter store=GamerPower: applied in 2.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -956,7 +956,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=GamerPower: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -978,7 +978,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Gamesplanet: applied in 2.8 ms (<150)",
+   "test": "filter store=Gamesplanet: applied in 3.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -986,7 +986,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=Gamesplanet: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1016,7 +1016,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=GitHub: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1038,7 +1038,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Google Cloud: applied in 1.5 ms (<150)",
+   "test": "filter store=Google Cloud: applied in 1.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1046,7 +1046,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=Google Cloud: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1068,7 +1068,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=GreenManGaming: applied in 2.7 ms (<150)",
+   "test": "filter store=GreenManGaming: applied in 2.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1076,7 +1076,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=GreenManGaming: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1098,7 +1098,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=IBM Cloud: applied in 2.4 ms (<150)",
+   "test": "filter store=IBM Cloud: applied in 0.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1106,7 +1106,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=IBM Cloud: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1128,7 +1128,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Microsoft: applied in 1.5 ms (<150)",
+   "test": "filter store=Microsoft: applied in 0.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1136,7 +1136,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=Microsoft: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1158,7 +1158,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Microsoft Azure: applied in 1.5 ms (<150)",
+   "test": "filter store=Microsoft Azure: applied in 1.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1166,7 +1166,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=Microsoft Azure: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1188,7 +1188,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Spotify: applied in 1.2 ms (<150)",
+   "test": "filter store=Spotify: applied in 1.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1196,13 +1196,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=Spotify: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Steam: count = 226",
+   "test": "filter store=Steam: count = 225",
    "pass": true,
-   "detail": "ui=226 expected=226"
+   "detail": "ui=225 expected=225"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1218,7 +1218,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Steam: applied in 4.5 ms (<150)",
+   "test": "filter store=Steam: applied in 3.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1226,19 +1226,19 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=Steam: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=itch.io: count = 32",
+   "test": "filter store=itch.io: count = 31",
    "pass": true,
-   "detail": "ui=32 expected=32"
+   "detail": "ui=31 expected=31"
   },
   {
    "viewport": "desktop 1280x900",
    "test": "filter store=itch.io: every visible card matches the filter",
    "pass": true,
-   "detail": "cards=32"
+   "detail": "cards=31"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1248,7 +1248,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=itch.io: applied in 2.6 ms (<150)",
+   "test": "filter store=itch.io: applied in 2.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1256,13 +1256,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter store=itch.io: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=25: count = 997",
+   "test": "filter disc=25: count = 996",
    "pass": true,
-   "detail": "ui=997 expected=997"
+   "detail": "ui=996 expected=996"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1278,7 +1278,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=25: applied in 5.9 ms (<150)",
+   "test": "filter disc=25: applied in 5.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1286,13 +1286,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter disc=25: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=50: count = 940",
+   "test": "filter disc=50: count = 939",
    "pass": true,
-   "detail": "ui=940 expected=940"
+   "detail": "ui=939 expected=939"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1308,7 +1308,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=50: applied in 5.0 ms (<150)",
+   "test": "filter disc=50: applied in 4.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1316,7 +1316,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter disc=50: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1338,7 +1338,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=75: applied in 8.1 ms (<150)",
+   "test": "filter disc=75: applied in 4.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1346,7 +1346,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter disc=75: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1368,7 +1368,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=100: applied in 1.6 ms (<150)",
+   "test": "filter disc=100: applied in 2.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1376,7 +1376,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter disc=100: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1398,7 +1398,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter rate=3: applied in 6.8 ms (<150)",
+   "test": "filter rate=3: applied in 6.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1406,7 +1406,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter rate=3: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1428,7 +1428,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter rate=4: applied in 3.8 ms (<150)",
+   "test": "filter rate=4: applied in 5.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1436,7 +1436,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter rate=4: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1458,7 +1458,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter rate=4.5: applied in 6.7 ms (<150)",
+   "test": "filter rate=4.5: applied in 4.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1466,7 +1466,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter rate=4.5: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1488,7 +1488,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=5: applied in 5.3 ms (<150)",
+   "test": "filter pmax=5: applied in 4.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1496,13 +1496,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter pmax=5: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=15: count = 957",
+   "test": "filter pmax=15: count = 955",
    "pass": true,
-   "detail": "ui=957 expected=957"
+   "detail": "ui=955 expected=955"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1518,7 +1518,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=15: applied in 4.8 ms (<150)",
+   "test": "filter pmax=15: applied in 5.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1526,13 +1526,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter pmax=15: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=30: count = 999",
+   "test": "filter pmax=30: count = 997",
    "pass": true,
-   "detail": "ui=999 expected=999"
+   "detail": "ui=997 expected=997"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1548,7 +1548,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=30: applied in 10.8 ms (<150)",
+   "test": "filter pmax=30: applied in 5.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1556,13 +1556,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter pmax=30: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=60: count = 1014",
+   "test": "filter pmax=60: count = 1012",
    "pass": true,
-   "detail": "ui=1014 expected=1014"
+   "detail": "ui=1012 expected=1012"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1578,7 +1578,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter pmax=60: applied in 5.9 ms (<150)",
+   "test": "filter pmax=60: applied in 5.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1586,19 +1586,19 @@
    "viewport": "desktop 1280x900",
    "test": "filter pmax=60: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter endsin=3: count = 12",
+   "test": "filter endsin=3: count = 11",
    "pass": true,
-   "detail": "ui=12 expected=12"
+   "detail": "ui=11 expected=11"
   },
   {
    "viewport": "desktop 1280x900",
    "test": "filter endsin=3: every visible card matches the filter",
    "pass": true,
-   "detail": "cards=12"
+   "detail": "cards=11"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1608,7 +1608,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter endsin=3: applied in 1.7 ms (<150)",
+   "test": "filter endsin=3: applied in 1.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1616,19 +1616,19 @@
    "viewport": "desktop 1280x900",
    "test": "filter endsin=3: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter endsin=7: count = 23",
+   "test": "filter endsin=7: count = 22",
    "pass": true,
-   "detail": "ui=23 expected=23"
+   "detail": "ui=22 expected=22"
   },
   {
    "viewport": "desktop 1280x900",
    "test": "filter endsin=7: every visible card matches the filter",
    "pass": true,
-   "detail": "cards=23"
+   "detail": "cards=22"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1638,7 +1638,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter endsin=7: applied in 2.4 ms (<150)",
+   "test": "filter endsin=7: applied in 1.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1646,19 +1646,19 @@
    "viewport": "desktop 1280x900",
    "test": "filter endsin=7: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter endsin=30: count = 54",
+   "test": "filter endsin=30: count = 52",
    "pass": true,
-   "detail": "ui=54 expected=54"
+   "detail": "ui=52 expected=52"
   },
   {
    "viewport": "desktop 1280x900",
    "test": "filter endsin=30: every visible card matches the filter",
    "pass": true,
-   "detail": "cards=54"
+   "detail": "cards=52"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1668,7 +1668,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter endsin=30: applied in 2.9 ms (<150)",
+   "test": "filter endsin=30: applied in 8.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1676,13 +1676,13 @@
    "viewport": "desktop 1280x900",
    "test": "filter endsin=30: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter currency=USD: count = 1431",
+   "test": "filter currency=USD: count = 1424",
    "pass": true,
-   "detail": "ui=1431 expected=1431"
+   "detail": "ui=1424 expected=1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1698,7 +1698,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter currency=USD: applied in 8.3 ms (<150)",
+   "test": "filter currency=USD: applied in 5.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1706,7 +1706,7 @@
    "viewport": "desktop 1280x900",
    "test": "filter currency=USD: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1752,9 +1752,9 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "widget pick SA: count = 185",
+   "test": "widget pick SA: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1776,9 +1776,9 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "widget pick Africa: count = 185",
+   "test": "widget pick Africa: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1796,7 +1796,7 @@
    "viewport": "desktop 1280x900",
    "test": "widget reset to all countries restores full list",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1892,7 +1892,7 @@
    "viewport": "desktop 1280x900",
    "test": "search Arabic word (games) returns games only",
    "pass": true,
-   "detail": "total=1013"
+   "detail": "total=1011"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1904,7 +1904,7 @@
    "viewport": "desktop 1280x900",
    "test": "empty-state reset button restores results",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -1992,9 +1992,9 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "combo discount 50 + newest: count = 940",
+   "test": "combo discount 50 + newest: count = 939",
    "pass": true,
-   "detail": "ui=940 expected=940"
+   "detail": "ui=939 expected=939"
   },
   {
    "viewport": "desktop 1280x900",
@@ -2052,9 +2052,9 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "combo digital + active offers: count = 1431",
+   "test": "combo digital + active offers: count = 1424",
    "pass": true,
-   "detail": "ui=1431 expected=1431"
+   "detail": "ui=1424 expected=1424"
   },
   {
    "viewport": "desktop 1280x900",
@@ -2108,13 +2108,13 @@
    "viewport": "desktop 1280x900",
    "test": "reset: results back to unfiltered total",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "desktop 1280x900",
    "test": "\"showing 60 of N\" + show-more button",
    "pass": true,
-   "detail": "Showing 60 of 1431 deals"
+   "detail": "Showing 60 of 1424 deals"
   },
   {
    "viewport": "desktop 1280x900",
@@ -2132,13 +2132,13 @@
    "viewport": "desktop 1280x900",
    "test": "language switch to Arabic keeps results and sets RTL",
    "pass": true,
-   "detail": "المعروض 120 من 1431 عرض"
+   "detail": "المعروض 120 من 1424 عرض"
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter works in Arabic UI: count = 1012",
+   "test": "filter works in Arabic UI: count = 1010",
    "pass": true,
-   "detail": "ui=1012 expected=1012"
+   "detail": "ui=1010 expected=1010"
   },
   {
    "viewport": "desktop 1280x900",
@@ -2208,9 +2208,9 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "tab best: count = 940",
+   "test": "tab best: count = 939",
    "pass": true,
-   "detail": "ui=940 expected=940"
+   "detail": "ui=939 expected=939"
   },
   {
    "viewport": "mobile 390x844",
@@ -2244,9 +2244,9 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "tab ios: count = 216",
+   "test": "tab ios: count = 213",
    "pass": true,
-   "detail": "ui=216 expected=216"
+   "detail": "ui=213 expected=213"
   },
   {
    "viewport": "mobile 390x844",
@@ -2262,9 +2262,9 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "tab pc: count = 1012",
+   "test": "tab pc: count = 1010",
    "pass": true,
-   "detail": "ui=1012 expected=1012"
+   "detail": "ui=1010 expected=1010"
   },
   {
    "viewport": "mobile 390x844",
@@ -2280,9 +2280,9 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "tab mac: count = 64",
+   "test": "tab mac: count = 62",
    "pass": true,
-   "detail": "ui=64 expected=64"
+   "detail": "ui=62 expected=62"
   },
   {
    "viewport": "mobile 390x844",
@@ -2298,9 +2298,9 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "tab games: count = 1013",
+   "test": "tab games: count = 1011",
    "pass": true,
-   "detail": "ui=1013 expected=1013"
+   "detail": "ui=1011 expected=1011"
   },
   {
    "viewport": "mobile 390x844",
@@ -2352,15 +2352,15 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "tab ending: count = 23",
+   "test": "tab ending: count = 22",
    "pass": true,
-   "detail": "ui=23 expected=23"
+   "detail": "ui=22 expected=22"
   },
   {
    "viewport": "mobile 390x844",
    "test": "tab ending: every visible card matches the filter",
    "pass": true,
-   "detail": "cards=23"
+   "detail": "cards=22"
   },
   {
    "viewport": "mobile 390x844",
@@ -2370,9 +2370,9 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "tab latest: count = 1431",
+   "test": "tab latest: count = 1424",
    "pass": true,
-   "detail": "ui=1431 expected=1431"
+   "detail": "ui=1424 expected=1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -2414,13 +2414,13 @@
    "viewport": "mobile 390x844",
    "test": "filter os=android: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=ios: count = 216",
+   "test": "filter os=ios: count = 213",
    "pass": true,
-   "detail": "ui=216 expected=216"
+   "detail": "ui=213 expected=213"
   },
   {
    "viewport": "mobile 390x844",
@@ -2436,7 +2436,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=ios: applied in 3.5 ms (<150)",
+   "test": "filter os=ios: applied in 2.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2444,13 +2444,13 @@
    "viewport": "mobile 390x844",
    "test": "filter os=ios: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=mac: count = 64",
+   "test": "filter os=mac: count = 62",
    "pass": true,
-   "detail": "ui=64 expected=64"
+   "detail": "ui=62 expected=62"
   },
   {
    "viewport": "mobile 390x844",
@@ -2466,7 +2466,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=mac: applied in 2.6 ms (<150)",
+   "test": "filter os=mac: applied in 2.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2474,13 +2474,13 @@
    "viewport": "mobile 390x844",
    "test": "filter os=mac: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=pc: count = 1012",
+   "test": "filter os=pc: count = 1010",
    "pass": true,
-   "detail": "ui=1012 expected=1012"
+   "detail": "ui=1010 expected=1010"
   },
   {
    "viewport": "mobile 390x844",
@@ -2496,7 +2496,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=pc: applied in 5.1 ms (<150)",
+   "test": "filter os=pc: applied in 5.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2504,7 +2504,7 @@
    "viewport": "mobile 390x844",
    "test": "filter os=pc: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -2526,7 +2526,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=web: applied in 2.0 ms (<150)",
+   "test": "filter os=web: applied in 1.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2534,7 +2534,7 @@
    "viewport": "mobile 390x844",
    "test": "filter os=web: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -2556,7 +2556,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=ai: applied in 2.0 ms (<150)",
+   "test": "filter cat=ai: applied in 1.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2564,13 +2564,13 @@
    "viewport": "mobile 390x844",
    "test": "filter cat=ai: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=devices: count = 280",
+   "test": "filter cat=devices: count = 275",
    "pass": true,
-   "detail": "ui=280 expected=280"
+   "detail": "ui=275 expected=275"
   },
   {
    "viewport": "mobile 390x844",
@@ -2586,7 +2586,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=devices: applied in 2.1 ms (<150)",
+   "test": "filter cat=devices: applied in 2.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2594,13 +2594,13 @@
    "viewport": "mobile 390x844",
    "test": "filter cat=devices: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=games: count = 1013",
+   "test": "filter cat=games: count = 1011",
    "pass": true,
-   "detail": "ui=1013 expected=1013"
+   "detail": "ui=1011 expected=1011"
   },
   {
    "viewport": "mobile 390x844",
@@ -2616,7 +2616,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=games: applied in 5.3 ms (<150)",
+   "test": "filter cat=games: applied in 5.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2624,7 +2624,7 @@
    "viewport": "mobile 390x844",
    "test": "filter cat=games: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -2646,7 +2646,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=saas: applied in 2.3 ms (<150)",
+   "test": "filter cat=saas: applied in 1.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2654,7 +2654,7 @@
    "viewport": "mobile 390x844",
    "test": "filter cat=saas: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -2676,7 +2676,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=software: applied in 1.2 ms (<150)",
+   "test": "filter cat=software: applied in 1.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2684,13 +2684,13 @@
    "viewport": "mobile 390x844",
    "test": "filter cat=software: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=GLOBAL: count = 185",
+   "test": "filter country=GLOBAL: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "mobile 390x844",
@@ -2706,7 +2706,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=GLOBAL: applied in 3.2 ms (<150)",
+   "test": "filter country=GLOBAL: applied in 2.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2714,13 +2714,13 @@
    "viewport": "mobile 390x844",
    "test": "filter country=GLOBAL: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=CT:Asia: count = 185",
+   "test": "filter country=CT:Asia: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "mobile 390x844",
@@ -2736,7 +2736,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=CT:Asia: applied in 10.6 ms (<150)",
+   "test": "filter country=CT:Asia: applied in 5.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2744,13 +2744,13 @@
    "viewport": "mobile 390x844",
    "test": "filter country=CT:Asia: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=CT:Africa: count = 185",
+   "test": "filter country=CT:Africa: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "mobile 390x844",
@@ -2766,7 +2766,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=CT:Africa: applied in 3.2 ms (<150)",
+   "test": "filter country=CT:Africa: applied in 2.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2774,13 +2774,13 @@
    "viewport": "mobile 390x844",
    "test": "filter country=CT:Africa: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=CT:Europe: count = 185",
+   "test": "filter country=CT:Europe: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "mobile 390x844",
@@ -2796,7 +2796,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=CT:Europe: applied in 2.8 ms (<150)",
+   "test": "filter country=CT:Europe: applied in 3.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2804,13 +2804,13 @@
    "viewport": "mobile 390x844",
    "test": "filter country=CT:Europe: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=EG: count = 185",
+   "test": "filter country=EG: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "mobile 390x844",
@@ -2826,7 +2826,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=EG: applied in 16.5 ms (<150)",
+   "test": "filter country=EG: applied in 3.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2834,13 +2834,13 @@
    "viewport": "mobile 390x844",
    "test": "filter country=EG: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=JP: count = 185",
+   "test": "filter country=JP: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "mobile 390x844",
@@ -2856,7 +2856,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=JP: applied in 3.4 ms (<150)",
+   "test": "filter country=JP: applied in 11.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2864,13 +2864,13 @@
    "viewport": "mobile 390x844",
    "test": "filter country=JP: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=SA: count = 185",
+   "test": "filter country=SA: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "mobile 390x844",
@@ -2886,7 +2886,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=SA: applied in 3.7 ms (<150)",
+   "test": "filter country=SA: applied in 2.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2894,13 +2894,13 @@
    "viewport": "mobile 390x844",
    "test": "filter country=SA: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=US: count = 1431",
+   "test": "filter country=US: count = 1424",
    "pass": true,
-   "detail": "ui=1431 expected=1431"
+   "detail": "ui=1424 expected=1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -2916,7 +2916,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=US: applied in 5.0 ms (<150)",
+   "test": "filter country=US: applied in 7.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2924,7 +2924,7 @@
    "viewport": "mobile 390x844",
    "test": "filter country=US: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -2946,7 +2946,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=AWS: applied in 3.8 ms (<150)",
+   "test": "filter store=AWS: applied in 1.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2954,13 +2954,13 @@
    "viewport": "mobile 390x844",
    "test": "filter store=AWS: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Apple: count = 280",
+   "test": "filter store=Apple: count = 275",
    "pass": true,
-   "detail": "ui=280 expected=280"
+   "detail": "ui=275 expected=275"
   },
   {
    "viewport": "mobile 390x844",
@@ -2976,7 +2976,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Apple: applied in 1.9 ms (<150)",
+   "test": "filter store=Apple: applied in 2.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2984,7 +2984,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=Apple: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3006,7 +3006,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Epic Games: applied in 1.6 ms (<150)",
+   "test": "filter store=Epic Games: applied in 1.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3014,7 +3014,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=Epic Games: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3036,7 +3036,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Epic Games Store: applied in 1.2 ms (<150)",
+   "test": "filter store=Epic Games Store: applied in 1.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3044,7 +3044,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=Epic Games Store: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3066,7 +3066,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Fanatical: applied in 3.7 ms (<150)",
+   "test": "filter store=Fanatical: applied in 3.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3074,7 +3074,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=Fanatical: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3096,7 +3096,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GOG: applied in 6.8 ms (<150)",
+   "test": "filter store=GOG: applied in 7.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3104,7 +3104,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=GOG: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3126,7 +3126,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GamerPower: applied in 2.9 ms (<150)",
+   "test": "filter store=GamerPower: applied in 1.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3134,7 +3134,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=GamerPower: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3156,7 +3156,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Gamesplanet: applied in 2.8 ms (<150)",
+   "test": "filter store=Gamesplanet: applied in 3.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3164,7 +3164,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=Gamesplanet: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3186,7 +3186,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GitHub: applied in 1.2 ms (<150)",
+   "test": "filter store=GitHub: applied in 1.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3194,7 +3194,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=GitHub: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3216,7 +3216,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Google Cloud: applied in 1.7 ms (<150)",
+   "test": "filter store=Google Cloud: applied in 1.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3224,7 +3224,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=Google Cloud: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3246,7 +3246,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GreenManGaming: applied in 4.3 ms (<150)",
+   "test": "filter store=GreenManGaming: applied in 3.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3254,7 +3254,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=GreenManGaming: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3276,7 +3276,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=IBM Cloud: applied in 1.7 ms (<150)",
+   "test": "filter store=IBM Cloud: applied in 1.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3284,7 +3284,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=IBM Cloud: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3306,7 +3306,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Microsoft: applied in 1.8 ms (<150)",
+   "test": "filter store=Microsoft: applied in 1.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3314,7 +3314,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=Microsoft: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3336,7 +3336,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Microsoft Azure: applied in 2.4 ms (<150)",
+   "test": "filter store=Microsoft Azure: applied in 1.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3344,7 +3344,7 @@
    "viewport": "mobile 390x844",
    "test": "filter store=Microsoft Azure: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3366,7 +3366,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Spotify: applied in 2.3 ms (<150)",
+   "test": "filter store=Spotify: applied in 1.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3374,13 +3374,13 @@
    "viewport": "mobile 390x844",
    "test": "filter store=Spotify: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Steam: count = 226",
+   "test": "filter store=Steam: count = 225",
    "pass": true,
-   "detail": "ui=226 expected=226"
+   "detail": "ui=225 expected=225"
   },
   {
    "viewport": "mobile 390x844",
@@ -3404,19 +3404,19 @@
    "viewport": "mobile 390x844",
    "test": "filter store=Steam: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=itch.io: count = 32",
+   "test": "filter store=itch.io: count = 31",
    "pass": true,
-   "detail": "ui=32 expected=32"
+   "detail": "ui=31 expected=31"
   },
   {
    "viewport": "mobile 390x844",
    "test": "filter store=itch.io: every visible card matches the filter",
    "pass": true,
-   "detail": "cards=32"
+   "detail": "cards=31"
   },
   {
    "viewport": "mobile 390x844",
@@ -3434,13 +3434,13 @@
    "viewport": "mobile 390x844",
    "test": "filter store=itch.io: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=25: count = 997",
+   "test": "filter disc=25: count = 996",
    "pass": true,
-   "detail": "ui=997 expected=997"
+   "detail": "ui=996 expected=996"
   },
   {
    "viewport": "mobile 390x844",
@@ -3456,7 +3456,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=25: applied in 25.9 ms (<150)",
+   "test": "filter disc=25: applied in 13.4 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3464,13 +3464,13 @@
    "viewport": "mobile 390x844",
    "test": "filter disc=25: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=50: count = 940",
+   "test": "filter disc=50: count = 939",
    "pass": true,
-   "detail": "ui=940 expected=940"
+   "detail": "ui=939 expected=939"
   },
   {
    "viewport": "mobile 390x844",
@@ -3486,7 +3486,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=50: applied in 5.9 ms (<150)",
+   "test": "filter disc=50: applied in 6.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3494,7 +3494,7 @@
    "viewport": "mobile 390x844",
    "test": "filter disc=50: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3516,7 +3516,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=75: applied in 6.5 ms (<150)",
+   "test": "filter disc=75: applied in 4.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3524,7 +3524,7 @@
    "viewport": "mobile 390x844",
    "test": "filter disc=75: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3546,7 +3546,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=100: applied in 2.2 ms (<150)",
+   "test": "filter disc=100: applied in 2.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3554,7 +3554,7 @@
    "viewport": "mobile 390x844",
    "test": "filter disc=100: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3576,7 +3576,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter rate=3: applied in 8.2 ms (<150)",
+   "test": "filter rate=3: applied in 7.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3584,7 +3584,7 @@
    "viewport": "mobile 390x844",
    "test": "filter rate=3: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3606,7 +3606,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter rate=4: applied in 3.9 ms (<150)",
+   "test": "filter rate=4: applied in 6.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3614,7 +3614,7 @@
    "viewport": "mobile 390x844",
    "test": "filter rate=4: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3636,7 +3636,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter rate=4.5: applied in 8.5 ms (<150)",
+   "test": "filter rate=4.5: applied in 10.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3644,7 +3644,7 @@
    "viewport": "mobile 390x844",
    "test": "filter rate=4.5: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3666,7 +3666,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=5: applied in 4.5 ms (<150)",
+   "test": "filter pmax=5: applied in 5.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3674,13 +3674,13 @@
    "viewport": "mobile 390x844",
    "test": "filter pmax=5: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=15: count = 957",
+   "test": "filter pmax=15: count = 955",
    "pass": true,
-   "detail": "ui=957 expected=957"
+   "detail": "ui=955 expected=955"
   },
   {
    "viewport": "mobile 390x844",
@@ -3696,7 +3696,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=15: applied in 5.0 ms (<150)",
+   "test": "filter pmax=15: applied in 5.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3704,13 +3704,13 @@
    "viewport": "mobile 390x844",
    "test": "filter pmax=15: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=30: count = 999",
+   "test": "filter pmax=30: count = 997",
    "pass": true,
-   "detail": "ui=999 expected=999"
+   "detail": "ui=997 expected=997"
   },
   {
    "viewport": "mobile 390x844",
@@ -3726,7 +3726,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=30: applied in 9.6 ms (<150)",
+   "test": "filter pmax=30: applied in 8.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3734,13 +3734,13 @@
    "viewport": "mobile 390x844",
    "test": "filter pmax=30: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=60: count = 1014",
+   "test": "filter pmax=60: count = 1012",
    "pass": true,
-   "detail": "ui=1014 expected=1014"
+   "detail": "ui=1012 expected=1012"
   },
   {
    "viewport": "mobile 390x844",
@@ -3756,7 +3756,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter pmax=60: applied in 5.3 ms (<150)",
+   "test": "filter pmax=60: applied in 5.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3764,19 +3764,19 @@
    "viewport": "mobile 390x844",
    "test": "filter pmax=60: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter endsin=3: count = 12",
+   "test": "filter endsin=3: count = 11",
    "pass": true,
-   "detail": "ui=12 expected=12"
+   "detail": "ui=11 expected=11"
   },
   {
    "viewport": "mobile 390x844",
    "test": "filter endsin=3: every visible card matches the filter",
    "pass": true,
-   "detail": "cards=12"
+   "detail": "cards=11"
   },
   {
    "viewport": "mobile 390x844",
@@ -3786,7 +3786,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter endsin=3: applied in 2.0 ms (<150)",
+   "test": "filter endsin=3: applied in 1.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3794,19 +3794,19 @@
    "viewport": "mobile 390x844",
    "test": "filter endsin=3: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter endsin=7: count = 23",
+   "test": "filter endsin=7: count = 22",
    "pass": true,
-   "detail": "ui=23 expected=23"
+   "detail": "ui=22 expected=22"
   },
   {
    "viewport": "mobile 390x844",
    "test": "filter endsin=7: every visible card matches the filter",
    "pass": true,
-   "detail": "cards=23"
+   "detail": "cards=22"
   },
   {
    "viewport": "mobile 390x844",
@@ -3816,7 +3816,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter endsin=7: applied in 3.4 ms (<150)",
+   "test": "filter endsin=7: applied in 3.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3824,19 +3824,19 @@
    "viewport": "mobile 390x844",
    "test": "filter endsin=7: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter endsin=30: count = 54",
+   "test": "filter endsin=30: count = 52",
    "pass": true,
-   "detail": "ui=54 expected=54"
+   "detail": "ui=52 expected=52"
   },
   {
    "viewport": "mobile 390x844",
    "test": "filter endsin=30: every visible card matches the filter",
    "pass": true,
-   "detail": "cards=54"
+   "detail": "cards=52"
   },
   {
    "viewport": "mobile 390x844",
@@ -3846,7 +3846,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter endsin=30: applied in 4.0 ms (<150)",
+   "test": "filter endsin=30: applied in 3.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3854,13 +3854,13 @@
    "viewport": "mobile 390x844",
    "test": "filter endsin=30: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter currency=USD: count = 1431",
+   "test": "filter currency=USD: count = 1424",
    "pass": true,
-   "detail": "ui=1431 expected=1431"
+   "detail": "ui=1424 expected=1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3876,7 +3876,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter currency=USD: applied in 6.5 ms (<150)",
+   "test": "filter currency=USD: applied in 5.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -3884,7 +3884,7 @@
    "viewport": "mobile 390x844",
    "test": "filter currency=USD: removable via chip (back to all)",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -3930,9 +3930,9 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "widget pick SA: count = 185",
+   "test": "widget pick SA: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "mobile 390x844",
@@ -3954,9 +3954,9 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "widget pick Africa: count = 185",
+   "test": "widget pick Africa: count = 184",
    "pass": true,
-   "detail": "ui=185 expected=185"
+   "detail": "ui=184 expected=184"
   },
   {
    "viewport": "mobile 390x844",
@@ -3974,7 +3974,7 @@
    "viewport": "mobile 390x844",
    "test": "widget reset to all countries restores full list",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -4070,7 +4070,7 @@
    "viewport": "mobile 390x844",
    "test": "search Arabic word (games) returns games only",
    "pass": true,
-   "detail": "total=1013"
+   "detail": "total=1011"
   },
   {
    "viewport": "mobile 390x844",
@@ -4082,7 +4082,7 @@
    "viewport": "mobile 390x844",
    "test": "empty-state reset button restores results",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -4170,9 +4170,9 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "combo discount 50 + newest: count = 940",
+   "test": "combo discount 50 + newest: count = 939",
    "pass": true,
-   "detail": "ui=940 expected=940"
+   "detail": "ui=939 expected=939"
   },
   {
    "viewport": "mobile 390x844",
@@ -4230,9 +4230,9 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "combo digital + active offers: count = 1431",
+   "test": "combo digital + active offers: count = 1424",
    "pass": true,
-   "detail": "ui=1431 expected=1431"
+   "detail": "ui=1424 expected=1424"
   },
   {
    "viewport": "mobile 390x844",
@@ -4286,13 +4286,13 @@
    "viewport": "mobile 390x844",
    "test": "reset: results back to unfiltered total",
    "pass": true,
-   "detail": "1431"
+   "detail": "1424"
   },
   {
    "viewport": "mobile 390x844",
    "test": "\"showing 60 of N\" + show-more button",
    "pass": true,
-   "detail": "Showing 60 of 1431 deals"
+   "detail": "Showing 60 of 1424 deals"
   },
   {
    "viewport": "mobile 390x844",
@@ -4310,13 +4310,13 @@
    "viewport": "mobile 390x844",
    "test": "language switch to Arabic keeps results and sets RTL",
    "pass": true,
-   "detail": "المعروض 120 من 1431 عرض"
+   "detail": "المعروض 120 من 1424 عرض"
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter works in Arabic UI: count = 1012",
+   "test": "filter works in Arabic UI: count = 1010",
    "pass": true,
-   "detail": "ui=1012 expected=1012"
+   "detail": "ui=1010 expected=1010"
   },
   {
    "viewport": "mobile 390x844",
@@ -4455,6 +4455,132 @@
    "test": "data load failure shows a clear message (no blank page)",
    "pass": true,
    "detail": "Could not load the deals. Try again later."
+  },
+  {
+   "viewport": "coupons (real data)",
+   "test": "coupons section loads, loading hidden, no error",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (real data)",
+   "test": "real data has no verified coupons: honest empty state, zero cards (nothing invented)",
+   "pass": true,
+   "detail": "No verified coupons right now. Stores are re-check"
+  },
+  {
+   "viewport": "coupons (real data)",
+   "test": "sources transparency list shows all probed stores",
+   "pass": true,
+   "detail": "20"
+  },
+  {
+   "viewport": "coupons (real data)",
+   "test": "all coupon filters present, reset hidden with no active filters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (real data)",
+   "test": "coupons section console clean",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (real data)",
+   "test": "language switch re-renders coupons section (yd-lang event)",
+   "pass": true,
+   "detail": "Discount Coupons -> كوبونات الخصم"
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "fixture: active coupons render as cards, expired hidden by default",
+   "pass": true,
+   "detail": "[\"Alpha SA\",\"Beta EG\",\"Gamma SA\",\"US Only\"]"
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "fixture: confirmed-with-evidence badge only on the evidenced code",
+   "pass": true,
+   "detail": "[\"Alpha SA:true\",\"Beta EG:false\",\"Gamma SA:false\",\"US Only:false\"]"
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "fixture: unverified cards carry the unverified badge",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "fixture: every card has code + copy button + use link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "fixture: count line shows the coupon count",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "country filter Saudi: SA stores only, US excluded",
+   "pass": true,
+   "detail": "[\"Alpha SA\",\"Gamma SA\"]"
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "reset button appears once a filter is active",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "confirmed-only filter keeps only the evidenced code",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "reset restores all active coupons and hides itself",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "show-expired reveals the expired code",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "search by code finds the coupon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "minimum discount filter keeps >=20% only",
+   "pass": true,
+   "detail": "[\"Alpha SA\",\"Beta EG\"]"
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "fixture UI: console clean",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "fixture renders on mobile Arabic too",
+   "pass": true,
+   "detail": "cards=4"
+  },
+  {
+   "viewport": "coupons (synthetic fixture)",
+   "test": "coupons.json failure: honest error message, loading hidden, main deals unaffected",
+   "pass": true,
+   "detail": "Could not load coupons. Try again later. deals=30"
   }
  ]
 }

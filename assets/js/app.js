@@ -17,7 +17,7 @@ var RTF={};function rel(t){var d=(t-Date.now())/1000,u=[['day',86400],['hour',36
 var FMT={};function money(v,c){var k=lang+'|'+(c||'USD');try{return (FMT[k]||(FMT[k]=new Intl.NumberFormat(lang,{style:'currency',currency:c||'USD'}))).format(v)}catch(e){return v+' '+c}}
 function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 function setLang(l){lang=l;T=window.I18N[l];document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
-  try{localStorage.setItem('yd-lang',l)}catch(e){} $('langlabel').textContent=l==='ar'?'EN':'عربي';rebuildNames();buildStatic();render()}
+  try{localStorage.setItem('yd-lang',l)}catch(e){} $('langlabel').textContent=l==='ar'?'EN':'عربي';rebuildNames();buildStatic();render();try{document.dispatchEvent(new Event('yd-lang'))}catch(e){}}
 function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('yd-theme',t)}catch(e){}}
 function hideLoad(){var x=$('loading');if(x)x.hidden=true}
 function opts(sel,list){var s=$(sel),v=s.value;s.textContent='';list.forEach(function(o){var op=el('option',null,o[1]);op.value=o[0];s.appendChild(op)});if(v&&list.some(function(o){return o[0]===v}))s.value=v}
