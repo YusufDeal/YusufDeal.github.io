@@ -5,6 +5,10 @@ var $=function(i){return document.getElementById(i)};
 var lang=document.documentElement.lang==='en'?'en':'ar', T=window.I18N[lang];
 var DATA=null, tab='now', shown=60, PAGE=60, F=window.YDFilter;
 var TABS=F.TABS;
+var COUNTRIES=null,CNAMES={},CONT_ORDER=['Asia','Africa','Europe','North America','South America','Oceania','Antarctica'];
+function flag(cc){try{return String.fromCodePoint.apply(null,String(cc).toUpperCase().split('').map(function(c){return 127397+c.charCodeAt(0)}))}catch(e){return ''}}
+function cname(cc){return CNAMES[cc]||cc}
+function rebuildNames(){CNAMES={};(COUNTRIES||[]).forEach(function(c){CNAMES[c.code]=lang==='ar'?c.ar:c.en})}
 var DAY=864e5;
 function ts(s){var t=Date.parse(s);return isNaN(t)?null:t}
 function safeUrl(u){try{var x=new URL(u);return x.protocol==='https:'?x.href:null}catch(e){return null}}
@@ -13,7 +17,7 @@ var RTF={};function rel(t){var d=(t-Date.now())/1000,u=[['day',86400],['hour',36
 var FMT={};function money(v,c){var k=lang+'|'+(c||'USD');try{return (FMT[k]||(FMT[k]=new Intl.NumberFormat(lang,{style:'currency',currency:c||'USD'}))).format(v)}catch(e){return v+' '+c}}
 function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 function setLang(l){lang=l;T=window.I18N[l];document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
-  try{localStorage.setItem('yd-lang',l)}catch(e){} $('langlabel').textContent=l==='ar'?'EN':'عربي';buildStatic();render()}
+  try{localStorage.setItem('yd-lang',l)}catch(e){} $('langlabel').textContent=l==='ar'?'EN':'عربي';rebuildNames();buildStatic();render()}
 function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('yd-theme',t)}catch(e){}}
 function hideLoad(){var x=$('loading');if(x)x.hidden=true}
 function opts(sel,list){var s=$(sel),v=s.value;s.textContent='';list.forEach(function(o){var op=el('option',null,o[1]);op.value=o[0];s.appendChild(op)});if(v&&list.some(function(o){return o[0]===v}))s.value=v}
@@ -27,7 +31,12 @@ function buildStatic(){
   opts('cat',[['',T.cat]].concat(F.options(D,'category').map(function(v){return [v,T.cats[v]||v]})));
   opts('store',[['',T.store]].concat(F.options(D,'store').map(function(v){return [v,v]})));
   var pts=F.options(D,'ptype');opts('ptype',[['',T.ptype]].concat(pts.map(function(v){return [v,T.pt[v]||(T.ptx&&T.ptx[v])||v]})));$('ptype').hidden=pts.length<2;   /* a type filter with one value would do nothing */
-  opts('country',[['',T.country]].concat(F.options(D,'country').map(function(v){return [v,T.cn[v]||v]})));
+  if(COUNTRIES){
+    var clist=[['',T.allc],['GLOBAL','🌐 '+(T.cn.GLOBAL||'Global')]].concat(CONT_ORDER.filter(function(c){return c!=='Antarctica'}).map(function(c){return ['CT:'+c,T.cont[c]||c]}));
+    (COUNTRIES||[]).slice().sort(function(a,b){return cname(a.code).localeCompare(cname(b.code),lang)}).forEach(function(c){clist.push([c.code,flag(c.code)+' '+cname(c.code)])});
+    opts('country',clist)
+  }else opts('country',[['',T.country]].concat(F.options(D,'country').map(function(v){return [v,T.cn[v]||v]})));
+  buildGeo();
   opts('disc',[['',T.disc],['25','25%+'],['50','50%+'],['75','75%+'],['100','100%']]);
   opts('rate',[['',T.rate],['3','3+'],['4','4+'],['4.5','4.5+']]);
   opts('pmax',[['',T.pmax],['5',T.upto+'$5'],['15',T.upto+'$15'],['30',T.upto+'$30'],['60',T.upto+'$60']]);
@@ -36,6 +45,44 @@ function buildStatic(){
   opts('sort',F.SORTS.map(function(k){return [k,T.sort[k]]}));
   $('reset').textContent=T.reset;$('emptyreset').textContent=T.reset;$('more').textContent=T.more;
 }
+function geoLabel(v){
+  if(!v)return T.allc;
+  if(v==='GLOBAL')return '🌐 '+(T.cn.GLOBAL||'Global');
+  if(v.indexOf('CT:')===0)return T.cont[v.slice(3)]||v.slice(3);
+  return flag(v)+' '+cname(v)}
+function buildGeo(){
+  var wrap=$('geo');if(!wrap)return;
+  if(!COUNTRIES){wrap.hidden=true;$('country').classList.remove('geo-native');return}
+  $('country').classList.add('geo-native');wrap.hidden=false;wrap.textContent='';
+  var btn=el('button','geo-btn',geoLabel($('country').value));btn.type='button';btn.id='geobtn';btn.setAttribute('aria-haspopup','listbox');btn.setAttribute('aria-expanded','false');
+  var panel=el('div','geo-panel');panel.hidden=true;panel.setAttribute('role','listbox');
+  var si=el('input','geo-search');si.type='search';si.placeholder=T.csearch;si.setAttribute('aria-label',T.csearch);
+  var list=el('div','geo-list');
+  function close(){panel.hidden=true;btn.setAttribute('aria-expanded','false')}
+  function pick(v){$('country').value=v;btn.textContent=geoLabel(v);close();var ev;try{ev=new Event('change',{bubbles:true})}catch(e){ev=document.createEvent('Event');ev.initEvent('change',true,true)}$('country').dispatchEvent(ev)}
+  function item(v,label,cls){var b=el('button',cls||'geo-item',label);b.type='button';b.setAttribute('role','option');b.dataset.value=v;
+    if(v===$('country').value)b.setAttribute('aria-selected','true');b.onclick=function(){pick(v)};return b}
+  function fill(q){
+    list.textContent='';q=F.norm(q||'');
+    if(q){(COUNTRIES||[]).filter(function(c){return F.norm(c.ar).indexOf(q)>=0||F.norm(c.en).indexOf(q)>=0})
+        .sort(function(a,b){return cname(a.code).localeCompare(cname(b.code),lang)})
+        .forEach(function(c){list.appendChild(item(c.code,flag(c.code)+' '+cname(c.code)))});
+      if(!list.children.length)list.appendChild(el('div','geo-none',T.emptyf));return}
+    list.appendChild(item('',T.allc,'geo-item geo-top'));
+    list.appendChild(item('GLOBAL','🌐 '+(T.cn.GLOBAL||'Global'),'geo-item geo-top'));
+    list.appendChild(el('div','geo-sep'));
+    ['SA','EG'].forEach(function(cc){var c=(COUNTRIES||[]).find(function(x){return x.code===cc});if(c)list.appendChild(item(cc,flag(cc)+' '+cname(cc),'geo-item geo-pin'))});
+    list.appendChild(el('div','geo-sep'));
+    CONT_ORDER.forEach(function(ct){
+      var cs=(COUNTRIES||[]).filter(function(c){return c.continent===ct});if(!cs.length)return;
+      var h=ct==='Antarctica'?el('div','geo-head',T.cont[ct]||ct):item('CT:'+ct,T.cont[ct]||ct,'geo-item geo-head');
+      list.appendChild(h);
+      cs.sort(function(a,b){return cname(a.code).localeCompare(cname(b.code),lang)}).forEach(function(c){list.appendChild(item(c.code,flag(c.code)+' '+cname(c.code)))})})}
+  btn.onclick=function(){panel.hidden=!panel.hidden;btn.setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden){si.value='';fill('');si.focus()}};
+  si.addEventListener('input',function(){fill(si.value)});
+  si.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+  document.addEventListener('click',function(e){if(!wrap.contains(e.target))close()});
+  panel.appendChild(si);panel.appendChild(list);wrap.appendChild(btn);wrap.appendChild(panel)}
 function state(){return {tab:tab,q:$('q').value.trim(),os:$('os').value,cat:$('cat').value,country:$('country').value,store:$('store').value,ptype:$('ptype').value,
   disc:$('disc').value,rate:$('rate').value,pmax:$('pmax').value,endsin:$('endsin').value,currency:$('currency').value,freeonly:$('freeonly').checked,sort:$('sort').value}}
 function filtered(){return F.filterDeals(DATA.deals,state(),Date.now())}
@@ -54,7 +101,7 @@ function card(d){
   var b=el('div','body');b.appendChild(el('h3',null,d.title));
   if(d.blurb){var bl=el('p','blurb',d.blurb);bl.lang='en';bl.dir='ltr';b.appendChild(bl)}
   var m=el('div','meta');m.appendChild(el('span',null,d.developer||T.dev));m.appendChild(el('span',null,d.platforms||T.osn[d.os]));
-  m.appendChild(el('span',null,T.cn[d.country]||d.country));b.appendChild(m);
+  var geo=el('span','geo-tag',d.country==='GLOBAL'?'🌐 '+(T.cn.GLOBAL||'Global'):(d.country&&CNAMES[d.country]?flag(d.country)+' '+cname(d.country):T.unspec));m.appendChild(geo);b.appendChild(m);
   var p=el('div','price');p.appendChild(el('span','now',d.current_price==null?T.priceNa:(d.current_price===0?T.free:money(d.current_price,d.currency))));
   if(d.original_price)p.appendChild(el('s',null,money(d.original_price,d.currency)));
   if(d.discount!=null)p.appendChild(el('span','off','-'+d.discount+'%'));b.appendChild(p);
@@ -88,6 +135,8 @@ function init(){
   CTRL.concat(['sort','freeonly']).forEach(function(i){$(i).addEventListener('change',function(){shown=PAGE;render()})});
   $('reset').onclick=resetAll;$('emptyreset').onclick=resetAll;$('more').onclick=function(){shown+=PAGE;render()};
   $('langlabel').textContent=lang==='ar'?'EN':'عربي';buildStatic();
+  fetch('data/countries.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(function(cj){
+    if(cj&&cj.countries&&cj.countries.length){COUNTRIES=cj.countries;rebuildNames();F.setCountries(COUNTRIES);if(DATA)buildStatic()}}).catch(function(){});
   fetch('data/deals.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){DATA=j;buildStatic();render();hideLoad()})
    .catch(function(){hideLoad();$('empty').hidden=false;$('emptymsg').textContent=T.errload});
 }

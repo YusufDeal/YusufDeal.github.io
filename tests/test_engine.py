@@ -8,17 +8,25 @@ def T(n, ok, d=''): R.append({'test': n, 'pass': bool(ok), 'detail': str(d)}); p
 tmp = tempfile.mkdtemp(); hp = os.path.join(tmp, 'h.json'); lp = os.path.join(tmp, 'l.json')
 def lookup(price): return {'results': [{'wrapperType': 'software', 'kind': 'software', 'trackId': 1, 'trackName': 'Test App', 'sellerName': 'Dev', 'price': price, 'currency': 'USD', 'averageUserRating': 4.5, 'userRatingCount': 10, 'trackViewUrl': 'https://apps.apple.com/us/app/x/id1?uo=4', 'artworkUrl100': 'https://x/y.jpg', 'primaryGenreName': 'Utilities'}]}
 t0 = dt.datetime(2026, 12, 1, tzinfo=dt.timezone.utc)
-json.dump(lookup(4.99), open(lp, 'w')); o = S.itunes(hp, lp, t0)
+json.dump(lookup(4.99), open(lp, 'w')); o = S.itunes('us', hp, lp, t0)
 T('first sight of a paid app is not a deal', o == [])
-o = S.itunes(hp, lp, t0 + dt.timedelta(days=1)); T('same price again is not a deal', o == [])
-json.dump(lookup(0), open(lp, 'w')); o = S.itunes(hp, lp, t0 + dt.timedelta(days=2))
+o = S.itunes('us', hp, lp, t0 + dt.timedelta(days=1)); T('same price again is not a deal', o == [])
+json.dump(lookup(0), open(lp, 'w')); o = S.itunes('us', hp, lp, t0 + dt.timedelta(days=2))
 T('paid 4.99 -> 0 detected as free claim', len(o) == 1 and o[0]['kind'] == 'free_claim' and o[0]['original_price'] == 4.99 and o[0]['discount'] == 100, o and (o[0]['original_price'], o[0]['discount']))
 T('deal carries official developer, rating and https link', o[0]['developer'] == 'Dev' and o[0]['rating'] == 4.5 and o[0]['url'].startswith('https://apps.apple.com') and '?uo=4' not in o[0]['url'])
-json.dump(lookup(1.99), open(lp, 'w')); o = S.itunes(hp, lp, t0 + dt.timedelta(days=3)); T('4.99 -> 1.99 detected as discount 60%', len(o) == 1 and o[0]['discount'] == 60 and o[0]['kind'] == 'discount')
-json.dump(lookup(9.99), open(lp, 'w')); o = S.itunes(hp, lp, t0 + dt.timedelta(days=4)); T('price rise is not a deal', o == [])
+json.dump(lookup(1.99), open(lp, 'w')); o = S.itunes('us', hp, lp, t0 + dt.timedelta(days=3)); T('4.99 -> 1.99 detected as discount 60%', len(o) == 1 and o[0]['discount'] == 60 and o[0]['kind'] == 'discount')
+json.dump(lookup(9.99), open(lp, 'w')); o = S.itunes('us', hp, lp, t0 + dt.timedelta(days=4)); T('price rise is not a deal', o == [])
 c = S.rss_candidates(); T('RSS adapter returns candidates only (status unverified)', all(x['status'].startswith('unverified') for x in c), len(c))
 site = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'deals.json')))['deals']
 T('RSS candidates are not in the site data', not ({x['title'] for x in c} & {d['title'] for d in site}))
+# Storefront isolation: the same app in Egypt's store is a separate record with its own history and currency
+lp2 = lp + '.eg'; hp2 = hp + '.eg'
+json.dump(lookup(4.99), open(lp2, 'w')); o = S.itunes('eg', hp2, lp2, t0 + dt.timedelta(days=1))
+T('eg first sight only seeds history', o == [])
+json.dump(lookup(0), open(lp2, 'w')); o = S.itunes('eg', hp2, lp2, t0 + dt.timedelta(days=2))
+T('eg storefront: drop detected with EG country and history key', len(o) == 1 and o[0]['country'] == 'EG' and 'ios:eg:1' in json.load(open(hp2)) and 'ios:us:1' not in json.load(open(hp2)), o)
+T('eg deal stays live while the drop persists', S.itunes('eg', hp2, lp2, t0 + dt.timedelta(days=3)) != [])
+json.dump(lookup(4.99), open(lp2, 'w')); T('eg price back to normal ends the deal', S.itunes('eg', hp2, lp2, t0 + dt.timedelta(days=4)) == [])
 T('no synthetic fixture leaked into data/', not [d for d in site if d['title'] == 'Test App'] and 'ios:us:1' not in json.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'price-history.json'))))
 
 # ---- fetch safety, source report, dedupe (added in the cleanup task)
@@ -38,7 +46,7 @@ T('source report lists every connected source with counts', {'Steam', 'GOG', 'Ga
 live = _j.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'deals.json')))['deals']
 T('site data: ids are unique (no duplicate rows)', len({d['id'] for d in live}) == len(live))
 import re as _re
-keys = [_re.sub(r'[^a-z0-9]', '', d['title'].lower()) + '|' + d['os'] for d in live]; T('site data: no title+OS appears twice after dedupe', len(set(keys)) == len(keys), len(keys) - len(set(keys)))
+keys = [_re.sub(r'[^a-z0-9]', '', d['title'].lower()) + '|' + d['os'] + '|' + (d.get('country') or '') for d in live]; T('site data: no title+OS+country appears twice after dedupe', len(set(keys)) == len(keys), len(keys) - len(set(keys)))
 T('site data: no expired offers', all(not d['expired'] for d in live))
 T('site data: every deal has an https link; discount is null or 0..100, and never set without an original price', all(d['url'].startswith('https://') and (d['discount'] is None or 0 <= d['discount'] <= 100) and (d['discount'] is None or d['original_price']) for d in live))
 B = [d for d in live if d.get('blurb')]

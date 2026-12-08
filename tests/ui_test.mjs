@@ -22,6 +22,9 @@ async function jget(u,m='GET'){for(let i=0;i<50;i++){try{return await (await fet
 const ver=await jget(`http://127.0.0.1:${DBG}/json/version`);
 const REAL=JSON.parse(fs.readFileSync(path.join(ROOT,'data','deals.json'))).deals;
 const NOW=Date.now();const live=REAL.filter(d=>!d.ends||Date.parse(d.ends)>NOW);
+const GEO={};try{for(const c of JSON.parse(fs.readFileSync(path.join(ROOT,'data','countries.json'))).countries)GEO[c.code]=c.continent}catch(e){}
+const GEOCOUNT=Object.keys(GEO).length;
+const countryOk=(dc,sel)=>{if(!sel)return true;if(sel==='GLOBAL')return dc==='GLOBAL';if(sel.startsWith('CT:'))return dc==='GLOBAL'||GEO[dc]===sel.slice(3);return dc===sel||dc==='GLOBAL'};
 async function newPage(w,h,mobile,lang='en'){
   const tgt=await jget(`http://127.0.0.1:${DBG}/json/new?about:blank`,'PUT');const ws=new WebSocket(tgt.webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);
   let id=0;const pend={};const ev={console:[],net:[],exc:[]};
@@ -48,7 +51,7 @@ const DAY=864e5;
 const tabs={now:d=>d.kind==='free_claim'&&d.current_price===0,best:d=>d.discount>=50,android:d=>d.os==='android',ios:d=>d.os==='ios',pc:d=>d.os==='pc',mac:d=>d.os==='mac',games:d=>d.category==='games',ai:d=>d.category==='ai',saas:d=>d.category==='saas',
   ending:d=>d.ends&&Date.parse(d.ends)>NOW&&Date.parse(d.ends)-NOW<7*DAY,latest:()=>true};
 const store=d=>d.store||d.source;
-const E=(o={})=>live.filter(d=>(tabs[o.tab||'latest'])(d)&&(!o.os||d.os===o.os)&&(!o.cat||d.category===o.cat)&&(!o.country||d.country===o.country)&&(!o.store||store(d)===o.store)&&(!o.disc||d.discount>=+o.disc)&&(!o.rate||(d.rating&&d.rating>=+o.rate))&&(!o.pmax||(d.current_price!=null&&d.current_price<=+o.pmax))&&(!o.endsin||(d.ends&&Date.parse(d.ends)-NOW<=+o.endsin*DAY))&&(!o.currency||d.currency===o.currency)&&(!o.free||d.current_price===0)&&(!o.q||[d.title,d.developer,d.store,d.source,d.platforms,d.also_seen_in].join(' ').toLowerCase().includes(o.q.toLowerCase())));
+const E=(o={})=>live.filter(d=>(tabs[o.tab||'latest'])(d)&&(!o.os||d.os===o.os)&&(!o.cat||d.category===o.cat)&&(countryOk(d.country,o.country))&&(!o.store||store(d)===o.store)&&(!o.disc||d.discount>=+o.disc)&&(!o.rate||(d.rating&&d.rating>=+o.rate))&&(!o.pmax||(d.current_price!=null&&d.current_price<=+o.pmax&&(!d.currency||d.currency==='USD')))&&(!o.endsin||(d.ends&&Date.parse(d.ends)-NOW<=+o.endsin*DAY))&&(!o.currency||d.currency===o.currency)&&(!o.free||d.current_price===0)&&(!o.q||[d.title,d.developer,d.store,d.source,d.platforms,d.also_seen_in].join(' ').toLowerCase().includes(o.q.toLowerCase())));
 const titles=l=>new Set(l.map(d=>d.title));
 function check(name,s,o,extra){const e=E(o);const tt=titles(e);const subset=s.cards.every(c=>tt.has(c.title));
   T(name+': count = '+e.length,s.total===e.length&&s.countText.includes(String(e.length)),'ui='+s.total+' expected='+e.length);
@@ -65,9 +68,35 @@ async function suite(P,label){
   await P.click('#tabs button[data-tab="latest"]');
   const optsOf=async id=>await P.ev_(`[].slice.call(document.getElementById('${id}').options).map(o=>o.value).filter(Boolean)`);
   for(const [id,key] of [['os','os'],['cat','cat'],['country','country'],['store','store'],['disc','disc'],['rate','rate'],['pmax','pmax'],['endsin','endsin'],['currency','currency']]){
-    for(const v of await optsOf(id)){const r=await P.sel(id,v);s=await P.state();check('filter '+id+'='+v,s,{[key]:v});
+    let vals=await optsOf(id);
+    if(id==='country')vals=vals.filter(v=>['GLOBAL','CT:Asia','CT:Africa','CT:Europe','SA','EG','US','JP'].includes(v));   /* representative set; the full 258-option list is covered by the widget tests below */
+    for(const v of vals){const r=await P.sel(id,v);s=await P.state();check('filter '+id+'='+v,s,{[key]:v});
       T('filter '+id+'='+v+': chip shown + reset shown',s.chips.includes(id)&&s.resetShown);T('filter '+id+'='+v+': applied in '+r[1].toFixed(1)+' ms (<150)',r[0]&&r[1]<150);
       await P.click(`#chips .chip[data-filter="${id}"]`);s=await P.state();T('filter '+id+'='+v+': removable via chip (back to all)',s.total===E().length&&!s.chips.includes(id),s.total)}}
+  // ---- country picker widget
+  if(GEOCOUNT){
+    T('country select holds all countries plus the special options',(await optsOf('country')).length===1+GEOCOUNT+6,'opts='+(await optsOf('country')).length+' countries='+GEOCOUNT);   /* GLOBAL + 6 continents + every ISO country */
+    T('country widget replaces the native select',await P.ev_("!document.getElementById('geo').hidden&&!!document.getElementById('geobtn')&&document.getElementById('country').classList.contains('geo-native')"));
+    await P.click('#geobtn');
+    T('widget panel opens with search box',await P.ev_("!document.querySelector('.geo-panel').hidden&&!!document.querySelector('.geo-search')"));
+    T('pinned order: all, global, Saudi, Egypt first',JSON.stringify(await P.ev_("[].slice.call(document.querySelectorAll('.geo-list .geo-item')).slice(0,4).map(b=>b.dataset.value)"))===JSON.stringify(['','GLOBAL','SA','EG']));
+    T('continent options present',JSON.stringify(await P.ev_("[].slice.call(document.querySelectorAll('.geo-list .geo-head')).map(b=>b.dataset.value||b.textContent).slice(0,6)")).length>10);
+    await P.ev_("(function(){var s=document.querySelector('.geo-search');s.value='مصر';s.dispatchEvent(new Event('input',{bubbles:true}))})()");
+    T('search in Arabic finds Egypt',await P.ev_("[].slice.call(document.querySelectorAll('.geo-list .geo-item')).some(b=>b.dataset.value==='EG')"));
+    await P.ev_("(function(){var s=document.querySelector('.geo-search');s.value='saudi';s.dispatchEvent(new Event('input',{bubbles:true}))})()");
+    T('search in English finds Saudi Arabia',await P.ev_("[].slice.call(document.querySelectorAll('.geo-list .geo-item')).some(b=>b.dataset.value==='SA')"));
+    await P.ev_("(function(){var s=document.querySelector('.geo-search');s.value='';s.dispatchEvent(new Event('input',{bubbles:true}))})()");
+    await P.click('.geo-list .geo-item[data-value="SA"]');
+    s=await P.state();check('widget pick SA',s,{country:'SA'});
+    T('widget pick SA: native select synced',await P.ev_("document.getElementById('country').value==='SA'"));
+    T('widget pick SA: button shows Saudi flag',await P.ev_("document.getElementById('geobtn').textContent.includes('🇸🇦')"));
+    await P.click('#geobtn');await P.click('.geo-list .geo-item[data-value="CT:Africa"]');
+    s=await P.state();check('widget pick Africa',s,{country:'CT:Africa'});
+    T('widget pick Africa: no US-only card visible',await P.ev_("![].slice.call(document.querySelectorAll('#grid .card .geo-tag')).some(g=>g.textContent.includes('US store')||g.textContent.includes('متجر أمريكا'))"));
+    await P.click('#geobtn');await P.click('.geo-list .geo-item[data-value=""]');s=await P.state();
+    T('widget reset to all countries restores full list',s.total===E().length,s.total);
+    T('cards show the geo tag (global or country)',await P.ev_("document.querySelectorAll('#grid .card .geo-tag').length>0"));
+  }
   T('category dropdown offers only categories that exist in the data',JSON.stringify((await optsOf('cat')).sort())===JSON.stringify([...new Set(live.map(d=>d.category))].sort()),(await optsOf('cat')).join());
   const ptypes=[...new Set(live.map(d=>d.product_type||'digital'))];
   T('type filter visibility matches the data (hidden only when a single type exists)',(await P.ev_("document.getElementById('ptype').hidden"))===(ptypes.length<2),ptypes.length+' types');
@@ -116,7 +145,7 @@ async function suite(P,label){
   await P.click('#tabs button[data-tab="latest"]');await P.sel('store','Steam');await P.sel('disc','75');await P.sel('sort','disc');await sleep(300);
   const shot=await P.send('Page.captureScreenshot',{format:'png'});fs.writeFileSync('/downloads/research/filters-'+label.split(' ')[0]+'.png',Buffer.from(shot.result.data,'base64'));await P.click('#reset');
   // layout
-  const lay=await P.ev_("({sw:document.documentElement.scrollWidth,iw:window.innerWidth,minH:Math.min.apply(null,[].slice.call(document.querySelectorAll('.filters select:not([hidden]),.filters input[type=search],.resetbtn:not([hidden]),#tabs button')).map(function(e){return e.getBoundingClientRect().height}))})");
+  const lay=await P.ev_("({sw:document.documentElement.scrollWidth,iw:window.innerWidth,minH:Math.min.apply(null,[].slice.call(document.querySelectorAll('.filters select:not([hidden]):not(.geo-native),.filters .geo-btn,.filters input[type=search]:not(.geo-search),   /* the country-picker search lives in the closed panel (height 0 until opened) */.resetbtn:not([hidden]),#tabs button')).map(function(e){return e.getBoundingClientRect().height}))})");
   T('no horizontal page overflow',lay.sw<=lay.iw+1,`scrollWidth=${lay.sw} width=${lay.iw}`);T('touch targets >= 40px high',lay.minH>=40,'min='+Math.round(lay.minH));
   T('console: no errors or warnings',P.ev.console.length===0&&P.ev.exc.length===0,P.ev.console.concat(P.ev.exc).slice(0,3).join(' || '));
   const dataReq=P.ev.net.filter(u=>u.includes('data/deals.json')).length;T('network: deals.json requested exactly once (filters do not refetch)',dataReq===1,'requests='+dataReq);

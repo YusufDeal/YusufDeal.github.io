@@ -1,7 +1,7 @@
 {
- "run": "2026-12-08T18:01:48.610Z",
- "passed": 103,
- "total": 103,
+ "run": "2026-12-08T19:47:17.435Z",
+ "passed": 110,
+ "total": 110,
  "results": [
   {
    "test": "expired offers are never shown",
@@ -251,17 +251,17 @@
   {
    "test": "REAL data loaded",
    "pass": true,
-   "detail": "1429 deals"
+   "detail": "1431 deals"
   },
   {
    "test": "REAL tab now: every result satisfies its rule",
    "pass": true,
-   "detail": "29 results"
+   "detail": "30 results"
   },
   {
    "test": "REAL tab best: every result satisfies its rule",
    "pass": true,
-   "detail": "938 results"
+   "detail": "940 results"
   },
   {
    "test": "REAL tab android: every result satisfies its rule",
@@ -276,7 +276,7 @@
   {
    "test": "REAL tab pc: every result satisfies its rule",
    "pass": true,
-   "detail": "1010 results"
+   "detail": "1011 results"
   },
   {
    "test": "REAL tab mac: every result satisfies its rule",
@@ -286,7 +286,7 @@
   {
    "test": "REAL tab games: every result satisfies its rule",
    "pass": true,
-   "detail": "1011 results"
+   "detail": "1012 results"
   },
   {
    "test": "REAL tab ai: every result satisfies its rule",
@@ -306,7 +306,7 @@
   {
    "test": "REAL tab latest: every result satisfies its rule",
    "pass": true,
-   "detail": "1429 results"
+   "detail": "1430 results"
   },
   {
    "test": "REAL category ai only",
@@ -321,7 +321,7 @@
   {
    "test": "REAL category games only",
    "pass": true,
-   "detail": "1011"
+   "detail": "1012"
   },
   {
    "test": "REAL category saas only",
@@ -351,7 +351,7 @@
   {
    "test": "REAL os pc only",
    "pass": true,
-   "detail": "1010"
+   "detail": "1011"
   },
   {
    "test": "REAL os web only",
@@ -361,12 +361,42 @@
   {
    "test": "REAL country GLOBAL only",
    "pass": true,
-   "detail": "185"
+   "detail": "184"
   },
   {
    "test": "REAL country US only",
    "pass": true,
-   "detail": "1244"
+   "detail": "1430"
+  },
+  {
+   "test": "GLOBAL selection shows only global deals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "a specific country shows its local deals plus global ones",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "continent Asia = global + Asian countries, never US",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "unspecified country never appears under a country selection",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "max price is USD-denominated: other currencies excluded while it is active",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "country search names exist for Saudi and Egypt in Arabic and English",
+   "pass": true,
+   "detail": ""
   },
   {
    "test": "REAL store AWS only",
@@ -380,6 +410,11 @@
   },
   {
    "test": "REAL store Epic Games only",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "test": "REAL store Epic Games Store only",
    "pass": true,
    "detail": "1"
   },
@@ -416,7 +451,7 @@
   {
    "test": "REAL store GreenManGaming only",
    "pass": true,
-   "detail": "95"
+   "detail": "96"
   },
   {
    "test": "REAL store IBM Cloud only",
@@ -446,27 +481,27 @@
   {
    "test": "REAL store itch.io only",
    "pass": true,
-   "detail": "32"
+   "detail": "31"
   },
   {
    "test": "REAL discount 25%+",
    "pass": true,
-   "detail": "995"
+   "detail": "997"
   },
   {
    "test": "REAL discount 50%+",
    "pass": true,
-   "detail": "938"
+   "detail": "940"
   },
   {
    "test": "REAL discount 75%+",
    "pass": true,
-   "detail": "802"
+   "detail": "804"
   },
   {
    "test": "REAL discount 100%+",
    "pass": true,
-   "detail": "20"
+   "detail": "21"
   },
   {
    "test": "REAL discount filters nest (25>=50>=75>=100)",

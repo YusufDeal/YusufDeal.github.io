@@ -29,6 +29,18 @@ var SORTS={pop:function(a,b){return (b.popularity||0)-(a.popularity||0)},
   free:function(a,b){return (isFree(b)?1:0)-(isFree(a)?1:0)||(b.discount||0)-(a.discount||0)},
   value:function(a,b){return value(b)-value(a)||(b.discount||0)-(a.discount||0)||(b.popularity||0)-(a.popularity||0)}};
 var DEFAULTS={tab:'now',q:'',os:'',cat:'',country:'',store:'',ptype:'',disc:'',rate:'',pmax:'',endsin:'',currency:'',freeonly:false,sort:'pop'};
+/* Country filtering. st.country is '' (all), 'GLOBAL', 'CT:<continent>' or an ISO 3166-1 alpha-2 code.
+A GLOBAL deal is available in every country, so it matches a specific country or continent too, and stays
+labelled global on its card. A deal with no country data (null) is 'unspecified': it only appears under
+'all countries', never presented as available somewhere we have no evidence for. */
+var GEO=null;
+function setCountries(list){GEO={};(list||[]).forEach(function(c){if(c&&c.code)GEO[c.code]=c.continent||''})}
+function countryOk(dc,sel){
+  if(!sel)return true;
+  if(sel==='GLOBAL')return dc==='GLOBAL';
+  if(sel.indexOf('CT:')===0){var ct=sel.slice(3);return dc==='GLOBAL'||!!(dc&&GEO&&GEO[dc]===ct)}
+  return dc===sel||dc==='GLOBAL'}
+
 function filterDeals(deals,st,now){
   now=now||Date.now();st=Object.assign({},DEFAULTS,st);
   var tabf=TABS[st.tab]||TABS.latest,words=norm(st.q).split(/\s+/).filter(Boolean),md=+st.disc||0,mr=+st.rate||0;
@@ -38,13 +50,13 @@ function filterDeals(deals,st,now){
     if(words.length){var h=hay(d);for(var i=0;i<words.length;i++)if(h.indexOf(words[i])<0)return false}   /* every word must match (AND) */
     if(st.os&&d.os!==st.os)return false;
     if(st.cat&&d.category!==st.cat)return false;
-    if(st.country&&d.country!==st.country)return false;
+    if(!countryOk(d.country,st.country))return false;
     if(st.store&&(d.store||d.source)!==st.store)return false;
     if(st.ptype&&ptype(d)!==st.ptype)return false;
     if(md&&!((d.discount||0)>=md))return false;
     if(mr&&!(d.rating&&d.rating>=mr))return false;
     if(st.currency&&d.currency!==st.currency)return false;
-    if(st.pmax){if(d.current_price==null||d.current_price>+st.pmax)return false}   /* unpublished prices are excluded, not guessed */
+    if(st.pmax){if(d.current_price==null||d.current_price>+st.pmax)return false;if(d.currency&&d.currency!=='USD')return false}   /* unpublished prices are excluded, not guessed; the max-price amounts are USD, so other currencies are excluded rather than compared as if they were dollars */
     if(st.endsin){var ee=endMs(d);if(ee===null||ee-now>+st.endsin*DAY)return false}
     if(st.freeonly&&!isFree(d))return false;
     return true});
@@ -53,7 +65,7 @@ function filterDeals(deals,st,now){
 /* Filters that differ from their default (the tab is navigation, not a chip). */
 function activeFilters(st){st=Object.assign({},DEFAULTS,st);var a=[];['q','os','cat','country','store','ptype','disc','rate','pmax','endsin','currency'].forEach(function(k){if(st[k])a.push(k)});if(st.freeonly)a.push('freeonly');return a}
 function options(deals,field){var seen={},l=[];deals.forEach(function(d){var v=field==='store'?(d.store||d.source):field==='ptype'?ptype(d):d[field];if(v&&!seen[v]){seen[v]=1;l.push(v)}});return l.sort()}
-var api={filterDeals:filterDeals,activeFilters:activeFilters,options:options,value:value,norm:norm,DEFAULTS:DEFAULTS,TAB_SORT:TAB_SORT,TABS:Object.keys(TABS),SORTS:Object.keys(SORTS),isActive:isActive};
+var api={filterDeals:filterDeals,activeFilters:activeFilters,options:options,value:value,norm:norm,DEFAULTS:DEFAULTS,TAB_SORT:TAB_SORT,TABS:Object.keys(TABS),SORTS:Object.keys(SORTS),isActive:isActive,setCountries:setCountries,countryOk:countryOk};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.YDFilter=api;
 })(this);
 ;(function(){if(typeof document==='undefined')return;var h=document.documentElement;h.setAttribute('data-ran',(h.getAttribute('data-ran')||'')+' dealfilter')})();

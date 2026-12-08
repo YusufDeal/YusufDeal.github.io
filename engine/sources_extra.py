@@ -8,17 +8,18 @@ def _load(n):
     try: return json.load(open(os.path.join(D, n), encoding='utf-8'))
     except Exception: return None
 
-def itunes(history_path=None, lookup_path=None, now=None):
+def itunes(country='us', history_path=None, lookup_path=None, now=None):
     """Official Apple data. A drop is reported ONLY when our own recorded history shows a higher earlier price
     for the same app and the same country. First sight of an app proves nothing, so it only seeds history."""
+    suffix = '' if country == 'us' else '-' + country
     hp = history_path or os.path.join(D, 'price-history.json')
     hist = json.load(open(hp)) if os.path.exists(hp) else {}
-    j = _load(lookup_path) if lookup_path else _load('itunes-lookup.json')
+    j = _load(lookup_path) if lookup_path else _load('itunes-lookup%s.json' % suffix)
     now = now or datetime.now(timezone.utc)
     out = []
     for r in (j or {}).get('results', []):
         if r.get('kind') != 'software' and r.get('wrapperType') != 'software': continue
-        key = 'ios:us:%s' % r['trackId']; price = r.get('price')
+        key = 'ios:%s:%s' % (country, r['trackId']); price = r.get('price')
         if price is None: continue
         h = hist.setdefault(key, [])
         prev_max = max([p['price'] for p in h], default=None)
@@ -30,7 +31,7 @@ def itunes(history_path=None, lookup_path=None, now=None):
                 developer=r.get('sellerName'), image=r.get('artworkUrl512') or r.get('artworkUrl100'), os='ios', platforms='iPhone / iPad', category='software' if r.get('primaryGenreName') not in ('Games',) else 'games',
                 kind='free_claim' if price == 0 else 'discount', original_price=prev_max, current_price=float(price), currency=r.get('currency', 'USD'), discount=disc,
                 rating=round(r['averageUserRating'], 2) if r.get('averageUserRating') else None, rating_count=r.get('userRatingCount'), downloads=None,
-                popularity=r.get('userRatingCount'), published=started, ends=None, url=r.get('trackViewUrl', '').replace('?uo=4', ''), country='US', verified='official-api+own-history', blurb=descriptions.clean(r.get('description')),
+                popularity=r.get('userRatingCount'), published=started, ends=None, url=r.get('trackViewUrl', '').replace('?uo=4', ''), country=country.upper(), verified='official-api+own-history', blurb=descriptions.clean(r.get('description')),
                 note='Price drop seen by comparing two official Apple API readings.'))
     json.dump(hist, open(hp, 'w'), indent=1)
     return out
@@ -100,3 +101,6 @@ def update_history(deals, now, path=None):
     h = {k: v for k, v in h.items() if v['last'] >= cutoff}
     json.dump(h, open(p, 'w'), separators=(',', ':'))
     return h
+
+def itunes_sa(now=None): return itunes('sa', now=now)
+def itunes_eg(now=None): return itunes('eg', now=now)

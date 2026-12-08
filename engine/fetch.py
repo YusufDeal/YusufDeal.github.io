@@ -10,6 +10,8 @@ SOURCES = {
  'gamerpower-all.json': 'https://www.gamerpower.com/api/giveaways?sort-by=popularity',   # one call: all active giveaways (games, DLC/loot, beta)
  'epic-free.json': 'https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US',
  'apple-top-paid.json': 'https://rss.applemarketingtools.com/api/v2/us/apps/top-paid/50/apps.json',
+ 'apple-top-paid-sa.json': 'https://rss.applemarketingtools.com/api/v2/sa/apps/top-paid/50/apps.json',   # official Apple chart, Saudi store
+ 'apple-top-paid-eg.json': 'https://rss.applemarketingtools.com/api/v2/eg/apps/top-paid/50/apps.json',   # official Apple chart, Egypt store
  'itch-on-sale.xml': 'https://itch.io/games/on-sale.xml',   # official itch.io browse feed (documented: append .xml to any browse page)
  # RSS feeds (Slickdeals, mydealz, Dealabs, Chollometro) removed from the pipeline: see data/sources-removed.json
 }
@@ -48,11 +50,16 @@ def main():
     except Exception as e: status['desc-steam.json'] = 'FAILED: %s' % e
     # Apple official lookup for the charted ids (price, developer, rating, icon)
     try:
-        ids = [a['id'] for a in json.load(open(os.path.join(D, 'apple-top-paid.json')))['feed']['results']]
-        body = get('https://itunes.apple.com/lookup?country=us&id=' + ','.join(ids))
-        json.loads(body)
-        open(os.path.join(D, 'itunes-lookup.json'), 'wb').write(body)
-        status['itunes-lookup.json'] = 'ok'
+        for cc, suffix in (('us', ''), ('sa', '-sa'), ('eg', '-eg')):   # one lookup per storefront, in its own currency
+            try:
+                if not os.path.exists(os.path.join(D, 'apple-top-paid%s.json' % suffix)): continue   # chart failed this run: no lookup, no stale overwrite
+                ids = [a['id'] for a in json.load(open(os.path.join(D, 'apple-top-paid%s.json' % suffix)))['feed']['results']]
+                body = get('https://itunes.apple.com/lookup?country=%s&id=' % cc + ','.join(ids))
+                json.loads(body)
+                open(os.path.join(D, 'itunes-lookup%s.json' % suffix), 'wb').write(body)
+                status['itunes-lookup%s.json' % suffix] = 'ok'
+            except Exception as e: status['itunes-lookup%s.json' % suffix] = 'FAILED: %s' % e
+            time.sleep(0.5)
     except Exception as e: status['itunes-lookup.json'] = 'FAILED: %s' % e
     # Self-host GamerPower cover images (they hotlink ~46 KB per image otherwise). Cached per giveaway id.
     try:

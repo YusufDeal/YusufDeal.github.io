@@ -75,7 +75,14 @@ T('REAL data loaded',real.length>0,real.length+' deals');
 for(const tab of F.TABS){const l=rf({tab});T('REAL tab '+tab+': every result satisfies its rule',l.every(d=>({now:d.kind==='free_claim'&&d.current_price===0,best:d.discount>=50,android:d.os==='android',ios:d.os==='ios',pc:d.os==='pc',mac:d.os==='mac',games:d.category==='games',ai:d.category==='ai',saas:d.category==='saas',ending:d.ends&&Date.parse(d.ends)>N0&&Date.parse(d.ends)-N0<7*864e5,latest:true}[tab])),l.length+' results')}
 for(const c of F.options(real,'category')){const l=rf({tab:'latest',cat:c});T('REAL category '+c+' only',l.length>0&&l.every(d=>d.category===c),l.length)}
 for(const o of F.options(real,'os')){const l=rf({tab:'latest',os:o});T('REAL os '+o+' only',l.length>0&&l.every(d=>d.os===o),l.length)}
-for(const c of F.options(real,'country')){const l=rf({tab:'latest',country:c});T('REAL country '+c+' only',l.length>0&&l.every(d=>d.country===c),l.length)}
+for(const c of F.options(real,'country')){const l=rf({tab:'latest',country:c});T('REAL country '+c+' only',l.length>0&&l.every(d=>F.countryOk(d.country,c)),l.length)}
+F.setCountries(JSON.parse(fs.readFileSync(path.join(__dirname,'..','data','countries.json'))).countries);
+T('GLOBAL selection shows only global deals',rf({tab:'latest',country:'GLOBAL'}).every(d=>d.country==='GLOBAL'));
+T('a specific country shows its local deals plus global ones',(()=>{const l=rf({tab:'latest',country:'US'});return l.every(d=>d.country==='US'||d.country==='GLOBAL')&&l.length===real.filter(d=>!d.ends||Date.parse(d.ends)>N0).filter(d=>d.country==='US'||d.country==='GLOBAL').length})());
+T('continent Asia = global + Asian countries, never US',(()=>{const l=rf({tab:'latest',country:'CT:Asia'});return l.length>0&&l.every(d=>d.country!=='US'&&d.country!=null)})());
+T('unspecified country never appears under a country selection',(()=>{const u=mk({title:'NoCountry',country:null});const withU=D.concat([u]);const sel=F.filterDeals(withU,{tab:'latest',country:'US'},NOW);const all=F.filterDeals(withU,{tab:'latest'},NOW);return !sel.includes(u)&&all.includes(u)})());
+T('max price is USD-denominated: other currencies excluded while it is active',(()=>{const sar=mk({title:'SAR Deal',currency:'SAR',current_price:3});const withS=D.concat([sar]);return !F.filterDeals(withS,{tab:'latest',pmax:'5'},NOW).includes(sar)&&F.filterDeals(withS,{tab:'latest'},NOW).includes(sar)})());
+T('country search names exist for Saudi and Egypt in Arabic and English',(()=>{const cs=JSON.parse(fs.readFileSync(path.join(__dirname,'..','data','countries.json'))).countries;const sa=cs.find(c=>c.code==='SA'),eg=cs.find(c=>c.code==='EG');return !!(sa&&eg&&sa.ar&&eg.ar&&/Arabia/.test(sa.en)&&/Egypt/.test(eg.en))})());
 for(const s of F.options(real,'store')){const l=rf({tab:'latest',store:s});T('REAL store '+s+' only',l.length>0&&l.every(d=>(d.store||d.source)===s),l.length)}
 for(const m of [25,50,75,100]){const l=rf({tab:'latest',disc:String(m)});T('REAL discount '+m+'%+',l.every(d=>d.discount>=m),l.length)}
 T('REAL discount filters nest (25>=50>=75>=100)',[25,50,75,100].map(m=>rf({tab:'latest',disc:String(m)}).length).every((v,i,a)=>!i||a[i-1]>=v));

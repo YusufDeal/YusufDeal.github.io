@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T18:04:07.858Z",
+ "run": "2026-12-08T19:47:54.340Z",
  "passed": 211,
  "total": 211,
  "results": [
@@ -337,7 +337,7 @@
    "group": "ui desktop 1280 EN dark",
    "test": "main deals (games/apps) still render alongside",
    "pass": true,
-   "detail": "29"
+   "detail": "30"
   },
   {
    "group": "ui desktop 1280 EN dark",
@@ -571,7 +571,7 @@
    "group": "ui desktop 1280 AR light",
    "test": "main deals (games/apps) still render alongside",
    "pass": true,
-   "detail": "29"
+   "detail": "30"
   },
   {
    "group": "ui desktop 1280 AR light",
@@ -805,7 +805,7 @@
    "group": "ui mobile 390 AR dark",
    "test": "main deals (games/apps) still render alongside",
    "pass": true,
-   "detail": "29"
+   "detail": "30"
   },
   {
    "group": "ui mobile 390 AR dark",
@@ -1039,7 +1039,7 @@
    "group": "ui mobile 390 EN light",
    "test": "main deals (games/apps) still render alongside",
    "pass": true,
-   "detail": "29"
+   "detail": "30"
   },
   {
    "group": "ui mobile 390 EN light",
@@ -1237,7 +1237,7 @@
    "group": "ui failure and loading",
    "test": "brands.json fails: main games/apps deals still show",
    "pass": true,
-   "detail": "29"
+   "detail": "30"
   },
   {
    "group": "ui failure and loading",

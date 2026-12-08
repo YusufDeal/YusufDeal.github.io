@@ -1,7 +1,7 @@
 {
- "run": "2026-12-08T21:01:48",
- "passed": 21,
- "total": 21,
+ "run": "2026-12-08T22:47:17",
+ "passed": 25,
+ "total": 25,
  "results": [
   {
    "test": "first sight of a paid app is not a deal",
@@ -44,6 +44,26 @@
    "detail": ""
   },
   {
+   "test": "eg first sight only seeds history",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "eg storefront: drop detected with EG country and history key",
+   "pass": true,
+   "detail": "[{'source': 'Apple App Store (iTunes API)', 'source_url': 'https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/', 'title': 'Test App', 'developer': 'Dev', 'image': 'https://x/y.jpg', 'os': 'ios', 'platforms': 'iPhone / iPad', 'category': 'software', 'kind': 'free_claim', 'original_price': 4.99, 'current_price': 0.0, 'currency': 'USD', 'discount': 100, 'rating': 4.5, 'rating_count': 10, 'downloads': None, 'popularity': 10, 'published': '2026-12-03T00:00:00+00:00', 'ends': None, 'url': 'https://apps.apple.com/us/app/x/id1', 'country': 'EG', 'verified': 'official-api+own-history', 'blurb': None, 'note': 'Price drop seen by comparing two official Apple API readings.'}]"
+  },
+  {
+   "test": "eg deal stays live while the drop persists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "eg price back to normal ends the deal",
+   "pass": true,
+   "detail": ""
+  },
+  {
    "test": "no synthetic fixture leaked into data/",
    "pass": true,
    "detail": ""
@@ -74,7 +94,7 @@
    "detail": ""
   },
   {
-   "test": "site data: no title+OS appears twice after dedupe",
+   "test": "site data: no title+OS+country appears twice after dedupe",
    "pass": true,
    "detail": "0"
   },
@@ -91,7 +111,7 @@
   {
    "test": "blurbs: real source text, 20..210 chars, no empty or placeholder lines",
    "pass": true,
-   "detail": "219"
+   "detail": "242"
   },
   {
    "test": "blurbs: GamerPower cards all carry the source description",

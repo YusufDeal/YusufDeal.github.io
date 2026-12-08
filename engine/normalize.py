@@ -86,7 +86,7 @@ def epic():
             country='US', verified='source-reported', note='Epic free-games feed (undocumented endpoint).'))
     return out
 
-ADAPTERS = [sources_extra.itunes, lambda: gamerpower('gamerpower-all.json'), cheapshark, epic, sources_extra.itch]
+ADAPTERS = [sources_extra.itunes, sources_extra.itunes_sa, sources_extra.itunes_eg, lambda: gamerpower('gamerpower-all.json'), cheapshark, epic, sources_extra.itch]
 
 # Brand offers (data/brands.json) merged into the main feed so the iOS, Mac, AI and SaaS sections are not empty.
 # Mapping is mechanical and honest: nothing is invented, unknown prices stay null, and 'now free' stays claim-only.
@@ -140,7 +140,7 @@ def main():
     deals += brand_deals()
     seen, uniq = {}, []
     for d in deals:   # dedupe by normalized title + os; keep the better (higher discount, then cheaper); remember every other place
-        k = re.sub(r'[^a-z0-9]', '', d['title'].lower()) + '|' + d['os']
+        k = re.sub(r'[^a-z0-9]', '', d['title'].lower()) + '|' + d['os'] + '|' + (d.get('country') or '')   # availability and price differ per storefront: the same title in two countries stays two honest cards, never one mixed card
         lab = d.get('store') or d['source']
         dk = (d.get('discount') or 0, -(d['current_price'] or 0))
         if k in seen:
