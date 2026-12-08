@@ -1,6 +1,6 @@
-/* Unit + integration tests for assets/js/filters.js. Synthetic fixtures are used ONLY for unit logic; integration tests read the real data/deals.json.
+/* Unit + integration tests for assets/js/dealfilter.js. Synthetic fixtures are used ONLY for unit logic; integration tests read the real data/deals.json.
    Run: node tests/test_filters.js  -> writes tests/report-filters.json */
-const fs=require('fs'),path=require('path'),F=require('../assets/js/filters.js');
+const fs=require('fs'),path=require('path'),F=require('../assets/js/dealfilter.js');
 const R=[];function T(n,ok,d){R.push({test:n,pass:!!ok,detail:String(d===undefined?'':d)});console.log((ok?'PASS ':'FAIL ')+n,d===undefined?'':d)}
 const NOW=Date.parse('2026-12-08T12:00:00Z'),H=3600e3;
 const mk=(o)=>Object.assign({title:'T',source:'S',store:'Steam',os:'pc',category:'games',kind:'discount',current_price:5,original_price:10,discount:50,currency:'USD',country:'US',rating:null,popularity:1,published:'2026-12-08T10:00:00Z',ends:null,url:'https://x.y/z',developer:null,platforms:'PC'},o);

@@ -1,5 +1,6 @@
 (function(){
 'use strict';
+if(!window.YDFilter||!window.I18N){var e0=document.getElementById('empty'),m0=document.getElementById('emptymsg');if(e0&&m0){e0.hidden=false;m0.textContent='تعذر تحميل أحد ملفات الموقع. عطّل مانع الإعلانات لهذا الموقع أو حدّث الصفحة (Ctrl+Shift+R). | A site file failed to load. Disable your ad blocker for this site or hard refresh (Ctrl+Shift+R).'}return}
 var $=function(i){return document.getElementById(i)};
 var lang=document.documentElement.lang==='en'?'en':'ar', T=window.I18N[lang];
 var DATA=null, tab='now', shown=60, PAGE=60, F=window.YDFilter;
