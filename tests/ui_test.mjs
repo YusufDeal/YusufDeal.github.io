@@ -48,7 +48,7 @@ const DAY=864e5;
 const tabs={now:d=>d.kind==='free_claim'&&d.current_price===0,best:d=>d.discount>=50,android:d=>d.os==='android',ios:d=>d.os==='ios',pc:d=>d.os==='pc',mac:d=>d.os==='mac',games:d=>d.category==='games',ai:d=>d.category==='ai',saas:d=>d.category==='saas',
   ending:d=>d.ends&&Date.parse(d.ends)>NOW&&Date.parse(d.ends)-NOW<7*DAY,latest:()=>true};
 const store=d=>d.store||d.source;
-const E=(o={})=>live.filter(d=>(tabs[o.tab||'latest'])(d)&&(!o.os||d.os===o.os)&&(!o.cat||d.category===o.cat)&&(!o.country||d.country===o.country)&&(!o.store||store(d)===o.store)&&(!o.disc||d.discount>=+o.disc)&&(!o.rate||(d.rating&&d.rating>=+o.rate))&&(!o.free||d.current_price===0)&&(!o.q||[d.title,d.developer,d.store,d.source,d.platforms,d.also_seen_in].join(' ').toLowerCase().includes(o.q.toLowerCase())));
+const E=(o={})=>live.filter(d=>(tabs[o.tab||'latest'])(d)&&(!o.os||d.os===o.os)&&(!o.cat||d.category===o.cat)&&(!o.country||d.country===o.country)&&(!o.store||store(d)===o.store)&&(!o.disc||d.discount>=+o.disc)&&(!o.rate||(d.rating&&d.rating>=+o.rate))&&(!o.pmax||(d.current_price!=null&&d.current_price<=+o.pmax))&&(!o.endsin||(d.ends&&Date.parse(d.ends)-NOW<=+o.endsin*DAY))&&(!o.currency||d.currency===o.currency)&&(!o.free||d.current_price===0)&&(!o.q||[d.title,d.developer,d.store,d.source,d.platforms,d.also_seen_in].join(' ').toLowerCase().includes(o.q.toLowerCase())));
 const titles=l=>new Set(l.map(d=>d.title));
 function check(name,s,o,extra){const e=E(o);const tt=titles(e);const subset=s.cards.every(c=>tt.has(c.title));
   T(name+': count = '+e.length,s.total===e.length&&s.countText.includes(String(e.length)),'ui='+s.total+' expected='+e.length);
@@ -64,7 +64,7 @@ async function suite(P,label){
     if(s.total===0)T('tab '+t+': empty state with message shown',s.emptyShown&&s.emptyMsg.length>10,s.emptyMsg.slice(0,60))}
   await P.click('#tabs button[data-tab="latest"]');
   const optsOf=async id=>await P.ev_(`[].slice.call(document.getElementById('${id}').options).map(o=>o.value).filter(Boolean)`);
-  for(const [id,key] of [['os','os'],['cat','cat'],['country','country'],['store','store'],['disc','disc'],['rate','rate']]){
+  for(const [id,key] of [['os','os'],['cat','cat'],['country','country'],['store','store'],['disc','disc'],['rate','rate'],['pmax','pmax'],['endsin','endsin'],['currency','currency']]){
     for(const v of await optsOf(id)){const r=await P.sel(id,v);s=await P.state();check('filter '+id+'='+v,s,{[key]:v});
       T('filter '+id+'='+v+': chip shown + reset shown',s.chips.includes(id)&&s.resetShown);T('filter '+id+'='+v+': applied in '+r[1].toFixed(1)+' ms (<150)',r[0]&&r[1]<150);
       await P.click(`#chips .chip[data-filter="${id}"]`);s=await P.state();T('filter '+id+'='+v+': removable via chip (back to all)',s.total===E().length&&!s.chips.includes(id),s.total)}}

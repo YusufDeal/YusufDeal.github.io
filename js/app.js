@@ -30,13 +30,16 @@ function buildStatic(){
   opts('country',[['',T.country]].concat(F.options(D,'country').map(function(v){return [v,T.cn[v]||v]})));
   opts('disc',[['',T.disc],['25','25%+'],['50','50%+'],['75','75%+'],['100','100%']]);
   opts('rate',[['',T.rate],['3','3+'],['4','4+'],['4.5','4.5+']]);
+  opts('pmax',[['',T.pmax],['5',T.upto+'$5'],['15',T.upto+'$15'],['30',T.upto+'$30'],['60',T.upto+'$60']]);
+  opts('endsin',[['',T.endsin],['3',T.e3],['7',T.e7],['30',T.e30]]);
+  var cur=F.options(D,'currency');opts('currency',[['',T.currency]].concat(cur.map(function(v){return [v,v]})));$('currency').hidden=cur.length<2;
   opts('sort',F.SORTS.map(function(k){return [k,T.sort[k]]}));
   $('reset').textContent=T.reset;$('emptyreset').textContent=T.reset;$('more').textContent=T.more;
 }
 function state(){return {tab:tab,q:$('q').value.trim(),os:$('os').value,cat:$('cat').value,country:$('country').value,store:$('store').value,ptype:$('ptype').value,
-  disc:$('disc').value,rate:$('rate').value,freeonly:$('freeonly').checked,sort:$('sort').value}}
+  disc:$('disc').value,rate:$('rate').value,pmax:$('pmax').value,endsin:$('endsin').value,currency:$('currency').value,freeonly:$('freeonly').checked,sort:$('sort').value}}
 function filtered(){return F.filterDeals(DATA.deals,state(),Date.now())}
-var CTRL=['os','cat','country','store','ptype','disc','rate'];
+var CTRL=['os','cat','country','store','ptype','disc','rate','pmax','endsin','currency'];
 function chipLabel(k,st){var o=$(k);if(k==='freeonly')return T.freechip;if(k==='q')return '"'+st.q+'"';var op=o.options[o.selectedIndex];return op?op.textContent:st[k]}
 function resetAll(){$('q').value='';CTRL.forEach(function(k){$(k).value=''});$('freeonly').checked=false;shown=PAGE;render()}
 function clearOne(k){if(k==='q')$('q').value='';else if(k==='freeonly')$('freeonly').checked=false;else $(k).value='';shown=PAGE;render()}

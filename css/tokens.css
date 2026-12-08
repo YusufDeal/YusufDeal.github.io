@@ -16,10 +16,10 @@
 [data-theme="dark"]{
   --bg:#13072b; --surface:#1d1040; --surface-2:#271657; --border:#3a2878; --text:#fff; --text-2:#c9c0ea;
   --accent:var(--c-purple-400); --link:#6f9bff; --price:var(--c-yellow-400); --deal:var(--c-orange-400);
-  --btn-bg:var(--c-orange-500); --btn-text:#1a0b00; --focus:#fbd11a; --header:#13072bf2;
+  --btn-bg:var(--c-orange-500); --btn-text:#1a0b00; --focus:#fbd11a; --header:#13072bf2; --deal-text:#1a0b00;
 }
 [data-theme="light"],:root:not([data-theme]){
   --bg:#f6f3fc; --surface:#fff; --surface-2:#efe9fb; --border:#d9cff0; --text:#1a0b3d; --text-2:#51467a;
   --accent:var(--c-purple-600); --link:#1f4fd6; --price:#9a5b00; --deal:#b8470b;
-  --btn-bg:var(--c-orange-500); --btn-text:#1a0b00; --focus:#5f0ee2; --header:#fffffff2;
+  --btn-bg:var(--c-orange-500); --btn-text:#1a0b00; --focus:#5f0ee2; --header:#fffffff2; --deal-text:#fff;
 }

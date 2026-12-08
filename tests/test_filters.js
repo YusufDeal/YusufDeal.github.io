@@ -30,6 +30,10 @@ T('discount threshold 50',f({tab:'latest',disc:'50'}).every(t=>t!=='Beta Tool')&
 T('discount 100 = free-level only',f({tab:'latest',disc:'100'}).join()==='Alpha Quest');
 T('rating filter excludes unrated',f({tab:'latest',rate:'3'}).sort().join()==='Beta Tool,Gamma AI Writer'&&f({tab:'latest',rate:'4'}).join()==='Beta Tool');
 T('free only',f({tab:'latest',freeonly:true}).join()==='Alpha Quest');
+T('currency filter: unknown currency is excluded, not guessed',f({tab:'latest',currency:'USD'}).length===5&&f({tab:'latest',currency:'EUR'}).length===0,f({tab:'latest',currency:'USD'}).length);
+T('max price filter: pricier and null-price items are excluded',f({tab:'latest',pmax:'2'}).sort().join()==='Alpha Quest,Broken,Delta',f({tab:'latest',pmax:'2'}));
+T('ends-within filter: only deals ending inside the window',f({tab:'latest',endsin:'3'}).sort().join()==='Alpha Quest,Beta Tool'&&f({tab:'latest',endsin:'30'}).length===3,f({tab:'latest',endsin:'30'}));
+T('ends-within + max price combined (AND)',f({tab:'latest',endsin:'3',pmax:'4'}).join()==='Alpha Quest');
 T('product type digital matches all (default)',f({tab:'latest',ptype:'digital'}).length===f({tab:'latest'}).length&&f({tab:'latest',ptype:'physical'}).length===0);
 // search
 T('search by title part',f({tab:'latest',q:'gamm'}).join()==='Gamma AI Writer');

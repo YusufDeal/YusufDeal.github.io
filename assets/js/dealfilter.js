@@ -28,7 +28,7 @@ var SORTS={pop:function(a,b){return (b.popularity||0)-(a.popularity||0)},
   end:function(a,b){var x=endMs(a),y=endMs(b);if(x===null&&y===null)return 0;if(x===null)return 1;if(y===null)return -1;return cmpNum(x,y)},
   free:function(a,b){return (isFree(b)?1:0)-(isFree(a)?1:0)||(b.discount||0)-(a.discount||0)},
   value:function(a,b){return value(b)-value(a)||(b.discount||0)-(a.discount||0)||(b.popularity||0)-(a.popularity||0)}};
-var DEFAULTS={tab:'now',q:'',os:'',cat:'',country:'',store:'',ptype:'',disc:'',rate:'',freeonly:false,sort:'pop'};
+var DEFAULTS={tab:'now',q:'',os:'',cat:'',country:'',store:'',ptype:'',disc:'',rate:'',pmax:'',endsin:'',currency:'',freeonly:false,sort:'pop'};
 function filterDeals(deals,st,now){
   now=now||Date.now();st=Object.assign({},DEFAULTS,st);
   var tabf=TABS[st.tab]||TABS.latest,words=norm(st.q).split(/\s+/).filter(Boolean),md=+st.disc||0,mr=+st.rate||0;
@@ -43,12 +43,15 @@ function filterDeals(deals,st,now){
     if(st.ptype&&ptype(d)!==st.ptype)return false;
     if(md&&!((d.discount||0)>=md))return false;
     if(mr&&!(d.rating&&d.rating>=mr))return false;
+    if(st.currency&&d.currency!==st.currency)return false;
+    if(st.pmax){if(d.current_price==null||d.current_price>+st.pmax)return false}   /* unpublished prices are excluded, not guessed */
+    if(st.endsin){var ee=endMs(d);if(ee===null||ee-now>+st.endsin*DAY)return false}
     if(st.freeonly&&!isFree(d))return false;
     return true});
   var cmp=SORTS[st.sort]||SORTS.pop;return out.sort(cmp);
 }
 /* Filters that differ from their default (the tab is navigation, not a chip). */
-function activeFilters(st){st=Object.assign({},DEFAULTS,st);var a=[];['q','os','cat','country','store','ptype','disc','rate'].forEach(function(k){if(st[k])a.push(k)});if(st.freeonly)a.push('freeonly');return a}
+function activeFilters(st){st=Object.assign({},DEFAULTS,st);var a=[];['q','os','cat','country','store','ptype','disc','rate','pmax','endsin','currency'].forEach(function(k){if(st[k])a.push(k)});if(st.freeonly)a.push('freeonly');return a}
 function options(deals,field){var seen={},l=[];deals.forEach(function(d){var v=field==='store'?(d.store||d.source):field==='ptype'?ptype(d):d[field];if(v&&!seen[v]){seen[v]=1;l.push(v)}});return l.sort()}
 var api={filterDeals:filterDeals,activeFilters:activeFilters,options:options,value:value,norm:norm,DEFAULTS:DEFAULTS,TAB_SORT:TAB_SORT,TABS:Object.keys(TABS),SORTS:Object.keys(SORTS),isActive:isActive};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.YDFilter=api;
