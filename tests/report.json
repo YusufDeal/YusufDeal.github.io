@@ -1,0 +1,207 @@
+{
+ "run": "2026-12-08 11:37:21",
+ "passed": 40,
+ "total": 40,
+ "results": [
+  {
+   "test": "page loads, title has YUSUF DEAL",
+   "pass": true,
+   "detail": "YUSUF DEAL | Free apps, games & digital deals"
+  },
+  {
+   "test": "default lang=ar dir=rtl",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "logo image loaded (naturalWidth>0)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "Now Free shows cards",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "test": "every card has link to https store",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "every Now Free card is 100% off and price free",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "no [object Object] anywhere",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "11 section tabs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "no horizontal page overflow on mobile 390px",
+   "pass": true,
+   "detail": "390"
+  },
+  {
+   "test": "all 11 tabs render (cards or honest empty state)",
+   "pass": true,
+   "detail": "{'now': (7, False), 'best': (67, False), 'android': (1, False), 'ios': (0, True), 'pc': (66, False), 'mac': (0, True), 'games': (67, False), 'ai': (0, True), 'saas': (0, True), 'ending': (4, False), 'latest': (67, False)}"
+  },
+  {
+   "test": "empty tabs show message, not fake data",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "search no match -> 0 cards",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "search by name finds it",
+   "pass": true,
+   "detail": "undertale"
+  },
+  {
+   "test": "OS filter pc",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "OS filter ios (only real ios deals)",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "test": "category filter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "country filter US",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "discount >=75 filter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "rating >=4 filter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "sort by discount desc",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "free-only filter",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "switch to EN: lang=en dir=ltr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "EN tabs text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "lang persists after reload",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "theme toggles to light and persists",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "light persists after reload",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "contrast >=4.5 (light) all key text",
+   "pass": true,
+   "detail": "{'.card h3': 18.12, '.card .meta': 8.38, '.price .now': 5.43, '.price s': 8.38, '.btn': 5.92, '.note': 8.38, '.count': 7.64, 'nav.tabs button:not([aria-current])': 8.38, 'nav.tabs button[aria-current]': 7.93, '.hero p': 12.73, '.hero h1': 19.21}"
+  },
+  {
+   "test": "contrast >=4.5 (dark) all key text",
+   "pass": true,
+   "detail": "{'.card h3': 17.49, '.card .meta': 10.17, '.price .now': 11.86, '.price s': 10.17, '.btn': 5.92, '.note': 10.17, '.count': 11.17, 'nav.tabs button:not([aria-current])': 10.17, 'nav.tabs button[aria-current]': 7.93, '.hero p': 12.73, '.hero h1': 19.21}"
+  },
+  {
+   "test": "SEO tags (description, OG, canonical, manifest, icons, 1 h1)",
+   "pass": true,
+   "detail": "{'desc': True, 'og': True, 'canon': True, 'manifest': True, 'icon': True, 'apple': True, 'h1': 1, 'viewport': True}"
+  },
+  {
+   "test": "favicon/icons/manifest/data files all served 200",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "manifest valid JSON with icons",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "no duplicate title+os in data",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "no invented fields: rating only when source gave it",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "no invented downloads",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "every deal has https url",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "no expired deals shown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "stale unconfirmed free claims excluded",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "no console errors / exceptions",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "no failed network requests",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "perf: DCL < 1500ms local, no external libs; JS+CSS+HTML < 40KB",
+   "pass": true,
+   "detail": "{'nav': {'dcl': 23, 'load': 29}, 'bytes': {'index.html': 3921, 'assets/css/style.css': 5238, 'assets/css/tokens.css': 1733, 'assets/js/app.js': 7271, 'assets/js/i18n.js': 3449, 'assets/img/logo-mobile-96.webp': 4688, 'data/deals.json': 61473}}"
+  }
+ ]
+}

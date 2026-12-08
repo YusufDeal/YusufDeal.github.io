@@ -1,0 +1,1 @@
+try{var t=localStorage.getItem('yd-theme');if(t)document.documentElement.dataset.theme=t;var l=localStorage.getItem('yd-lang');if(l){document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr'}}catch(e){}

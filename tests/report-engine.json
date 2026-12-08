@@ -1,0 +1,52 @@
+{
+ "run": "2026-12-08T11:34:39",
+ "passed": 9,
+ "total": 9,
+ "results": [
+  {
+   "test": "first sight of a paid app is not a deal",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "same price again is not a deal",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "paid 4.99 -> 0 detected as free claim",
+   "pass": true,
+   "detail": "(4.99, 100)"
+  },
+  {
+   "test": "deal carries official developer, rating and https link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "4.99 -> 1.99 detected as discount 60%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "price rise is not a deal",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "RSS adapter returns candidates only (status unverified)",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "test": "RSS candidates are not in the site data",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "no synthetic fixture leaked into data/",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

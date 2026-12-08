@@ -1,0 +1,48 @@
+"""Extra adapters: Apple iTunes (official, with local price history) and RSS discovery (candidates only)."""
+import json, os, re
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+D = os.path.join(os.path.dirname(__file__), '..', 'data')
+def _load(n):
+    try: return json.load(open(os.path.join(D, n), encoding='utf-8'))
+    except Exception: return None
+
+def itunes(history_path=None, lookup_path=None, now=None):
+    """Official Apple data. A drop is reported ONLY when our own recorded history shows a higher earlier price
+    for the same app and the same country. First sight of an app proves nothing, so it only seeds history."""
+    hp = history_path or os.path.join(D, 'price-history.json')
+    hist = json.load(open(hp)) if os.path.exists(hp) else {}
+    j = _load(lookup_path) if lookup_path else _load('itunes-lookup.json')
+    now = now or datetime.now(timezone.utc)
+    out = []
+    for r in (j or {}).get('results', []):
+        if r.get('kind') != 'software' and r.get('wrapperType') != 'software': continue
+        key = 'ios:us:%s' % r['trackId']; price = r.get('price')
+        if price is None: continue
+        h = hist.setdefault(key, [])
+        prev_max = max([p['price'] for p in h], default=None)
+        if not h or h[-1]['price'] != price: h.append({'t': now.isoformat(), 'price': price})
+        if prev_max is not None and price < prev_max:
+            disc = round((1 - price / prev_max) * 100)
+            started = next((p['t'] for p in reversed(h) if p['price'] == price), now.isoformat())
+            out.append(dict(source='Apple App Store (iTunes API)', source_url='https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/', title=r['trackName'],
+                developer=r.get('sellerName'), image=r.get('artworkUrl512') or r.get('artworkUrl100'), os='ios', platforms='iPhone / iPad', category='software' if r.get('primaryGenreName') not in ('Games',) else 'games',
+                kind='free_claim' if price == 0 else 'discount', original_price=prev_max, current_price=float(price), currency=r.get('currency', 'USD'), discount=disc,
+                rating=round(r['averageUserRating'], 2) if r.get('averageUserRating') else None, rating_count=r.get('userRatingCount'), downloads=None,
+                popularity=r.get('userRatingCount'), published=started, ends=None, url=r.get('trackViewUrl', '').replace('?uo=4', ''), country='US', verified='official-api+own-history',
+                note='Price drop seen by comparing two official Apple API readings.'))
+    json.dump(hist, open(hp, 'w'), indent=1)
+    return out
+
+DIGITAL = re.compile(r'\b(steam|epic games|gog|ios app|iphone app|android app|google play|app store|apk|software|licen[cs]e|lifetime|vpn|antivirus|humble|itch\.io|game pass|eshop|playstation|xbox)\b', re.I)
+def rss_candidates():
+    """Discovery only. Feeds list mostly physical goods and rarely give an original price for apps, so hits
+    are written to data/candidates.json for review and are NOT shown on the site."""
+    cands = []
+    for f, name in [('rss-slickdeals.xml', 'Slickdeals'), ('rss-mydealz.xml', 'mydealz'), ('rss-dealabs.xml', 'Dealabs'), ('rss-chollometro.xml', 'Chollometro')]:
+        try: items = ET.parse(os.path.join(D, f)).getroot().findall('.//item')
+        except Exception: continue
+        for it in items:
+            t = it.findtext('title') or ''; cats = ' '.join(c.text or '' for c in it.findall('category'))
+            if DIGITAL.search(t + ' ' + cats): cands.append(dict(source=name, title=t, link=it.findtext('link'), published=it.findtext('pubDate'), status='unverified: no structured original price'))
+    return cands

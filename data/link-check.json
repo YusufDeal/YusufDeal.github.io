@@ -1,0 +1,541 @@
+{
+ "checked": "2026-12-08T11:34:28",
+ "results": {
+  "ffa0651ad9": {
+   "title": "Mysterious House",
+   "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+   "status": 200,
+   "final": "https://freebies.indiegala.com/mysterious-house",
+   "ok": true,
+   "class": "ok"
+  },
+  "72e4e8df47": {
+   "title": "Die Young",
+   "url": "https://www.gamerpower.com/open/die-young",
+   "status": 200,
+   "final": "https://freebies.indiegala.com/die-young?ref=gamerpower",
+   "ok": true,
+   "class": "ok"
+  },
+  "1754e35a23": {
+   "title": "Rulebound",
+   "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
+   "status": 200,
+   "final": "https://garagemonke.itch.io/rulebound",
+   "ok": true,
+   "class": "ok"
+  },
+  "f4d3c4521d": {
+   "title": "Strange Antiquities",
+   "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "3583febb74": {
+   "title": "Julai",
+   "url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "71a89294d0": {
+   "title": "Zi",
+   "url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "2060922cf6": {
+   "title": "Hidden around the World",
+   "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "abbd14c748": {
+   "title": "LIMBO",
+   "url": "https://www.cheapshark.com/redirect?dealID=X9XEB%2Fw3H%2BmI80UYR458fzGB9zWEHde%2Bz2e8vPvNWl4%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "805b799ff7": {
+   "title": "Hitman 2: Silent Assassin",
+   "url": "https://www.cheapshark.com/redirect?dealID=9LFlfPPXEpdvcFz68YG4VUutBRsMNuc2at1lcODyQYk%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "82ac1fb44f": {
+   "title": "INSIDE",
+   "url": "https://www.cheapshark.com/redirect?dealID=MNeCPwsOA2Ep3wim%2FLwY4C0rcPZGEkwjwOSlzBwXs8c%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "cdfde69d23": {
+   "title": "Freedom Fighters",
+   "url": "https://www.cheapshark.com/redirect?dealID=BJODKdo23Gp%2BdAVErkHh9KLxu%2BaEIA3Hk%2FJC9RDburU%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "bc7f9a49c7": {
+   "title": "System Shock: Enhanced Edition",
+   "url": "https://www.cheapshark.com/redirect?dealID=jnbPaJAKkZgkQ8%2BNISd6nZ04bmQVgxs3spX9Aar0KOQ%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "ddbed933bc": {
+   "title": "Invincible Presents: Atom Eve",
+   "url": "https://www.cheapshark.com/redirect?dealID=AdhSnoVmZe5ISORSl6Jj9Fg00WLrT%2F4UvC3FA9WXJZE%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "4b0dec4c58": {
+   "title": "Crypt of the NecroDancer",
+   "url": "https://www.cheapshark.com/redirect?dealID=5Aiw0UGtePMGhVWUzvhkvd8VLBIn9OJEJ3%2BD4SSwr0k%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "8838c63722": {
+   "title": "Before Your Eyes",
+   "url": "https://www.cheapshark.com/redirect?dealID=zeU4JoXhmRl1nAdq5EQpr1HfjDyMwEr4ovlnOtjjx5U%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "b04c433aef": {
+   "title": "Goetia",
+   "url": "https://www.cheapshark.com/redirect?dealID=pwBfc7ANBMDSvhpNi3bkvCpBuG2negkJLfD3RwIo9G4%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "c629155510": {
+   "title": "Warhammer 40,000: Mechanicus",
+   "url": "https://www.cheapshark.com/redirect?dealID=EciVg%2BFEtvPzxbIdb1fIsQhnd98IaYt0bGkhu0eF57I%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "85a2f14db1": {
+   "title": "Tropico 3",
+   "url": "https://www.cheapshark.com/redirect?dealID=rR7LqIwS6jZ0raFEXU577MgqK7CyWi%2Ff01OEPw6oHes%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "6238a383d8": {
+   "title": "Mediterranea Inferno",
+   "url": "https://www.cheapshark.com/redirect?dealID=RneahqTCq%2BKwYNvmRGPD3lfR5mt93egyAONAFi64qpc%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "c138ce71b9": {
+   "title": "Undertale",
+   "url": "https://www.cheapshark.com/redirect?dealID=59lFoDjVJRYLp30FBR2CTbVqDc1pLUVdcrVhcRfvDqw%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "d3bbbfe365": {
+   "title": "Green Hell",
+   "url": "https://www.cheapshark.com/redirect?dealID=iUVXeEDqxCFmRDPjCo1c%2BPX3LgmEOhKzlf5f8GcNcAM%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "bd9221c2d7": {
+   "title": "WRC 9 FIA World Rally Championship",
+   "url": "https://www.cheapshark.com/redirect?dealID=DDrPikONqnsaoo%2BvSNpTRn%2FwjZncJs8B85qbBOQUSQg%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "fd1f2cf304": {
+   "title": "Deaths Door",
+   "url": "https://www.cheapshark.com/redirect?dealID=hnQsem1EUWLrYrNeWxzi3xidD5eYMgK4bOkOC7%2FTepA%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "bea2153c4a": {
+   "title": "Beholder 2",
+   "url": "https://www.cheapshark.com/redirect?dealID=J3sW%2BauwYqn7qMPW5EMom4W9doRLGVBk9YFivi1e00s%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "6cca9da2e3": {
+   "title": "Tower of Time",
+   "url": "https://www.cheapshark.com/redirect?dealID=gguSIDvjtEBR2As2%2FU3Glxf0%2Fjy54H%2F1eY6OEMUsSy8%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "29b83c4fef": {
+   "title": "GRIP: Combat Racing",
+   "url": "https://www.cheapshark.com/redirect?dealID=FYkc9rJX1dCWV3lNGrIJGadw3hNLLiEkZQwxmMCYzL8%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "ee8b8cfd7c": {
+   "title": "Ad Infinitum",
+   "url": "https://www.cheapshark.com/redirect?dealID=UOpuw3u1%2FomHITCq57PZQ2eBjiTO%2B76tUgUOwsWnjHQ%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "0a8860ecb6": {
+   "title": "Whateverland",
+   "url": "https://www.cheapshark.com/redirect?dealID=S5xyLMZzRkPF63uLmXofCXwx73UyF4yK3XyWrixJidY%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "f69f88e75c": {
+   "title": "Blasphemous",
+   "url": "https://www.cheapshark.com/redirect?dealID=ZSLJFGK%2FaxD5j5hNK7BA0qH9XeE1LPRUJ2TshhWAtxg%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "addb54505e": {
+   "title": "Saturnalia",
+   "url": "https://www.cheapshark.com/redirect?dealID=izlHHRbJDApQZbARPh2p9JIAk0szsy2xOtcjZK%2FGtUM%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "a45572bdbb": {
+   "title": "Syberia",
+   "url": "https://www.cheapshark.com/redirect?dealID=f5%2FOJIgTIvJFwMhR14dvx%2B5dW3oTrJYlgoBxOSBHoBc%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "0489161077": {
+   "title": "Project Warlock",
+   "url": "https://www.cheapshark.com/redirect?dealID=kHGFjLRC8FsW%2BaP58C8YVg6vSyDpgYeDxzukpKqnBN4%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "a7799ce810": {
+   "title": "City of Brass",
+   "url": "https://www.cheapshark.com/redirect?dealID=MoNj3AcjVQCtiW%2BvO0%2FVOQYYbtz32jvNUH%2FrYG8st1w%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "7590f0f5d4": {
+   "title": "Space Haven",
+   "url": "https://www.cheapshark.com/redirect?dealID=mPk9sfMall3e%2B%2FJnobTB02%2BQfXA5T1b%2FwSEjONl4Yak%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "046dacbcd4": {
+   "title": "Filament",
+   "url": "https://www.cheapshark.com/redirect?dealID=DKB6mXLbyamhJwySlafs0%2B6HUjeSLZuL7Uxj1BlflbY%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "1808af8bd5": {
+   "title": "Dry Drowning",
+   "url": "https://www.cheapshark.com/redirect?dealID=h6KyMoilZgqxd8oektcvvcxSVrSx0iEPCFH3w7AE2fc%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "46024b39e2": {
+   "title": "WrestleQuest",
+   "url": "https://www.cheapshark.com/redirect?dealID=73%2BT2ChMFKBu54tqrRXSOo7fbIDTUrDGsOYUwSj0X0Q%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "bfb217377f": {
+   "title": "Disjunction",
+   "url": "https://www.cheapshark.com/redirect?dealID=lNHGQdA5kfKYJVO6fHfWNeQgbgzvNP5TTRel1yCbmK0%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "91ffb8cc59": {
+   "title": "Original Journey",
+   "url": "https://www.cheapshark.com/redirect?dealID=t%2Bnsnf0Y1JMkU5frcYO8i%2FVyMLAryv09a5V23jprDGE%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "d70db3351a": {
+   "title": "RoboCop: Rogue City",
+   "url": "https://www.cheapshark.com/redirect?dealID=d%2FXXjbO7jDIH8lSTy2bcGxzfizt4ks30TNnN9hb7Zss%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "5042e2ef08": {
+   "title": "LEGRAND LEGACY: Tale of the Fatebounds",
+   "url": "https://www.cheapshark.com/redirect?dealID=Zp80doz8MuxTKsjmq9K4cNJKYWgNTcqMuC6SZmvjDus%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "749fcc58bd": {
+   "title": "Wraith: The Oblivion - Afterlife",
+   "url": "https://www.cheapshark.com/redirect?dealID=IQnPneHZlKIz9yOuqSGWn2oZ7eiV211prAJ82KvGz4o%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "8cc9a9e966": {
+   "title": "Hunting Simulator 2",
+   "url": "https://www.cheapshark.com/redirect?dealID=KnP%2FH6IAg5TiWTAQjM3kXR%2Bfg%2BBtXusZN28zyd%2Fo3hI%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "419e97e6d3": {
+   "title": "Alan Wake",
+   "url": "https://www.cheapshark.com/redirect?dealID=xNnM2EBxJHwUuUHr7FdQxUGDVw7QGPGY1GX3ttyNrhg%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "bb35d9ac50": {
+   "title": "Crown Wars: The Black Prince",
+   "url": "https://www.cheapshark.com/redirect?dealID=oCf5eaDpo95kNJZomDmKUOaVy00bo5v1yoz8p5PG4nE%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "88cd78207e": {
+   "title": "Syberia II",
+   "url": "https://www.cheapshark.com/redirect?dealID=Yey%2Fi78E%2BSiyxOrAtL13Dm79ni0XbBMcpQpIyHuoPYE%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "8ac9ccaa50": {
+   "title": "Lucifer Within Us",
+   "url": "https://www.cheapshark.com/redirect?dealID=9%2B%2FtkVF0hIj%2BF6FGWoqY5xXQ%2Fe6sCNDfq0YTLZo52NM%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "b9fd45ff4d": {
+   "title": "The Darkness II",
+   "url": "https://www.cheapshark.com/redirect?dealID=4VGW4ix4gorvRoqMdDrM%2FGPsr4Bfnb7Y7CsjdKijUFU%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "444efc1ac5": {
+   "title": "Silt",
+   "url": "https://www.cheapshark.com/redirect?dealID=%2F2v5x14%2FEMrtx4I5iB9yY7pyFHttT%2F%2FAKQzw4e0W1SY%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "500f730a7a": {
+   "title": "Chef Life: A Restaurant Simulator",
+   "url": "https://www.cheapshark.com/redirect?dealID=sQ%2BzVcKllPRZoqj9wUzTaqZe0VutEgzTfIcbJKNjNQ4%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "f2cdc82014": {
+   "title": "SteamWorld Dig 2",
+   "url": "https://www.cheapshark.com/redirect?dealID=4Qck4RHBfza55qmx04vbr3QeQKr8Jc322pFaUbKOQpg%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "d5197ca2fb": {
+   "title": "Submerged: Hidden Depths",
+   "url": "https://www.cheapshark.com/redirect?dealID=z17pDGFK%2Blx%2BCxV3E7kRLhVYdkTX6XVl4%2BZjQhSC7G0%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "0774b4ecd6": {
+   "title": "Train Station Renovation",
+   "url": "https://www.cheapshark.com/redirect?dealID=0k7wDhHKcZOC567fabZbHej%2Bg5cNZw%2FlWbe3rs14w9U%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "3930574f35": {
+   "title": "Autonauts",
+   "url": "https://www.cheapshark.com/redirect?dealID=flBwvsU455i9Db7%2BuN1IJ8S8yHGPDmFHeWrwwbrvXo0%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "1e8ec3ccfc": {
+   "title": "Card Shark",
+   "url": "https://www.cheapshark.com/redirect?dealID=tIobnLXtMiyIbGfp9%2B8lyTJ9qnQM%2F50BK7vGuZ%2BGCf4%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "4ed713a4fb": {
+   "title": "The Gap",
+   "url": "https://www.cheapshark.com/redirect?dealID=EOVyVEQnbbr8C0kEh%2FUcJ4GkenI%2FXKB4D%2BWdZsQ0f6Y%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "11521048d2": {
+   "title": "Control Ultimate Edition",
+   "url": "https://www.cheapshark.com/redirect?dealID=feQSLZIzxKb6QDHbvEx8M35I%2BUwY5gZLIxaBgqHaC6s%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "30581df824": {
+   "title": "Football, Tactics and Glory",
+   "url": "https://www.cheapshark.com/redirect?dealID=9wufB0e0aXd1c7cvuvh4jsC%2BzhvMSUpc%2Bf5HvCLd7g8%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "3aba6f30c9": {
+   "title": "Rogue Lords",
+   "url": "https://www.cheapshark.com/redirect?dealID=U6tWzT38I%2Bvt5Fz1A2cyGQbOQvNukLIAJR3xwpSLYPI%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "6ed6b106bd": {
+   "title": "Robin Hood: The Legend of Sherwood",
+   "url": "https://www.cheapshark.com/redirect?dealID=tZDeQrNXQv08JZ8E9w07s1ihqdQQsfthRpqOFqw%2Fp7E%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "e2b1263c36": {
+   "title": "In Sound Mind",
+   "url": "https://www.cheapshark.com/redirect?dealID=iImYoPy0j7n3o1IK7v57owHqRWwORcpCjaH92Bz00kg%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "332c48260f": {
+   "title": "Once Upon a Jester",
+   "url": "https://www.cheapshark.com/redirect?dealID=vC4lz%2Bsp3t6YpAZviUl2dwqCVg9GxCt6HNKIsB4rMPY%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "369280b861": {
+   "title": "Resident Evil 2",
+   "url": "https://www.cheapshark.com/redirect?dealID=wfO%2F2i0XG%2FAvVi9EAI2k%2FBVnHsZMNGA%2FvrDGUw%2BZz7g%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "5fa3aef1fc": {
+   "title": "Moon Hunters",
+   "url": "https://www.cheapshark.com/redirect?dealID=YXX4FqgXXwTZG1mmZ8nTTEI4zrjIfCG7F3%2BD4YQZRKY%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "7184dadb89": {
+   "title": "WRC 10 FIA World Rally Championship",
+   "url": "https://www.cheapshark.com/redirect?dealID=btP63LTOxoL6lLKFs6apIvTrE%2Fz49HM9ZsA8j6fbUW4%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "690acee47d": {
+   "title": "MirrorMoon EP",
+   "url": "https://www.cheapshark.com/redirect?dealID=YU7M7b6iMoW1Jl9xHWtJcIWoVERO9aBacVObb7z35Bg%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  },
+  "5279514b3d": {
+   "title": "Dr. Fetus Mean Meat Machine",
+   "url": "https://www.cheapshark.com/redirect?dealID=Rq7CilO8xwyqqHx0Wl9p%2F8G9YkP9NHgVXuMobgNNKP8%3D",
+   "status": 403,
+   "final": "cf-challenge",
+   "ok": false,
+   "class": "unverifiable"
+  }
+ }
+}
