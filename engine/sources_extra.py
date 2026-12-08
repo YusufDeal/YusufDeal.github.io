@@ -46,3 +46,21 @@ def rss_candidates():
             t = it.findtext('title') or ''; cats = ' '.join(c.text or '' for c in it.findall('category'))
             if DIGITAL.search(t + ' ' + cats): cands.append(dict(source=name, title=t, link=it.findtext('link'), published=it.findtext('pubDate'), status='unverified: no structured original price'))
     return cands
+
+
+HIST_KEEP_DAYS = 90
+def update_history(deals, now, path=None):
+    """Compact archive of seen deals: first/last seen and price changes per deal id. Entries unseen for 90 days are pruned
+    so the repo does not grow without limit. Feeds future 'lowest price seen' and freshness scoring; invents nothing."""
+    p = path or os.path.join(D, 'deal-history.json')
+    h = json.load(open(p)) if os.path.exists(p) else {}
+    t = now.isoformat(timespec='minutes')
+    for d in deals:
+        e = h.setdefault(d['id'], dict(title=d['title'], store=d.get('store') or d['source'], os=d['os'], first=t, prices=[]))
+        e['last'] = t
+        if not e['prices'] or e['prices'][-1][1] != d['current_price']: e['prices'].append([t, d['current_price']])
+        e['min'] = min(x[1] for x in e['prices'])
+    cutoff = (now - __import__('datetime').timedelta(days=HIST_KEEP_DAYS)).isoformat(timespec='minutes')
+    h = {k: v for k, v in h.items() if v['last'] >= cutoff}
+    json.dump(h, open(p, 'w'), separators=(',', ':'))
+    return h

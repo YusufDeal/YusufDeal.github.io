@@ -67,7 +67,7 @@ function card(d){
 function render(){
   if(!DATA)return;var l=filtered(),g=$('grid');g.textContent='';var f=document.createDocumentFragment();l.forEach(function(d){f.appendChild(card(d))});g.appendChild(f);
   $('count').textContent=l.length+' '+T.count;var em=$('empty');em.hidden=l.length>0;em.textContent=l.length?'':T.empty;
-  var st=$('stats');st.textContent='';var srcs={};DATA.deals.forEach(function(d){srcs[d.source]=1});
+  var st=$('stats');st.textContent='';var srcs={};DATA.deals.forEach(function(d){srcs[d.store||d.source]=1});
   [[DATA.deals.length,T.stats.deals],[DATA.deals.filter(function(d){return d.current_price===0}).length,T.stats.free],[Object.keys(srcs).length,T.stats.src]].forEach(function(s){
     var x=el('div','stat');x.appendChild(el('b',null,String(s[0])));x.appendChild(el('span',null,s[1]));st.appendChild(x)});
   $('fgen').textContent=T.fgen+': '+new Date(DATA.generated).toLocaleString(lang)}

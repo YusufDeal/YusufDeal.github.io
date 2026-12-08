@@ -1,13 +1,11 @@
 {
- "gamerpower-pc.json": "ok",
- "gamerpower-android.json": "ok",
- "gamerpower-ios.json": "ok",
- "cheapshark-steam.json": "ok",
+ "gamerpower-all.json": "ok",
  "epic-free.json": "ok",
- "apple-top-paid.json": "ok",
+ "apple-top-paid.json": "FAILED: HTTP Error 504: Gateway Time-out",
  "rss-slickdeals.xml": "ok",
  "rss-mydealz.xml": "ok",
  "rss-dealabs.xml": "ok",
  "rss-chollometro.xml": "ok",
- "itunes-lookup.json": "ok"
+ "cheapshark-all.json": "ok (1200 deals, 20 requests)",
+ "itunes-lookup.json": "FAILED: Expecting value: line 1 column 1 (char 0)"
 }

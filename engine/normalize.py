@@ -25,7 +25,7 @@ def gamerpower(fname):
         os_ = 'pc' if 'PC' in plats else 'android' if 'Android' in plats else 'ios' if 'iOS' in plats else 'pc'
         out.append(dict(source='GamerPower', source_url='https://www.gamerpower.com', title=re.sub(r'\s*\((?:[^)]*)\)?\s*Giveaway$|\s*Giveaway$', '', g['title']).strip(),
             developer=None, image=g.get('image') or g.get('thumbnail'), os=os_, platforms=plats,
-            category='games' if g.get('type') == 'Game' else 'software' if g.get('type') == 'Loot' and False else ('games' if g.get('type')=='Game' else 'software'),
+            category='games', gp_type={'Game': 'game', 'DLC': 'dlc_loot', 'Loot': 'dlc_loot', 'Early Access': 'early_access', 'Beta': 'early_access'}.get(g.get('type'), 'other'),
             kind='free_claim', original_price=money(g.get('worth')), current_price=0.0, currency='USD', discount=100,
             rating=None, downloads=None, popularity=g.get('users'), published=iso(g.get('published_date')),
             ends=iso(g['end_date']) if g.get('end_date') not in (None, 'N/A') else None,
@@ -33,22 +33,27 @@ def gamerpower(fname):
             note='Free claim reported by GamerPower; confirm on the store page before relying on it.'))
     return out
 
+CS_STORE = {'1': 'Steam', '7': 'GOG', '15': 'Fanatical', '27': 'Gamesplanet', '3': 'GreenManGaming'}
+MIN_DISCOUNT = 25      # editorial thresholds (adjustable): hide tiny discounts and sub-$4.99 originals
+MIN_ORIGINAL = 4.99
 def cheapshark():
     out = []
-    for d in load('cheapshark-steam.json') or []:
+    for d in load('cheapshark-all.json') or []:
         if not isinstance(d, dict) or d.get('isOnSale') != '1': continue
         sale, norm = float(d['salePrice']), float(d['normalPrice'])
         if norm <= 0: continue
         pct = round((1 - sale / norm) * 100)
-        out.append(dict(source='CheapShark', source_url='https://www.cheapshark.com', title=d['title'], developer=None,
-            image=d.get('thumb'), os='pc', platforms='PC (Steam)', category='games',
+        if sale > 0 and (pct < MIN_DISCOUNT or norm < MIN_ORIGINAL): continue
+        store = CS_STORE.get(str(d.get('storeID')), 'Store %s' % d.get('storeID'))
+        out.append(dict(source='CheapShark', store=store, source_url='https://www.cheapshark.com', title=d['title'], developer=None,
+            image=d.get('thumb'), os='pc', platforms='PC (%s)' % store, category='games',
             kind='free_claim' if sale == 0 else 'discount', original_price=norm, current_price=sale, currency='USD', discount=pct,
             rating=int(d['steamRatingPercent']) / 20 if d.get('steamRatingPercent') not in (None, '0') else None,
             rating_label=d.get('steamRatingText'), rating_count=int(d.get('steamRatingCount') or 0) or None,
             downloads=None, popularity=int(d.get('steamRatingCount') or 0),
             published=datetime.fromtimestamp(int(d['lastChange']), timezone.utc).isoformat() if d.get('lastChange') else None,
             ends=None, url='https://www.cheapshark.com/redirect?dealID=' + d['dealID'], country='US', verified='source-reported',
-            note='Price in USD (US store) via CheapShark; other countries can differ.'))
+            note='Price in USD via CheapShark (%s); other countries can differ.' % store))
     return out
 
 def epic():
@@ -72,8 +77,7 @@ def epic():
             country='US', verified='source-reported', note='Epic free-games feed (undocumented endpoint).'))
     return out
 
-ADAPTERS = [sources_extra.itunes, lambda: gamerpower('gamerpower-pc.json'), lambda: gamerpower('gamerpower-android.json'),
-            lambda: gamerpower('gamerpower-ios.json'), cheapshark, epic]
+ADAPTERS = [sources_extra.itunes, lambda: gamerpower('gamerpower-all.json'), cheapshark, epic]
 
 def main():
     deals, report = [], []
@@ -82,17 +86,19 @@ def main():
         except Exception as ex: r = []; report.append(str(ex))
         deals += r
     seen, uniq = {}, []
-    for d in deals:   # dedupe by normalized title + os; keep the better (higher discount, then free)
+    for d in deals:   # dedupe by normalized title + os; keep the better (higher discount, then cheaper); remember every other place
         k = re.sub(r'[^a-z0-9]', '', d['title'].lower()) + '|' + d['os']
+        lab = d.get('store') or d['source']
         if k in seen:
-            o = uniq[seen[k]]
+            o = uniq[seen[k]]; alts = set(filter(None, (o.get('also_seen_in') or '').split(', ')))
             if (d['discount'], -d['current_price']) > (o['discount'], -o['current_price']):
-                d['also_seen_in'] = o['source']; uniq[seen[k]] = d
-            else: o['also_seen_in'] = d['source']
+                alts.add(o.get('store') or o['source']); alts.discard(lab); d['also_seen_in'] = ', '.join(sorted(alts)); uniq[seen[k]] = d
+            else:
+                alts.add(lab); o['also_seen_in'] = ', '.join(sorted(alts - {o.get('store') or o['source']}))
             continue
         seen[k] = len(uniq); uniq.append(d)
     for d in uniq:
-        d['id'] = hashlib.sha1((d['title'] + d['os'] + d['source']).encode()).hexdigest()[:10]
+        d['id'] = hashlib.sha1((d['title'] + d['os'] + d['source'] + (d.get('store') or '')).encode()).hexdigest()[:10]
         if d['ends']:
             try: d['expired'] = datetime.fromisoformat(d['ends'].replace('Z', '+00:00')) < NOW
             except Exception: d['expired'] = False
@@ -114,6 +120,7 @@ def main():
         bad = {k for k, v in lc['results'].items() if v.get('class', 'ok' if v['ok'] else 'broken') == 'broken'}   # 403/Cloudflare challenge = unverifiable, not broken
         for d in [x for x in uniq if x['id'] in bad]: d['rejected_reason'] = 'link check failed'; rejected.append(d)
         uniq = [x for x in uniq if x['id'] not in bad]
+    sources_extra.update_history(uniq, NOW)
     json.dump(sources_extra.rss_candidates(), open(os.path.join(D, 'candidates.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(dict(generated=NOW.isoformat(), count=len(rejected), deals=rejected), open(os.path.join(D, 'rejected.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(dict(generated=NOW.isoformat(), count=len(uniq), errors=report, deals=uniq), open(os.path.join(D, 'deals.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T11:34:39",
+ "run": "2026-12-08T12:38:34",
  "passed": 9,
  "total": 9,
  "results": [
@@ -36,7 +36,7 @@
   {
    "test": "RSS adapter returns candidates only (status unverified)",
    "pass": true,
-   "detail": "1"
+   "detail": "6"
   },
   {
    "test": "RSS candidates are not in the site data",

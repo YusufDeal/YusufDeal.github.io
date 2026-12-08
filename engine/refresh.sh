@@ -13,7 +13,7 @@ def now(p): return json.load(open(p))
 def core(p, d):
     if isinstance(d, dict) and p.endswith('deals.json'): d = {k: v for k, v in d.items() if k != 'generated'}
     return d
-diff = [p for p in ('data/deals.json', 'data/price-history.json', 'data/candidates.json') if core(p, head(p)) != core(p, now(p))]
+diff = [p for p in ('data/deals.json', 'data/price-history.json', 'data/candidates.json', 'data/deal-history.json') if core(p, head(p)) != core(p, now(p))]
 print(' '.join(diff))
 PY
 )

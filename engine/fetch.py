@@ -5,10 +5,7 @@ import os, sys, time, json, urllib.request, urllib.parse
 D = os.path.join(os.path.dirname(__file__), '..', 'data')
 UA = 'YusufDeal/0.3 (+https://YusufDeal.github.io; open-source deals aggregator)'
 SOURCES = {
- 'gamerpower-pc.json': 'https://www.gamerpower.com/api/giveaways?platform=pc&type=game&sort-by=popularity',
- 'gamerpower-android.json': 'https://www.gamerpower.com/api/giveaways?platform=android&type=game',
- 'gamerpower-ios.json': 'https://www.gamerpower.com/api/giveaways?platform=ios&type=game',
- 'cheapshark-steam.json': 'https://www.cheapshark.com/api/1.0/deals?storeID=1&onSale=1&sortBy=Deal%20Rating&pageSize=60',
+ 'gamerpower-all.json': 'https://www.gamerpower.com/api/giveaways?sort-by=popularity',   # one call: all active giveaways (games, DLC/loot, beta)
  'epic-free.json': 'https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US',
  'apple-top-paid.json': 'https://rss.applemarketingtools.com/api/v2/us/apps/top-paid/50/apps.json',
  'rss-slickdeals.xml': 'https://www.slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1',
@@ -19,12 +16,31 @@ SOURCES = {
 def get(url):
     req = urllib.request.Request(url, headers={'User-Agent': UA})
     with urllib.request.urlopen(req, timeout=30) as r: return r.read()
+CS_STORES = {1: 'Steam', 7: 'GOG', 15: 'Fanatical', 27: 'Gamesplanet', 3: 'GreenManGaming'}
+CS_PAGES = 4   # 60 deals per page; 5 stores x 4 pages = 20 polite requests per run
+KEEP = ('title', 'dealID', 'storeID', 'salePrice', 'normalPrice', 'isOnSale', 'savings', 'steamRatingPercent', 'steamRatingText',
+        'steamRatingCount', 'metacriticScore', 'lastChange', 'thumb', 'steamAppID', 'gameID', 'dealRating')
+def cheapshark_multi(status):
+    out, ok = [], 0
+    for sid, name in CS_STORES.items():
+        for p in range(CS_PAGES):
+            url = 'https://www.cheapshark.com/api/1.0/deals?storeID=%d&onSale=1&sortBy=Deal%%20Rating&pageSize=60&pageNumber=%d' % (sid, p)
+            try:
+                rows = json.loads(get(url)); ok += 1
+                if not isinstance(rows, list) or not rows: break
+                out += [{k: r.get(k) for k in KEEP} for r in rows]
+            except Exception as e: status['cheapshark-%d-p%d' % (sid, p)] = 'FAILED: %s' % e; break
+            time.sleep(0.6)
+    if out:   # compact merged file; if every request failed keep the previous file
+        json.dump(out, open(os.path.join(D, 'cheapshark-all.json'), 'w'), separators=(',', ':')); status['cheapshark-all.json'] = 'ok (%d deals, %d requests)' % (len(out), ok)
+    else: status['cheapshark-all.json'] = 'FAILED: no data'
 def main():
     status = {}
     for name, url in SOURCES.items():
         try: open(os.path.join(D, name), 'wb').write(get(url)); status[name] = 'ok'
         except Exception as e: status[name] = 'FAILED: %s' % e   # keep the previous file if any
         time.sleep(0.5)
+    cheapshark_multi(status)
     # Apple official lookup for the charted ids (price, developer, rating, icon)
     try:
         ids = [a['id'] for a in json.load(open(os.path.join(D, 'apple-top-paid.json')))['feed']['results']]
