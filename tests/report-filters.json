@@ -1,7 +1,7 @@
 {
- "run": "2026-12-08T13:57:43.555Z",
- "passed": 82,
- "total": 82,
+ "run": "2026-12-08T16:30:26.698Z",
+ "passed": 102,
+ "total": 102,
  "results": [
   {
    "test": "expired offers are never shown",
@@ -75,6 +75,26 @@
   },
   {
    "test": "free only",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "currency filter: unknown currency is excluded, not guessed",
+   "pass": true,
+   "detail": "5"
+  },
+  {
+   "test": "max price filter: pricier and null-price items are excluded",
+   "pass": true,
+   "detail": "Alpha Quest,Delta,Broken"
+  },
+  {
+   "test": "ends-within filter: only deals ending inside the window",
+   "pass": true,
+   "detail": "Alpha Quest,Beta Tool,Epsilon"
+  },
+  {
+   "test": "ends-within + max price combined (AND)",
    "pass": true,
    "detail": ""
   },
@@ -231,7 +251,7 @@
   {
    "test": "REAL data loaded",
    "pass": true,
-   "detail": "972 deals"
+   "detail": "1386 deals"
   },
   {
    "test": "REAL tab now: every result satisfies its rule",
@@ -241,7 +261,7 @@
   {
    "test": "REAL tab best: every result satisfies its rule",
    "pass": true,
-   "detail": "923 results"
+   "detail": "903 results"
   },
   {
    "test": "REAL tab android: every result satisfies its rule",
@@ -251,47 +271,67 @@
   {
    "test": "REAL tab ios: every result satisfies its rule",
    "pass": true,
-   "detail": "0 results"
+   "detail": "216 results"
   },
   {
    "test": "REAL tab pc: every result satisfies its rule",
    "pass": true,
-   "detail": "971 results"
+   "detail": "967 results"
   },
   {
    "test": "REAL tab mac: every result satisfies its rule",
    "pass": true,
-   "detail": "0 results"
+   "detail": "64 results"
   },
   {
    "test": "REAL tab games: every result satisfies its rule",
    "pass": true,
-   "detail": "972 results"
+   "detail": "968 results"
   },
   {
    "test": "REAL tab ai: every result satisfies its rule",
    "pass": true,
-   "detail": "0 results"
+   "detail": "15 results"
   },
   {
    "test": "REAL tab saas: every result satisfies its rule",
    "pass": true,
-   "detail": "0 results"
+   "detail": "121 results"
   },
   {
    "test": "REAL tab ending: every result satisfies its rule",
    "pass": true,
-   "detail": "6 results"
+   "detail": "9 results"
   },
   {
    "test": "REAL tab latest: every result satisfies its rule",
    "pass": true,
-   "detail": "972 results"
+   "detail": "1386 results"
+  },
+  {
+   "test": "REAL category ai only",
+   "pass": true,
+   "detail": "15"
+  },
+  {
+   "test": "REAL category devices only",
+   "pass": true,
+   "detail": "280"
   },
   {
    "test": "REAL category games only",
    "pass": true,
-   "detail": "972"
+   "detail": "968"
+  },
+  {
+   "test": "REAL category saas only",
+   "pass": true,
+   "detail": "121"
+  },
+  {
+   "test": "REAL category software only",
+   "pass": true,
+   "detail": "2"
   },
   {
    "test": "REAL os android only",
@@ -299,19 +339,49 @@
    "detail": "1"
   },
   {
+   "test": "REAL os ios only",
+   "pass": true,
+   "detail": "216"
+  },
+  {
+   "test": "REAL os mac only",
+   "pass": true,
+   "detail": "64"
+  },
+  {
    "test": "REAL os pc only",
    "pass": true,
-   "detail": "971"
+   "detail": "967"
+  },
+  {
+   "test": "REAL os web only",
+   "pass": true,
+   "detail": "138"
   },
   {
    "test": "REAL country GLOBAL only",
    "pass": true,
-   "detail": "17"
+   "detail": "154"
   },
   {
    "test": "REAL country US only",
    "pass": true,
-   "detail": "955"
+   "detail": "1232"
+  },
+  {
+   "test": "REAL store AWS only",
+   "pass": true,
+   "detail": "132"
+  },
+  {
+   "test": "REAL store Apple only",
+   "pass": true,
+   "detail": "280"
+  },
+  {
+   "test": "REAL store Epic Games only",
+   "pass": true,
+   "detail": "1"
   },
   {
    "test": "REAL store Fanatical only",
@@ -321,7 +391,7 @@
   {
    "test": "REAL store GOG only",
    "pass": true,
-   "detail": "194"
+   "detail": "193"
   },
   {
    "test": "REAL store GamerPower only",
@@ -334,34 +404,64 @@
    "detail": "222"
   },
   {
+   "test": "REAL store GitHub only",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "test": "REAL store Google Cloud only",
+   "pass": true,
+   "detail": "1"
+  },
+  {
    "test": "REAL store GreenManGaming only",
    "pass": true,
-   "detail": "96"
+   "detail": "84"
+  },
+  {
+   "test": "REAL store IBM Cloud only",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "test": "REAL store Microsoft only",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "test": "REAL store Microsoft Azure only",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "test": "REAL store Spotify only",
+   "pass": true,
+   "detail": "1"
   },
   {
    "test": "REAL store Steam only",
    "pass": true,
-   "detail": "218"
+   "detail": "226"
   },
   {
    "test": "REAL discount 25%+",
    "pass": true,
-   "detail": "972"
+   "detail": "956"
   },
   {
    "test": "REAL discount 50%+",
    "pass": true,
-   "detail": "923"
+   "detail": "903"
   },
   {
    "test": "REAL discount 75%+",
    "pass": true,
-   "detail": "796"
+   "detail": "771"
   },
   {
    "test": "REAL discount 100%+",
    "pass": true,
-   "detail": "17"
+   "detail": "8"
   },
   {
    "test": "REAL discount filters nest (25>=50>=75>=100)",

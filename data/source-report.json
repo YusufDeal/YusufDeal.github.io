@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T16:30:21.061114+00:00",
+ "generated": "2026-12-08T17:58:03.034183+00:00",
  "sources": [
   {
    "source": "AWS",
@@ -29,7 +29,7 @@
    "source": "Apple App Store (iTunes API)",
    "raw": 50,
    "file": "itunes-lookup.json",
-   "last_ok": "2026-12-08T13:43Z",
+   "last_ok": "2026-12-08T17:58Z",
    "fetch_status": "ok",
    "valid": 0,
    "duplicate": 0,
@@ -54,7 +54,7 @@
    "duplicate": 1,
    "raw": 12,
    "file": "epic-free.json",
-   "last_ok": "2026-12-08T13:43Z",
+   "last_ok": "2026-12-08T17:58Z",
    "fetch_status": "ok",
    "valid": 0,
    "expired": 0,
@@ -68,18 +68,18 @@
    "below_threshold": 1,
    "duplicate": 14,
    "file": "cheapshark-all.json",
-   "last_ok": "2026-12-08T13:43Z",
+   "last_ok": "2026-12-08T17:58Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
    "expired": 0,
    "rejected_other": 0
   },
   {
    "source": "GOG",
-   "valid": 193,
+   "valid": 194,
    "raw": 240,
-   "duplicate": 47,
+   "duplicate": 46,
    "file": "cheapshark-all.json",
-   "last_ok": "2026-12-08T13:43Z",
+   "last_ok": "2026-12-08T17:58Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
    "expired": 0,
    "below_threshold": 0,
@@ -87,12 +87,12 @@
   },
   {
    "source": "GamerPower",
-   "valid": 17,
+   "valid": 16,
    "rejected_other": 84,
    "expired": 4,
-   "raw": 105,
+   "raw": 104,
    "file": "gamerpower-all.json",
-   "last_ok": "2026-12-08T13:43Z",
+   "last_ok": "2026-12-08T17:58Z",
    "fetch_status": "ok",
    "duplicate": 0,
    "below_threshold": 0
@@ -103,7 +103,7 @@
    "raw": 240,
    "duplicate": 18,
    "file": "cheapshark-all.json",
-   "last_ok": "2026-12-08T13:43Z",
+   "last_ok": "2026-12-08T17:58Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
    "expired": 0,
    "below_threshold": 0,
@@ -135,12 +135,12 @@
   },
   {
    "source": "GreenManGaming",
-   "valid": 84,
+   "valid": 95,
    "raw": 240,
-   "below_threshold": 155,
-   "duplicate": 1,
+   "below_threshold": 138,
+   "duplicate": 7,
    "file": "cheapshark-all.json",
-   "last_ok": "2026-12-08T13:43Z",
+   "last_ok": "2026-12-08T17:58Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
    "expired": 0,
    "rejected_other": 0
@@ -200,9 +200,21 @@
    "below_threshold": 1,
    "duplicate": 23,
    "file": "cheapshark-all.json",
-   "last_ok": "2026-12-08T13:43Z",
+   "last_ok": "2026-12-08T17:58Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
    "expired": 0,
+   "rejected_other": 0
+  },
+  {
+   "source": "itch.io",
+   "valid": 32,
+   "file": "itch-on-sale.xml",
+   "last_ok": "2026-12-08T17:58Z",
+   "fetch_status": "ok",
+   "raw": 0,
+   "duplicate": 0,
+   "expired": 0,
+   "below_threshold": 0,
    "rejected_other": 0
   }
  ]

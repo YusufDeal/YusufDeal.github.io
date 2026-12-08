@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T16:29:39",
+ "run": "2026-12-08T20:58:08",
  "passed": 18,
  "total": 18,
  "results": [
@@ -66,7 +66,7 @@
   {
    "test": "source report lists every connected source with counts",
    "pass": true,
-   "detail": "8"
+   "detail": "18"
   },
   {
    "test": "site data: ids are unique (no duplicate rows)",
@@ -84,7 +84,7 @@
    "detail": ""
   },
   {
-   "test": "site data: every deal has https link, price and discount 0..100",
+   "test": "site data: every deal has an https link; discount is null or 0..100, and never set without an original price",
    "pass": true,
    "detail": ""
   },

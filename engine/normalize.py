@@ -83,7 +83,7 @@ def epic():
             country='US', verified='source-reported', note='Epic free-games feed (undocumented endpoint).'))
     return out
 
-ADAPTERS = [sources_extra.itunes, lambda: gamerpower('gamerpower-all.json'), cheapshark, epic]
+ADAPTERS = [sources_extra.itunes, lambda: gamerpower('gamerpower-all.json'), cheapshark, epic, sources_extra.itch]
 
 # Brand offers (data/brands.json) merged into the main feed so the iOS, Mac, AI and SaaS sections are not empty.
 # Mapping is mechanical and honest: nothing is invented, unknown prices stay null, and 'now free' stays claim-only.
@@ -123,7 +123,7 @@ def write_source_report(shown, rejected):
     except Exception: pass
     for lab, s in STATS.items(): row(lab).update(s)
     FILES = {'GamerPower': 'gamerpower-all.json', 'Steam': 'cheapshark-all.json', 'GOG': 'cheapshark-all.json', 'Fanatical': 'cheapshark-all.json',
-             'Gamesplanet': 'cheapshark-all.json', 'GreenManGaming': 'cheapshark-all.json', 'Epic Games Store': 'epic-free.json', 'Apple App Store (iTunes API)': 'itunes-lookup.json'}
+             'Gamesplanet': 'cheapshark-all.json', 'GreenManGaming': 'cheapshark-all.json', 'Epic Games Store': 'epic-free.json', 'Apple App Store (iTunes API)': 'itunes-lookup.json', 'itch.io': 'itch-on-sale.xml'}
     for lab, r in rows.items():
         f = FILES.get(lab); r['file'] = f; r['last_ok'] = last_ok.get(f); r['fetch_status'] = status.get(f)
         for k in ('valid', 'raw', 'duplicate', 'expired', 'below_threshold', 'rejected_other'): r.setdefault(k, 0)

@@ -34,6 +34,40 @@ def itunes(history_path=None, lookup_path=None, now=None):
     json.dump(hist, open(hp, 'w'), indent=1)
     return out
 
+def itch(path=None, now=None):
+    """itch.io official on-sale feed. Every item carries the seller's own current price, full price and sale end,
+    so the discount is computed from two published prices and never from the title text."""
+    import email.utils
+    now = now or datetime.now(timezone.utc)
+    try: items = ET.parse(path or os.path.join(D, 'itch-on-sale.xml')).getroot().findall('.//item')
+    except Exception: return []
+    out = []
+    for it in items:
+        t = lambda tag: (it.findtext(tag) or '').strip()
+        try:
+            cur = float(t('price').replace('$', '')); full = float(t('fullPrice').replace('$', ''))
+        except Exception: continue
+        title = t('plainTitle') or re.sub(r'\s*\[[^]]*\]', '', t('title')).strip()
+        link = t('link')
+        if not title or not link.startswith('https://') or full <= 0 or cur >= full: continue
+        ends = None
+        try: ends = email.utils.parsedate_to_datetime(t('saleends')).isoformat()
+        except Exception: pass
+        pub = None
+        try: pub = email.utils.parsedate_to_datetime(t('updateDate') or t('pubDate')).isoformat()
+        except Exception: pass
+        dev = None
+        m = re.match(r'https://([^.]+)\.itch\.io/', link)
+        if m: dev = m.group(1)
+        out.append(dict(source='itch.io', source_url='https://itch.io/games/on-sale', title=title,
+            developer=dev, image=t('imageurl') or None, os='pc', platforms='PC (itch.io)', category='games',
+            kind='free_claim' if cur == 0 else 'discount', original_price=full, current_price=cur,
+            currency=t('currency') or 'USD', discount=round((1 - cur / full) * 100),
+            rating=None, downloads=None, popularity=None, published=pub, ends=ends,
+            url=link, country='GLOBAL', verified='source-reported',
+            note='Official itch.io sales feed; confirm the price on the game page.'))
+    return out
+
 DIGITAL = re.compile(r'\b(steam|epic games|gog|ios app|iphone app|android app|google play|app store|apk|software|licen[cs]e|lifetime|vpn|antivirus|humble|itch\.io|game pass|eshop|playstation|xbox)\b', re.I)
 def rss_candidates():
     """Discovery only. Feeds list mostly physical goods and rarely give an original price for apps, so hits

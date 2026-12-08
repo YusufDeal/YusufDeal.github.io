@@ -8,6 +8,7 @@ SOURCES = {
  'gamerpower-all.json': 'https://www.gamerpower.com/api/giveaways?sort-by=popularity',   # one call: all active giveaways (games, DLC/loot, beta)
  'epic-free.json': 'https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US',
  'apple-top-paid.json': 'https://rss.applemarketingtools.com/api/v2/us/apps/top-paid/50/apps.json',
+ 'itch-on-sale.xml': 'https://itch.io/games/on-sale.xml',   # official itch.io browse feed (documented: append .xml to any browse page)
  # RSS feeds (Slickdeals, mydealz, Dealabs, Chollometro) removed from the pipeline: see data/sources-removed.json
 }
 def get(url):

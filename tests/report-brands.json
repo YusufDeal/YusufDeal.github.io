@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T13:30:34.367Z",
+ "run": "2026-12-08T15:54:59.034Z",
  "passed": 211,
  "total": 211,
  "results": [
@@ -7,7 +7,7 @@
    "group": "data integrity",
    "test": "deals exist and come from at least 3 working official sources",
    "pass": true,
-   "detail": "542 deals, 5 ok sources"
+   "detail": "541 deals, 5 ok sources"
   },
   {
    "group": "data integrity",
@@ -91,7 +91,7 @@
    "group": "filter logic",
    "test": "default view = active deals only (expired excluded)",
    "pass": true,
-   "detail": "541 vs 541"
+   "detail": "540 vs 540"
   },
   {
    "group": "filter logic",
@@ -121,25 +121,25 @@
    "group": "filter logic",
    "test": "discount filter 20%+",
    "pass": true,
-   "detail": "10"
+   "detail": "11"
   },
   {
    "group": "filter logic",
    "test": "discount filter 30%+",
    "pass": true,
-   "detail": "6"
+   "detail": "7"
   },
   {
    "group": "filter logic",
    "test": "discount filter 40%+",
    "pass": true,
-   "detail": "6"
+   "detail": "7"
   },
   {
    "group": "filter logic",
    "test": "discount filter 50%+",
    "pass": true,
-   "detail": "3"
+   "detail": "4"
   },
   {
    "group": "filter logic",
@@ -187,7 +187,7 @@
    "group": "filter logic",
    "test": "combined: Apple + Refurbished + Laptops",
    "pass": true,
-   "detail": "55"
+   "detail": "54"
   },
   {
    "group": "filter logic",
@@ -211,7 +211,7 @@
    "group": "filter logic",
    "test": "search with several words is AND (macbook pro)",
    "pass": true,
-   "detail": "39"
+   "detail": "38"
   },
   {
    "group": "filter logic",
@@ -331,7 +331,7 @@
    "group": "ui desktop 1280 EN dark",
    "test": "official deals render by default: count equals independent expected value",
    "pass": true,
-   "detail": "541 (cards 36)"
+   "detail": "540 (cards 36)"
   },
   {
    "group": "ui desktop 1280 EN dark",
@@ -349,7 +349,7 @@
    "group": "ui desktop 1280 EN dark",
    "test": "browser filter: brand = Apple",
    "pass": true,
-   "detail": "392 vs 392"
+   "detail": "391 vs 391"
   },
   {
    "group": "ui desktop 1280 EN dark",
@@ -361,7 +361,7 @@
    "group": "ui desktop 1280 EN dark",
    "test": "browser filter: product type = Laptops",
    "pass": true,
-   "detail": "55 vs 55"
+   "detail": "54 vs 54"
   },
   {
    "group": "ui desktop 1280 EN dark",
@@ -379,7 +379,7 @@
    "group": "ui desktop 1280 EN dark",
    "test": "browser filter: discount 20%+",
    "pass": true,
-   "detail": "10 vs 10"
+   "detail": "11 vs 11"
   },
   {
    "group": "ui desktop 1280 EN dark",
@@ -391,7 +391,7 @@
    "group": "ui desktop 1280 EN dark",
    "test": "browser filter: region = United States",
    "pass": true,
-   "detail": "541 vs 541"
+   "detail": "540 vs 540"
   },
   {
    "group": "ui desktop 1280 EN dark",
@@ -451,7 +451,7 @@
    "group": "ui desktop 1280 EN dark",
    "test": "clear filters restores the full active list and hides the reset button",
    "pass": true,
-   "detail": "541"
+   "detail": "540"
   },
   {
    "group": "ui desktop 1280 EN dark",
@@ -469,7 +469,7 @@
    "group": "ui desktop 1280 EN dark",
    "test": "Technology Deals view: count equals independent expected",
    "pass": true,
-   "detail": "529"
+   "detail": "528"
   },
   {
    "group": "ui desktop 1280 EN dark",
@@ -511,7 +511,7 @@
    "group": "ui desktop 1280 EN dark",
    "test": "after language switch the deals are still shown",
    "pass": true,
-   "detail": "541"
+   "detail": "540"
   },
   {
    "group": "ui desktop 1280 EN dark",
@@ -565,7 +565,7 @@
    "group": "ui desktop 1280 AR light",
    "test": "official deals render by default: count equals independent expected value",
    "pass": true,
-   "detail": "541 (cards 36)"
+   "detail": "540 (cards 36)"
   },
   {
    "group": "ui desktop 1280 AR light",
@@ -583,7 +583,7 @@
    "group": "ui desktop 1280 AR light",
    "test": "browser filter: brand = Apple",
    "pass": true,
-   "detail": "392 vs 392"
+   "detail": "391 vs 391"
   },
   {
    "group": "ui desktop 1280 AR light",
@@ -595,7 +595,7 @@
    "group": "ui desktop 1280 AR light",
    "test": "browser filter: product type = Laptops",
    "pass": true,
-   "detail": "55 vs 55"
+   "detail": "54 vs 54"
   },
   {
    "group": "ui desktop 1280 AR light",
@@ -613,7 +613,7 @@
    "group": "ui desktop 1280 AR light",
    "test": "browser filter: discount 20%+",
    "pass": true,
-   "detail": "10 vs 10"
+   "detail": "11 vs 11"
   },
   {
    "group": "ui desktop 1280 AR light",
@@ -625,7 +625,7 @@
    "group": "ui desktop 1280 AR light",
    "test": "browser filter: region = United States",
    "pass": true,
-   "detail": "541 vs 541"
+   "detail": "540 vs 540"
   },
   {
    "group": "ui desktop 1280 AR light",
@@ -685,7 +685,7 @@
    "group": "ui desktop 1280 AR light",
    "test": "clear filters restores the full active list and hides the reset button",
    "pass": true,
-   "detail": "541"
+   "detail": "540"
   },
   {
    "group": "ui desktop 1280 AR light",
@@ -703,7 +703,7 @@
    "group": "ui desktop 1280 AR light",
    "test": "Technology Deals view: count equals independent expected",
    "pass": true,
-   "detail": "529"
+   "detail": "528"
   },
   {
    "group": "ui desktop 1280 AR light",
@@ -745,7 +745,7 @@
    "group": "ui desktop 1280 AR light",
    "test": "after language switch the deals are still shown",
    "pass": true,
-   "detail": "541"
+   "detail": "540"
   },
   {
    "group": "ui desktop 1280 AR light",
@@ -799,7 +799,7 @@
    "group": "ui mobile 390 AR dark",
    "test": "official deals render by default: count equals independent expected value",
    "pass": true,
-   "detail": "541 (cards 36)"
+   "detail": "540 (cards 36)"
   },
   {
    "group": "ui mobile 390 AR dark",
@@ -817,7 +817,7 @@
    "group": "ui mobile 390 AR dark",
    "test": "browser filter: brand = Apple",
    "pass": true,
-   "detail": "392 vs 392"
+   "detail": "391 vs 391"
   },
   {
    "group": "ui mobile 390 AR dark",
@@ -829,7 +829,7 @@
    "group": "ui mobile 390 AR dark",
    "test": "browser filter: product type = Laptops",
    "pass": true,
-   "detail": "55 vs 55"
+   "detail": "54 vs 54"
   },
   {
    "group": "ui mobile 390 AR dark",
@@ -847,7 +847,7 @@
    "group": "ui mobile 390 AR dark",
    "test": "browser filter: discount 20%+",
    "pass": true,
-   "detail": "10 vs 10"
+   "detail": "11 vs 11"
   },
   {
    "group": "ui mobile 390 AR dark",
@@ -859,7 +859,7 @@
    "group": "ui mobile 390 AR dark",
    "test": "browser filter: region = United States",
    "pass": true,
-   "detail": "541 vs 541"
+   "detail": "540 vs 540"
   },
   {
    "group": "ui mobile 390 AR dark",
@@ -919,7 +919,7 @@
    "group": "ui mobile 390 AR dark",
    "test": "clear filters restores the full active list and hides the reset button",
    "pass": true,
-   "detail": "541"
+   "detail": "540"
   },
   {
    "group": "ui mobile 390 AR dark",
@@ -937,7 +937,7 @@
    "group": "ui mobile 390 AR dark",
    "test": "Technology Deals view: count equals independent expected",
    "pass": true,
-   "detail": "529"
+   "detail": "528"
   },
   {
    "group": "ui mobile 390 AR dark",
@@ -979,7 +979,7 @@
    "group": "ui mobile 390 AR dark",
    "test": "after language switch the deals are still shown",
    "pass": true,
-   "detail": "541"
+   "detail": "540"
   },
   {
    "group": "ui mobile 390 AR dark",
@@ -1033,7 +1033,7 @@
    "group": "ui mobile 390 EN light",
    "test": "official deals render by default: count equals independent expected value",
    "pass": true,
-   "detail": "541 (cards 36)"
+   "detail": "540 (cards 36)"
   },
   {
    "group": "ui mobile 390 EN light",
@@ -1051,7 +1051,7 @@
    "group": "ui mobile 390 EN light",
    "test": "browser filter: brand = Apple",
    "pass": true,
-   "detail": "392 vs 392"
+   "detail": "391 vs 391"
   },
   {
    "group": "ui mobile 390 EN light",
@@ -1063,7 +1063,7 @@
    "group": "ui mobile 390 EN light",
    "test": "browser filter: product type = Laptops",
    "pass": true,
-   "detail": "55 vs 55"
+   "detail": "54 vs 54"
   },
   {
    "group": "ui mobile 390 EN light",
@@ -1081,7 +1081,7 @@
    "group": "ui mobile 390 EN light",
    "test": "browser filter: discount 20%+",
    "pass": true,
-   "detail": "10 vs 10"
+   "detail": "11 vs 11"
   },
   {
    "group": "ui mobile 390 EN light",
@@ -1093,7 +1093,7 @@
    "group": "ui mobile 390 EN light",
    "test": "browser filter: region = United States",
    "pass": true,
-   "detail": "541 vs 541"
+   "detail": "540 vs 540"
   },
   {
    "group": "ui mobile 390 EN light",
@@ -1153,7 +1153,7 @@
    "group": "ui mobile 390 EN light",
    "test": "clear filters restores the full active list and hides the reset button",
    "pass": true,
-   "detail": "541"
+   "detail": "540"
   },
   {
    "group": "ui mobile 390 EN light",
@@ -1171,7 +1171,7 @@
    "group": "ui mobile 390 EN light",
    "test": "Technology Deals view: count equals independent expected",
    "pass": true,
-   "detail": "529"
+   "detail": "528"
   },
   {
    "group": "ui mobile 390 EN light",
@@ -1213,7 +1213,7 @@
    "group": "ui mobile 390 EN light",
    "test": "after language switch the deals are still shown",
    "pass": true,
-   "detail": "541"
+   "detail": "540"
   },
   {
    "group": "ui mobile 390 EN light",
@@ -1265,7 +1265,7 @@
   },
   {
    "group": "live link check",
-   "test": "deal links checked: 156 of 542 distinct (all non-Apple links + 6 Apple); 154 ok, 2 blocked, 0 broken",
+   "test": "deal links checked: 156 of 541 distinct (all non-Apple links + 6 Apple); 154 ok, 2 blocked, 0 broken",
    "pass": true,
    "detail": ""
   }
