@@ -17,7 +17,7 @@ function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.s
 function opts(sel,list){var s=$(sel),v=s.value;s.textContent='';list.forEach(function(o){var op=el('option',null,o[1]);op.value=o[0];s.appendChild(op)});if(v&&list.some(function(o){return o[0]===v}))s.value=v}
 function buildStatic(){
   $('h1').innerHTML=T.h1;$('sub').textContent=T.sub;$('q').placeholder=T.q;$('freelabel').textContent=T.freeonly;
-  $('fdesc').textContent=T.fdesc;$('fsrc').textContent=T.fsrc;$('fcopy').textContent=T.fcopy;
+  $('fdesc').textContent=T.fdesc;$('follow-p').textContent=T.follow;$('fsrc').textContent=T.fsrc;$('fcopy').textContent=T.fcopy;
   var nav=$('tabs');nav.textContent='';TABS.forEach(function(k){var b=el('button',null,T.tabs[k]);b.type='button';b.dataset.tab=k;
     if(k===tab)b.setAttribute('aria-current','true');b.onclick=function(){if(tab===k)return;tab=k;if(F.TAB_SORT[k])$('sort').value=F.TAB_SORT[k];shown=PAGE;buildStatic();render()};nav.appendChild(b)});
   var D=DATA?DATA.deals:[];

@@ -63,3 +63,25 @@ footer.site a{color:#fff}footer.site p{max-width:55ch;margin:var(--sp-2) 0}
 .more{text-align:center;padding-bottom:var(--sp-7)}
 .empty .resetbtn{margin-top:var(--sp-3)}
 .tabs button:focus-visible,.chip:focus-visible,.resetbtn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* social section + footer icons (inline SVG, no external library) */
+.follow{padding:var(--sp-6) 0;background:var(--surface-2);border-top:1px solid var(--border)}
+.follow h2{margin:0 0 var(--sp-2);font-size:var(--fs-lg)}
+.follow p{margin:0 0 var(--sp-2);color:var(--text-2);max-width:60ch}
+.follow .follow-tag{font-weight:800;color:var(--accent)}
+.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-2);margin:var(--sp-4) 0 var(--sp-3)}
+.scard,.sicon{--b:#444;--g:#fff;text-decoration:none;color:var(--text)}
+.scard{display:flex;align-items:center;gap:var(--sp-2);min-height:48px;padding:6px var(--sp-3);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-md);font-weight:700;font-size:var(--fs-sm);transition:transform .15s,border-color .15s}
+.scard svg,.sicon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.scard svg{box-sizing:content-box;padding:7px;border-radius:50%;background:var(--b);color:var(--g)}
+.sicon{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--b);color:var(--g);border:1px solid #ffffff40}
+.sicons{display:flex;flex-wrap:wrap;gap:8px;margin:var(--sp-2) 0}
+.s-facebook{--b:#1877f2}.s-instagram{--b:#e4405f}.s-tiktok{--b:#111}.s-youtube{--b:#f00}.s-x{--b:#111}.s-threads{--b:#111}.s-snapchat{--b:#fffc00;--g:#111}
+[data-theme="light"] .s-tiktok,[data-theme="light"] .s-x,[data-theme="light"] .s-threads{--b:#111}
+.scard:hover,.scard:focus-visible{transform:translateY(-2px);border-color:var(--accent)}
+.sicon:hover,.sicon:focus-visible{transform:scale(1.08)}
+.scard:focus-visible,.sicon:focus-visible,.follow-all a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.follow-all a{color:var(--link);font-weight:700}
+@media(min-width:520px){.socials{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:760px){.socials{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.scard,.sicon{transition:none}}

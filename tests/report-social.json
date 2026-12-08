@@ -1,0 +1,533 @@
+{
+ "run": "2026-12-08T10:23:04.406Z",
+ "passed": 80,
+ "total": 82,
+ "live": {
+  "FACEBOOK": {
+   "status": 400,
+   "final": "https://www.facebook.com/share/1B9RWwNfaY/"
+  },
+  "INSTAGRAM": {
+   "status": 200,
+   "final": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2FYusuffezzat.g&is_from_rle"
+  },
+  "TIKTOK": {
+   "status": 200,
+   "final": "https://www.tiktok.com/@yusuffezzat.g"
+  },
+  "YOUTUBE": {
+   "status": 200,
+   "final": "https://www.youtube.com/@yusuffezzat.g?si=JspReiquLagtZkw-"
+  },
+  "SNAPCHAT": {
+   "status": 200,
+   "final": "https://www.snapchat.com/@yusufezzat.g?share_id=2BWuLem9ReE&locale=ar-AA"
+  },
+  "THREADS": {
+   "status": 200,
+   "final": "https://www.threads.com/yusuffezzat.g"
+  },
+  "X": {
+   "status": 200,
+   "final": "https://x.com/yusuffezzat_g"
+  },
+  "LINKTREE": {
+   "status": 406,
+   "final": "https://linktr.ee/yusufezzat"
+  }
+ },
+ "results": [
+  {
+   "viewport": "desktop dark",
+   "test": "7 social cards shown in the standalone section",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "7 icons shown in footer",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "section title is \"تابع يوسف عزت | Follow Yusuf Ezzat\"",
+   "pass": true,
+   "detail": "تابع يوسف عزت | Follow Yusuf Ezzat"
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "description and tagline present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "section sits after the deals and before the footer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "every card and footer icon href is identical to the Linktree link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "only the 7 Linktree links + Linktree itself are used (no extra/invented links)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "Linktree page link in both places",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "external links open in a new tab with noopener noreferrer (mailto excluded)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "all links are https except the mailto link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "every icon has an accessible label with the platform name",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "touch targets >= 44px",
+   "pass": true,
+   "detail": "min=44"
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "every card and icon is fully inside the viewport (not clipped)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "no horizontal overflow",
+   "pass": true,
+   "detail": "1265 vs 1280"
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "keyboard Tab reaches all 7 accounts (and Linktree)",
+   "pass": true,
+   "detail": "facebook,instagram,tiktok,youtube,x,threads,snapchat,linktree,linktree-footer"
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "filters, tabs and reset still work with the new section",
+   "pass": true,
+   "detail": "959/193/959"
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "console clean (no errors or warnings)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop dark",
+   "test": "no third-party requests added (no tracker/script/icon library)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "7 social cards shown in the standalone section",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "viewport": "desktop light",
+   "test": "7 icons shown in footer",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "viewport": "desktop light",
+   "test": "section title is \"تابع يوسف عزت | Follow Yusuf Ezzat\"",
+   "pass": true,
+   "detail": "تابع يوسف عزت | Follow Yusuf Ezzat"
+  },
+  {
+   "viewport": "desktop light",
+   "test": "description and tagline present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "section sits after the deals and before the footer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "every card and footer icon href is identical to the Linktree link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "only the 7 Linktree links + Linktree itself are used (no extra/invented links)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "Linktree page link in both places",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "external links open in a new tab with noopener noreferrer (mailto excluded)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "all links are https except the mailto link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "every icon has an accessible label with the platform name",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "touch targets >= 44px",
+   "pass": true,
+   "detail": "min=44"
+  },
+  {
+   "viewport": "desktop light",
+   "test": "every card and icon is fully inside the viewport (not clipped)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "no horizontal overflow",
+   "pass": true,
+   "detail": "1265 vs 1280"
+  },
+  {
+   "viewport": "desktop light",
+   "test": "keyboard Tab reaches all 7 accounts (and Linktree)",
+   "pass": true,
+   "detail": "facebook,instagram,tiktok,youtube,x,threads,snapchat,linktree,linktree-footer"
+  },
+  {
+   "viewport": "desktop light",
+   "test": "filters, tabs and reset still work with the new section",
+   "pass": true,
+   "detail": "959/193/959"
+  },
+  {
+   "viewport": "desktop light",
+   "test": "console clean (no errors or warnings)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop light",
+   "test": "no third-party requests added (no tracker/script/icon library)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "7 social cards shown in the standalone section",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "7 icons shown in footer",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "section title is \"تابع يوسف عزت | Follow Yusuf Ezzat\"",
+   "pass": true,
+   "detail": "تابع يوسف عزت | Follow Yusuf Ezzat"
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "description and tagline present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "section sits after the deals and before the footer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "every card and footer icon href is identical to the Linktree link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "only the 7 Linktree links + Linktree itself are used (no extra/invented links)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "Linktree page link in both places",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "external links open in a new tab with noopener noreferrer (mailto excluded)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "all links are https except the mailto link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "every icon has an accessible label with the platform name",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "touch targets >= 44px",
+   "pass": true,
+   "detail": "min=44"
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "every card and icon is fully inside the viewport (not clipped)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "no horizontal overflow",
+   "pass": true,
+   "detail": "390 vs 390"
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "keyboard Tab reaches all 7 accounts (and Linktree)",
+   "pass": true,
+   "detail": "facebook,instagram,tiktok,youtube,x,threads,snapchat,linktree,linktree-footer"
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "filters, tabs and reset still work with the new section",
+   "pass": true,
+   "detail": "959/193/959"
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "console clean (no errors or warnings)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile dark 390",
+   "test": "no third-party requests added (no tracker/script/icon library)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "7 social cards shown in the standalone section",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "7 icons shown in footer",
+   "pass": true,
+   "detail": "7"
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "section title is \"تابع يوسف عزت | Follow Yusuf Ezzat\"",
+   "pass": true,
+   "detail": "تابع يوسف عزت | Follow Yusuf Ezzat"
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "description and tagline present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "section sits after the deals and before the footer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "every card and footer icon href is identical to the Linktree link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "only the 7 Linktree links + Linktree itself are used (no extra/invented links)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "Linktree page link in both places",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "external links open in a new tab with noopener noreferrer (mailto excluded)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "all links are https except the mailto link",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "every icon has an accessible label with the platform name",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "touch targets >= 44px",
+   "pass": true,
+   "detail": "min=44"
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "every card and icon is fully inside the viewport (not clipped)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "no horizontal overflow",
+   "pass": true,
+   "detail": "390 vs 390"
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "keyboard Tab reaches all 7 accounts (and Linktree)",
+   "pass": true,
+   "detail": "facebook,instagram,tiktok,youtube,x,threads,snapchat,linktree,linktree-footer"
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "filters, tabs and reset still work with the new section",
+   "pass": true,
+   "detail": "959/193/959"
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "console clean (no errors or warnings)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "mobile light 390",
+   "test": "no third-party requests added (no tracker/script/icon library)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "desktop hover",
+   "test": "hover effect changes the card",
+   "pass": true,
+   "detail": "none -> matrix(1, 0, 0, 1, 0, -2)"
+  },
+  {
+   "viewport": "live link check",
+   "test": "WhatsApp number and email are NOT on the page (user asked to omit them)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "viewport": "live link check",
+   "test": "link FACEBOOK: reachable, HTTP 400 (200/3xx = ok; 403/429 = site blocks scripts, not proof of a bad link)",
+   "pass": false,
+   "detail": "https://www.facebook.com/share/1B9RWwNfaY/"
+  },
+  {
+   "viewport": "live link check",
+   "test": "link INSTAGRAM: reachable, HTTP 200 (200/3xx = ok; 403/429 = site blocks scripts, not proof of a bad link)",
+   "pass": true,
+   "detail": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2"
+  },
+  {
+   "viewport": "live link check",
+   "test": "link TIKTOK: reachable, HTTP 200 (200/3xx = ok; 403/429 = site blocks scripts, not proof of a bad link)",
+   "pass": true,
+   "detail": "https://www.tiktok.com/@yusuffezzat.g"
+  },
+  {
+   "viewport": "live link check",
+   "test": "link YOUTUBE: reachable, HTTP 200 (200/3xx = ok; 403/429 = site blocks scripts, not proof of a bad link)",
+   "pass": true,
+   "detail": "https://www.youtube.com/@yusuffezzat.g?si=JspReiquLagtZkw-"
+  },
+  {
+   "viewport": "live link check",
+   "test": "link SNAPCHAT: reachable, HTTP 200 (200/3xx = ok; 403/429 = site blocks scripts, not proof of a bad link)",
+   "pass": true,
+   "detail": "https://www.snapchat.com/@yusufezzat.g?share_id=2BWuLem9ReE&locale=ar-AA"
+  },
+  {
+   "viewport": "live link check",
+   "test": "link THREADS: reachable, HTTP 200 (200/3xx = ok; 403/429 = site blocks scripts, not proof of a bad link)",
+   "pass": true,
+   "detail": "https://www.threads.com/yusuffezzat.g"
+  },
+  {
+   "viewport": "live link check",
+   "test": "link X: reachable, HTTP 200 (200/3xx = ok; 403/429 = site blocks scripts, not proof of a bad link)",
+   "pass": true,
+   "detail": "https://x.com/yusuffezzat_g"
+  },
+  {
+   "viewport": "live link check",
+   "test": "link LINKTREE: reachable, HTTP 406 (200/3xx = ok; 403/429 = site blocks scripts, not proof of a bad link)",
+   "pass": false,
+   "detail": "https://linktr.ee/yusufezzat"
+  }
+ ]
+}

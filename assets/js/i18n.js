@@ -6,7 +6,7 @@ window.I18N={
   free:'Free',hot:'Hot Deal',end:'Ending Soon',view:'View on official store',src:'Source',dev:'Developer n/a',posted:'Posted',ends:'Ends',noend:'No end date listed',
   rating:'Rating',dl:'Downloads n/a',count:'deals',empty:'No confirmed deals in this section yet. No source for it is connected, and nothing is made up.',
   stats:{deals:'Deals',free:'Free now',src:'Sources'},fdesc:'YUSUF DEAL finds paid apps, games and software that are free for a limited time, and real discounts.',
-  fgen:'Data updated',fsrc:'Data sources',fcopy:'© 2026 YUSUF DEAL. Names and logos belong to their owners.',claim:'Free claim',disc2:'Discount',cn:{GLOBAL:'Global',US:'US store'},pct:'off'},
+  follow:'Follow me on social media for the latest content, projects, updates and digital deals.',fgen:'Data updated',fsrc:'Data sources',fcopy:'© 2026 YUSUF DEAL. Names and logos belong to their owners.',claim:'Free claim',disc2:'Discount',cn:{GLOBAL:'Global',US:'US store'},pct:'off'},
  ar:{h1:'تطبيقات وألعاب مدفوعة، <em>مجانية الآن</em>',sub:'عروض حقيقية من مصادر مفتوحة. كل عرض يفتح صفحة المتجر الرسمي. تأكد من السعر هناك قبل الحصول عليه.',
   tabs:{now:'مجاني الآن',best:'أفضل التخفيضات',android:'تطبيقات أندرويد',ios:'تطبيقات iOS',pc:'برامج الكمبيوتر',mac:'برامج ماك',games:'ألعاب',ai:'أدوات الذكاء الاصطناعي',saas:'عروض SaaS',ending:'تنتهي قريبًا',latest:'أحدث العروض'},
   q:'ابحث بالاسم',os:'كل الأنظمة',cat:'كل الفئات',country:'كل الدول',disc:'أي خصم',rate:'أي تقييم',freeonly:'المجاني الآن فقط',
@@ -14,5 +14,5 @@ window.I18N={
   free:'مجاني',hot:'عرض ساخن',end:'ينتهي قريبًا',view:'عرض في المتجر الرسمي',src:'المصدر',dev:'المطوّر غير متوفر',posted:'نُشر',ends:'ينتهي',noend:'لا يوجد وقت انتهاء معلن',
   rating:'التقييم',dl:'التنزيلات غير متوفرة',count:'عرض',empty:'لا توجد عروض مؤكدة في هذا القسم حاليًا. لا يوجد مصدر متصل له، ولا نختلق بيانات.',
   stats:{deals:'عروض',free:'مجاني الآن',src:'مصادر'},fdesc:'يكتشف YUSUF DEAL التطبيقات والألعاب والبرامج المدفوعة التي أصبحت مجانية مؤقتًا، والخصومات الحقيقية.',
-  fgen:'آخر تحديث للبيانات',fsrc:'مصادر البيانات',fcopy:'© 2026 YUSUF DEAL. الأسماء والشعارات ملك لأصحابها.',claim:'مجاني',disc2:'خصم',cn:{GLOBAL:'عالمي',US:'متجر أمريكا'},pct:'خصم'}
+  follow:'تابعني على منصات التواصل الاجتماعي للاطلاع على أحدث المحتويات والمشاريع والتحديثات والعروض الرقمية.',fgen:'آخر تحديث للبيانات',fsrc:'مصادر البيانات',fcopy:'© 2026 YUSUF DEAL. الأسماء والشعارات ملك لأصحابها.',claim:'مجاني',disc2:'خصم',cn:{GLOBAL:'عالمي',US:'متجر أمريكا'},pct:'خصم'}
 };
