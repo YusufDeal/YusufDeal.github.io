@@ -28,7 +28,7 @@ def gamerpower(fname):
         plats = g.get('platforms', '')
         os_ = 'pc' if 'PC' in plats else 'android' if 'Android' in plats else 'ios' if 'iOS' in plats else 'pc'
         out.append(dict(source='GamerPower', source_url='https://www.gamerpower.com', title=re.sub(r'\s*\((?:[^)]*)\)?\s*Giveaway$|\s*Giveaway$', '', g['title']).strip(),
-            developer=None, image=g.get('image') or g.get('thumbnail'), os=os_, platforms=plats,
+            developer=None, image=('https://yusufdeal.github.io/data/gpimg/%s.jpg' % g['id']) if g.get('id') and os.path.exists(os.path.join(D, 'gpimg', '%s.jpg' % g['id'])) else (g.get('image') or g.get('thumbnail')), os=os_, platforms=plats,
             category='games', gp_type={'Game': 'game', 'DLC': 'dlc_loot', 'Loot': 'dlc_loot', 'Early Access': 'early_access', 'Beta': 'early_access'}.get(g.get('type'), 'other'),
             kind='free_claim', original_price=money(g.get('worth')), current_price=0.0, currency='USD', discount=100 if money(g.get('worth')) else None,
             rating=None, downloads=None, popularity=g.get('users'), published=iso(g.get('published_date')),

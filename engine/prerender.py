@@ -39,5 +39,9 @@ def put(s, name, body):
     pat = re.compile(r'(<!--static:%s-->).*?(<!--/static:%s-->)' % (name, name), re.S)
     assert pat.search(s), name
     return pat.sub(lambda m: m.group(1) + '\n' + body + '\n' + m.group(2), s)
+ld = {'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'YUSUF DEAL', 'url': 'https://yusufdeal.github.io/',
+      'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(live),
+                     'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': d['title'], 'url': d['url']} for i, d in enumerate(live[:12])]}}
+s = put(s, 'jsonld', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')
 s = put(s, 'grid', grid); s = put(s, 'bdgrid', '\n'.join(bgrid)); s = put(s, 'bdbrands', '\n'.join(bl))
 p.write_text(s, encoding='utf8'); print('prerendered', len(live[:12]), 'deals,', len(bgrid), 'brand deals,', len(bl), 'brands')

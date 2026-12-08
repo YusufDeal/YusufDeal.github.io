@@ -49,6 +49,24 @@ def main():
         open(os.path.join(D, 'itunes-lookup.json'), 'wb').write(body)
         status['itunes-lookup.json'] = 'ok'
     except Exception as e: status['itunes-lookup.json'] = 'FAILED: %s' % e
+    # Self-host GamerPower cover images (they hotlink ~46 KB per image otherwise). Cached per giveaway id.
+    try:
+        gpdir = os.path.join(D, 'gpimg'); os.makedirs(gpdir, exist_ok=True)
+        gp = json.load(open(os.path.join(D, 'gamerpower-all.json')))
+        got = 0
+        for g in gp:
+            img = g.get('image')
+            if not img: continue
+            fp = os.path.join(gpdir, '%s.jpg' % g['id'])
+            if os.path.exists(fp) and os.path.getsize(fp) > 0: continue
+            try:
+                open(fp, 'wb').write(get(img)); got += 1
+            except Exception: 
+                try: os.remove(fp)
+                except Exception: pass
+            time.sleep(0.4)
+        status['gpimg'] = 'ok (%d new, %d total)' % (got, len(os.listdir(gpdir)))
+    except Exception as e: status['gpimg'] = 'FAILED: %s' % e
     prev = {}
     try: prev = json.load(open(os.path.join(D, 'fetch-status.json'))).get('last_ok', {})
     except Exception: pass
