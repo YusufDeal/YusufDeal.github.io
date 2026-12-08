@@ -124,7 +124,7 @@ T('no console errors / exceptions', not console, console)
 T('no failed network requests', not [r for r in reqfail if 'ERR_ABORTED' not in r], reqfail)
 # perf
 nav = ev("(()=>{var n=performance.getEntriesByType('navigation')[0];return {dcl:Math.round(n.domContentLoadedEventEnd),load:Math.round(n.loadEventEnd)}})()")
-sizes = {f: os.path.getsize(os.path.join(ROOT, f)) for f in ['index.html', 'assets/css/style.css', 'assets/css/tokens.css', 'assets/js/app.js', 'assets/js/i18n.js', 'assets/img/logo-mobile-96.webp', 'data/deals.json']}
+sizes = {f: os.path.getsize(os.path.join(ROOT, f)) for f in ['index.html', 'css/style.css', 'css/tokens.css', 'js/app.js', 'js/i18n.js', 'assets/img/logo-mobile-96.webp', 'data/deals.json']}
 T('perf: DCL < 1500ms local, no external libs; JS+CSS+HTML < 40KB', nav['dcl'] < 1500 and sum(sizes[k] for k in sizes if not k.startswith('data') and not k.endswith('webp')) < 40000, {'nav': nav, 'bytes': sizes})
 json.dump({'run': time.strftime('%Y-%m-%d %H:%M:%S'), 'passed': sum(r['pass'] for r in R), 'total': len(R), 'results': R}, open(os.path.join(ROOT, 'tests', 'report.json'), 'w'), indent=1, ensure_ascii=False)
 print('PASSED %d / %d' % (sum(r['pass'] for r in R), len(R)))

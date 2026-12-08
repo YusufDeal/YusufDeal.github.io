@@ -3,7 +3,7 @@
 Static site for GitHub Pages. UI is separate from the data engine.
 
 - `index.html`, `assets/` : UI (vanilla HTML/CSS/JS, bilingual AR/EN, RTL/LTR, dark/light)
-- `assets/css/tokens.css` : central color/typography/spacing tokens (change brand in one place)
+- `css/tokens.css` : central color/typography/spacing tokens (change brand in one place)
 - `data/deals.json` : what the UI reads. `data/rejected.json` : offers the engine refused to show, with the reason
 - `engine/normalize.py` : adapters (GamerPower, CheapShark, Epic) -> unified schema -> dedupe -> expiry/stale checks.
   Add a source = add one adapter function and list it in `ADAPTERS`. No UI change needed.

@@ -90,4 +90,4 @@ init();
 })();
 
 document.addEventListener('submit',function(e){e.preventDefault()});
-;(function(){var h=document.documentElement;h.setAttribute('data-ran',(h.getAttribute('data-ran')||'')+' app')})();
+;(function(){if(typeof document==='undefined')return;var h=document.documentElement;h.setAttribute('data-ran',(h.getAttribute('data-ran')||'')+' app')})();

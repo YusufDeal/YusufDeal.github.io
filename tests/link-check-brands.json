@@ -1,11 +1,11 @@
 {
- "run": "2026-12-08T11:31:01.330Z",
+ "run": "2026-12-08T13:30:34.367Z",
  "checked": 156,
  "distinct": 542,
  "ok": 154,
  "blocked": [
-  "https://store.epicgames.com/en-US/p/strange-antiquities-e37660 403",
-  "https://store.epicgames.com/en-US/p/[] 403"
+  "https://store.epicgames.com/en-US/p/[] 403",
+  "https://store.epicgames.com/en-US/p/strange-antiquities-e37660 403"
  ],
  "broken": []
 }

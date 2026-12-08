@@ -7,7 +7,7 @@ import {spawn} from 'node:child_process';import fs from 'node:fs';import http fr
 const require=createRequire(import.meta.url);
 const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),'..');const PORT=8794,DBG=9363;const R=[];let CUR='';
 const T=(n,ok,d='')=>{R.push({group:CUR,test:n,pass:!!ok,detail:String(d)});console.log((ok?'PASS ':'FAIL ')+CUR+' | '+n+(d!==''?' | '+d:''))};const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const B=require(path.join(ROOT,'assets','js','brands.js'));
+const B=require(path.join(ROOT,'js','brands.js'));
 const DATA=JSON.parse(fs.readFileSync(path.join(ROOT,'data','brands.json')));const NOW=Date.parse(DATA.generated)+60e3;const DAY=864e5;
 // ---------------- Part A
 CUR='data integrity';

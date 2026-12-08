@@ -1,0 +1,25 @@
+/* YUSUF DEAL design tokens: single source of truth. Colors sampled from the official logo. */
+:root{
+  --c-navy-900:#13072b; --c-navy-700:#1a0b56; --c-navy-500:#141f95;
+  --c-purple-600:#5f0ee2; --c-purple-700:#57089f; --c-purple-400:#9c17e6; --c-lilac-200:#b0a4e9; --c-lilac-50:#e9e3f4;
+  --c-orange-500:#ef6317; --c-orange-400:#f89f0c; --c-yellow-400:#fbd11a;
+  --c-blue-500:#2f6bff; --c-green-500:#1fa855; --c-white:#fff;
+  --font-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Arabic","Helvetica Neue",Arial,sans-serif;
+  --fs-xs:.75rem; --fs-sm:.875rem; --fs-md:1rem; --fs-lg:1.25rem; --fs-xl:1.75rem; --fs-2xl:2.25rem;
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:48px;
+  --r-sm:8px; --r-md:14px; --r-lg:20px; --r-pill:999px;
+  --sh-1:0 1px 3px rgba(19,7,43,.14); --sh-2:0 8px 24px rgba(19,7,43,.18);
+  --grad-brand:linear-gradient(135deg,var(--c-purple-600),var(--c-purple-400) 55%,var(--c-orange-500));
+  --grad-hero:linear-gradient(160deg,var(--c-navy-700),var(--c-navy-900));
+}
+/* semantic theme tokens: light (default) and dark */
+[data-theme="dark"]{
+  --bg:#13072b; --surface:#1d1040; --surface-2:#271657; --border:#3a2878; --text:#fff; --text-2:#c9c0ea;
+  --accent:var(--c-purple-400); --link:#6f9bff; --price:var(--c-yellow-400); --deal:var(--c-orange-400);
+  --btn-bg:var(--c-orange-500); --btn-text:#1a0b00; --focus:#fbd11a; --header:#13072bf2;
+}
+[data-theme="light"],:root:not([data-theme]){
+  --bg:#f6f3fc; --surface:#fff; --surface-2:#efe9fb; --border:#d9cff0; --text:#1a0b3d; --text-2:#51467a;
+  --accent:var(--c-purple-600); --link:#1f4fd6; --price:#9a5b00; --deal:#b8470b;
+  --btn-bg:var(--c-orange-500); --btn-text:#1a0b00; --focus:#5f0ee2; --header:#fffffff2;
+}

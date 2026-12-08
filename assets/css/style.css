@@ -107,3 +107,9 @@ footer.site a{color:#fff}footer.site p{max-width:55ch;margin:var(--sp-2) 0}
 .diag .dg[data-for]{display:block}
 html[data-ran~="boot"] .dg[data-for="boot"],html[data-ran~="i18n"] .dg[data-for="i18n"],html[data-ran~="dealfilter"] .dg[data-for="dealfilter"],html[data-ran~="app"] .dg[data-for="app"],html[data-ran~="brands"] .dg[data-for="brands"]{display:none}
 .diag #diag-err[hidden]{display:none}
+/* Yusuf News style: light default, white header, plain hero, light footer */
+.hero{background:var(--surface);color:var(--text);padding:var(--sp-5) 0}
+.hero p{color:var(--text-2)}.hero h1 em{color:var(--accent)}
+.stat{background:var(--surface-2);border:1px solid var(--border)}.stat b{color:var(--accent)}.stat span{color:var(--text-2)}
+footer.site{background:var(--surface);color:var(--text-2)}footer.site a{color:var(--link)}
+.about{padding:var(--sp-5) 0}.about h2{margin:0 0 var(--sp-2);font-size:var(--fs-lg)}.about p,.about li{color:var(--text-2);max-width:75ch}.about ul{padding-inline-start:var(--sp-5)}

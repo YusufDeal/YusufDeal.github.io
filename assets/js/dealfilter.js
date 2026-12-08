@@ -53,4 +53,4 @@ function options(deals,field){var seen={},l=[];deals.forEach(function(d){var v=f
 var api={filterDeals:filterDeals,activeFilters:activeFilters,options:options,value:value,norm:norm,DEFAULTS:DEFAULTS,TAB_SORT:TAB_SORT,TABS:Object.keys(TABS),SORTS:Object.keys(SORTS),isActive:isActive};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.YDFilter=api;
 })(this);
-;(function(){var h=document.documentElement;h.setAttribute('data-ran',(h.getAttribute('data-ran')||'')+' dealfilter')})();
+;(function(){if(typeof document==='undefined')return;var h=document.documentElement;h.setAttribute('data-ran',(h.getAttribute('data-ran')||'')+' dealfilter')})();
