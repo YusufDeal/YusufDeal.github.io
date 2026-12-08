@@ -85,3 +85,5 @@ footer.site a{color:#fff}footer.site p{max-width:55ch;margin:var(--sp-2) 0}
 @media(min-width:520px){.socials{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(min-width:760px){.socials{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.scard,.sicon{transition:none}}
+
+.loadmsg{padding:var(--sp-7) 0;text-align:center;color:var(--text-2)}.loadmsg[hidden]{display:none}

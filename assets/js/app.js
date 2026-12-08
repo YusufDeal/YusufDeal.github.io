@@ -15,6 +15,7 @@ function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cl
 function setLang(l){lang=l;T=window.I18N[l];document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
   try{localStorage.setItem('yd-lang',l)}catch(e){} $('langlabel').textContent=l==='ar'?'EN':'عربي';buildStatic();render()}
 function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('yd-theme',t)}catch(e){}}
+function hideLoad(){var x=$('loading');if(x)x.hidden=true}
 function opts(sel,list){var s=$(sel),v=s.value;s.textContent='';list.forEach(function(o){var op=el('option',null,o[1]);op.value=o[0];s.appendChild(op)});if(v&&list.some(function(o){return o[0]===v}))s.value=v}
 function buildStatic(){
   $('h1').innerHTML=T.h1;$('sub').textContent=T.sub;$('q').placeholder=T.q;$('freelabel').textContent=T.freeonly;
@@ -82,8 +83,8 @@ function init(){
   CTRL.concat(['sort','freeonly']).forEach(function(i){$(i).addEventListener('change',function(){shown=PAGE;render()})});
   $('reset').onclick=resetAll;$('emptyreset').onclick=resetAll;$('more').onclick=function(){shown+=PAGE;render()};
   $('langlabel').textContent=lang==='ar'?'EN':'عربي';buildStatic();
-  fetch('data/deals.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){DATA=j;buildStatic();render()})
-   .catch(function(){$('empty').hidden=false;$('emptymsg').textContent=T.errload});
+  fetch('data/deals.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){DATA=j;buildStatic();render();hideLoad()})
+   .catch(function(){hideLoad();$('empty').hidden=false;$('emptymsg').textContent=T.errload});
 }
 init();
 })();

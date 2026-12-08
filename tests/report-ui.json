@@ -1,8 +1,8 @@
 {
- "run": "2026-12-08T10:40:47.447Z",
+ "run": "2026-12-08T11:00:39.489Z",
  "browser": "Chrome/157.0.8103.78",
- "passed": 392,
- "total": 392,
+ "passed": 398,
+ "total": 398,
  "results": [
   {
    "viewport": "desktop 1280x900",
@@ -252,7 +252,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=android: applied in 1.6 ms (<150)",
+   "test": "filter os=android: applied in 1.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -282,7 +282,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter os=pc: applied in 6.9 ms (<150)",
+   "test": "filter os=pc: applied in 7.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -312,7 +312,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter cat=games: applied in 8.5 ms (<150)",
+   "test": "filter cat=games: applied in 6.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -342,7 +342,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=GLOBAL: applied in 2.1 ms (<150)",
+   "test": "filter country=GLOBAL: applied in 2.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -372,7 +372,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter country=US: applied in 8.0 ms (<150)",
+   "test": "filter country=US: applied in 6.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -402,7 +402,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Fanatical: applied in 4.3 ms (<150)",
+   "test": "filter store=Fanatical: applied in 4.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -432,7 +432,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=GOG: applied in 7.9 ms (<150)",
+   "test": "filter store=GOG: applied in 4.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -462,7 +462,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=GamerPower: applied in 1.7 ms (<150)",
+   "test": "filter store=GamerPower: applied in 2.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -492,7 +492,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Gamesplanet: applied in 5.2 ms (<150)",
+   "test": "filter store=Gamesplanet: applied in 4.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -522,7 +522,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=GreenManGaming: applied in 4.0 ms (<150)",
+   "test": "filter store=GreenManGaming: applied in 4.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -552,7 +552,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter store=Steam: applied in 5.0 ms (<150)",
+   "test": "filter store=Steam: applied in 21.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -582,7 +582,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=25: applied in 21.2 ms (<150)",
+   "test": "filter disc=25: applied in 9.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -612,7 +612,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=50: applied in 15.1 ms (<150)",
+   "test": "filter disc=50: applied in 8.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -642,7 +642,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=75: applied in 13.5 ms (<150)",
+   "test": "filter disc=75: applied in 13.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -672,7 +672,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter disc=100: applied in 2.0 ms (<150)",
+   "test": "filter disc=100: applied in 3.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -702,7 +702,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter rate=3: applied in 9.2 ms (<150)",
+   "test": "filter rate=3: applied in 9.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -732,7 +732,7 @@
   },
   {
    "viewport": "desktop 1280x900",
-   "test": "filter rate=4: applied in 10.2 ms (<150)",
+   "test": "filter rate=4: applied in 8.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1398,7 +1398,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=android: applied in 1.3 ms (<150)",
+   "test": "filter os=android: applied in 5.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1428,7 +1428,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter os=pc: applied in 6.4 ms (<150)",
+   "test": "filter os=pc: applied in 7.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1458,7 +1458,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter cat=games: applied in 6.4 ms (<150)",
+   "test": "filter cat=games: applied in 8.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1488,7 +1488,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=GLOBAL: applied in 2.1 ms (<150)",
+   "test": "filter country=GLOBAL: applied in 2.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1518,7 +1518,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter country=US: applied in 6.5 ms (<150)",
+   "test": "filter country=US: applied in 8.3 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1548,7 +1548,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Fanatical: applied in 4.6 ms (<150)",
+   "test": "filter store=Fanatical: applied in 5.2 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1578,7 +1578,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GOG: applied in 5.0 ms (<150)",
+   "test": "filter store=GOG: applied in 4.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1608,7 +1608,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GamerPower: applied in 1.6 ms (<150)",
+   "test": "filter store=GamerPower: applied in 1.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1638,7 +1638,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Gamesplanet: applied in 4.3 ms (<150)",
+   "test": "filter store=Gamesplanet: applied in 4.5 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1668,7 +1668,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=GreenManGaming: applied in 3.9 ms (<150)",
+   "test": "filter store=GreenManGaming: applied in 5.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1698,7 +1698,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter store=Steam: applied in 5.2 ms (<150)",
+   "test": "filter store=Steam: applied in 4.9 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1728,7 +1728,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=25: applied in 6.3 ms (<150)",
+   "test": "filter disc=25: applied in 7.1 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1758,7 +1758,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=50: applied in 6.7 ms (<150)",
+   "test": "filter disc=50: applied in 10.6 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1788,7 +1788,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=75: applied in 18.1 ms (<150)",
+   "test": "filter disc=75: applied in 6.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1818,7 +1818,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter disc=100: applied in 3.0 ms (<150)",
+   "test": "filter disc=100: applied in 1.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1848,7 +1848,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter rate=3: applied in 10.8 ms (<150)",
+   "test": "filter rate=3: applied in 10.0 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1878,7 +1878,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter rate=4: applied in 10.1 ms (<150)",
+   "test": "filter rate=4: applied in 7.7 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -1908,7 +1908,7 @@
   },
   {
    "viewport": "mobile 390x844",
-   "test": "filter rate=4.5: applied in 5.0 ms (<150)",
+   "test": "filter rate=4.5: applied in 6.8 ms (<150)",
    "pass": true,
    "detail": ""
   },
@@ -2349,6 +2349,42 @@
    "test": "search finds duplicate-source product by other store name",
    "pass": true,
    "detail": ""
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "loading state visible while data is pending (desktop EN)",
+   "pass": true,
+   "detail": "{\"exists\":true,\"vis\":true,\"txt\":\"جارٍ تحميل العروض… | Loading deals…\",\"cards\":0}"
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "loading state hidden and cards shown after slow data arrives (desktop EN)",
+   "pass": true,
+   "detail": "{\"hid\":true,\"cards\":17}"
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "loading state visible while data is pending (mobile AR)",
+   "pass": true,
+   "detail": "{\"exists\":true,\"vis\":true,\"txt\":\"جارٍ تحميل العروض… | Loading deals…\",\"cards\":0}"
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "loading state hidden and cards shown after slow data arrives (mobile AR)",
+   "pass": true,
+   "detail": "{\"hid\":true,\"cards\":17}"
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "failed data: loading hidden and error message shown, page not blank (mobile AR)",
+   "pass": true,
+   "detail": "{\"hid\":true,\"emp\":true}"
+  },
+  {
+   "viewport": "edge cases (synthetic fixture)",
+   "test": "script file blocked/missing: clear fallback message, not a blank page",
+   "pass": true,
+   "detail": "تعذر تحميل أحد ملفات الموقع. عطّل مانع الإعلانات لهذا الموقع"
   },
   {
    "viewport": "edge cases (synthetic fixture)",

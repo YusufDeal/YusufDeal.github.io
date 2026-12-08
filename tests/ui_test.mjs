@@ -9,8 +9,10 @@ const T=(n,ok,d='')=>{R.push({viewport:CUR,test:n,pass:!!ok,detail:String(d)});c
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 // static server with request log
 const reqlog=[];let override=null;
-const srv=http.createServer((q,s)=>{const u=decodeURIComponent(q.url.split('?')[0]);reqlog.push(u);
-  if(override&&u==='/data/deals.json'){s.writeHead(override.status||200,{'content-type':'application/json'});return s.end(override.body||'')}
+const LIVE=process.env.LIVE_URL||'';
+const srv=http.createServer(async(q,s)=>{const u=decodeURIComponent(q.url.split('?')[0]);reqlog.push(u);
+  if(override&&u==='/data/deals.json'){if(override.delay)await sleep(override.delay);if(override.pass){const b=LIVE?Buffer.from(await (await fetch(LIVE+u,{cache:'no-store'})).arrayBuffer()):fs.readFileSync(path.join(ROOT,u));s.writeHead(200,{'content-type':'application/json'});return s.end(b)}s.writeHead(override.status||200,{'content-type':'application/json'});return s.end(override.body||'')}
+  if(LIVE){const r=await fetch(LIVE+(u==='/'?'/index.html':u),{cache:'no-store'});s.writeHead(r.status,{'content-type':r.headers.get('content-type')||'application/octet-stream'});return s.end(Buffer.from(await r.arrayBuffer()))}
   let f=path.join(ROOT,u==='/'?'index.html':u);if(!f.startsWith(ROOT)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){s.writeHead(404);return s.end('nf')}
   const ext=path.extname(f);s.writeHead(200,{'content-type':{'.html':'text/html;charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.ico':'image/x-icon','.webmanifest':'application/json'}[ext]||'application/octet-stream'});fs.createReadStream(f).pipe(s)});
 await new Promise(r=>srv.listen(PORT,r));
@@ -133,6 +135,18 @@ override={body:JSON.stringify({generated:new Date().toISOString(),count:6,deals:
  T('edge fixture: console clean',P.ev.console.length===0&&P.ev.exc.length===0,P.ev.console.concat(P.ev.exc).join(' | '));
  await P.type('dup');const s2=await P.state();T('search finds duplicate-source product by other store name',s2.total===1);
  P.close()}
+// loading state (YDS): visible while data is pending, hidden after load, hidden on failure; also with a slow source, in AR and EN, desktop and mobile
+for(const [lab,w,h,m,lg] of [['desktop EN',1280,900,false,'en'],['mobile AR',390,844,true,'ar']]){override={delay:1500,pass:true};
+ const P=await newPage(w,h,m,lg);await P.send('Page.navigate',{url:`http://localhost:${PORT}/index.html`});await sleep(700);
+ const a=await P.ev_("(function(){var x=document.getElementById('loading');return {exists:!!x,vis:!!x&&!x.hidden&&x.getBoundingClientRect().height>0,txt:x?x.textContent:'',cards:document.querySelectorAll('#grid .card').length}})()");
+ T('loading state visible while data is pending ('+lab+')',a.exists&&a.vis&&a.cards===0&&a.txt.length>5,JSON.stringify(a));
+ await sleep(2500);for(let i=0;i<30;i++){if(await P.ev_("document.querySelectorAll('#grid .card').length>0"))break;await sleep(200)}const b=await P.ev_("(function(){var x=document.getElementById('loading');return {hid:x.hidden||x.getBoundingClientRect().height===0,cards:document.querySelectorAll('#grid .card').length}})()");
+ T('loading state hidden and cards shown after slow data arrives ('+lab+')',b.hid&&b.cards>0,JSON.stringify(b));P.close()}
+override={status:500,body:'oops'};
+{const P=await newPage(390,844,true,'ar');await P.goto(`http://localhost:${PORT}/index.html`).catch(()=>{});await sleep(600);const b=await P.ev_("(function(){var x=document.getElementById('loading');return {hid:x.hidden||x.getBoundingClientRect().height===0,emp:!document.getElementById('empty').hidden}})()");T('failed data: loading hidden and error message shown, page not blank (mobile AR)',b.hid&&b.emp,JSON.stringify(b));P.close()}
+override=null;
+// one script file missing: fallback message instead of blank page
+{const P=await newPage(1280,900,false,'en');await P.send('Network.setBlockedURLs',{urls:['*dealfilter.js']});await P.goto(`http://localhost:${PORT}/index.html`).catch(()=>{});await sleep(800);const b=await P.ev_("(function(){var e=document.getElementById('empty');return {shown:!e.hidden,txt:document.getElementById('emptymsg').textContent}})()");T('script file blocked/missing: clear fallback message, not a blank page',b.shown&&b.txt.length>20,b.txt.slice(0,60));P.close()}
 override={status:500,body:'oops'};
 {const P=await newPage(1280,900,false);await P.goto(`http://localhost:${PORT}/index.html`).catch(()=>{});await sleep(500);const s=await P.state();T('data load failure shows a clear message (no blank page)',s.emptyShown&&s.emptyMsg.length>5,s.emptyMsg);P.close()}
 override=null;
