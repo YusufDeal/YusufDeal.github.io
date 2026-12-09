@@ -2,27 +2,28 @@
  "status": {
   "gamerpower-all.json": "ok",
   "epic-free.json": "ok",
-  "apple-top-paid.json": "ok",
-  "apple-top-paid-sa.json": "FAILED: HTTP Error 502: Bad Gateway",
-  "apple-top-paid-eg.json": "ok",
+  "apple-top-paid.json": "FAILED: HTTP Error 500: Internal Server Error",
+  "apple-top-paid-sa.json": "FAILED: HTTP Error 500: Internal Server Error",
+  "apple-top-paid-eg.json": "FAILED: HTTP Error 500: Internal Server Error",
   "itch-on-sale.xml": "ok",
   "cheapshark-all.json": "ok (1200 deals, 20 requests)",
-  "desc-steam.json": "ok (200 cached, 40 new, 705 remaining)",
+  "desc-steam.json": "ok (776 cached, 40 new, 87 remaining)",
   "itunes-lookup.json": "ok",
-  "itunes-lookup-sa.json": "FAILED: [Errno 2] No such file or directory: '/downloads/deploy/engine/../data/apple-top-paid-sa.json'",
+  "itunes-lookup-sa.json": "ok",
   "itunes-lookup-eg.json": "ok",
   "gpimg": "ok (0 new, 105 total)"
  },
  "last_ok": {
-  "gamerpower-all.json": "2026-12-08T19:33Z",
-  "epic-free.json": "2026-12-08T19:33Z",
+  "gamerpower-all.json": "2026-12-09T01:47Z",
+  "epic-free.json": "2026-12-09T01:47Z",
   "apple-top-paid.json": "2026-12-08T19:33Z",
-  "cheapshark-all.json": "2026-12-08T19:33Z",
-  "itunes-lookup.json": "2026-12-08T19:33Z",
-  "itch-on-sale.xml": "2026-12-08T19:33Z",
-  "gpimg": "2026-12-08T19:33Z",
-  "desc-steam.json": "2026-12-08T19:33Z",
+  "cheapshark-all.json": "2026-12-09T01:47Z",
+  "itunes-lookup.json": "2026-12-09T01:47Z",
+  "itch-on-sale.xml": "2026-12-09T01:47Z",
+  "gpimg": "2026-12-09T01:47Z",
+  "desc-steam.json": "2026-12-09T01:47Z",
   "apple-top-paid-eg.json": "2026-12-08T19:33Z",
-  "itunes-lookup-eg.json": "2026-12-08T19:33Z"
+  "itunes-lookup-eg.json": "2026-12-09T01:47Z",
+  "itunes-lookup-sa.json": "2026-12-09T01:47Z"
  }
 }
