@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:07:58.119811+00:00",
+ "generated": "2026-12-11T08:19:35.575553+00:00",
  "sources": [
   {
    "source": "AWS",
@@ -15,8 +15,8 @@
   },
   {
    "source": "Apple",
-   "valid": 268,
-   "duplicate": 119,
+   "valid": 272,
+   "duplicate": 113,
    "file": null,
    "last_ok": null,
    "fetch_status": null,
@@ -30,7 +30,7 @@
    "valid": 1,
    "raw": 50,
    "file": "itunes-lookup.json",
-   "last_ok": "2026-12-11T02:07Z",
+   "last_ok": "2026-12-11T08:19Z",
    "fetch_status": "ok",
    "duplicate": 0,
    "expired": 0,
@@ -53,7 +53,7 @@
    "source": "Epic Games Store",
    "raw": 12,
    "file": "epic-free.json",
-   "last_ok": "2026-12-11T02:07Z",
+   "last_ok": "2026-12-11T08:19Z",
    "fetch_status": "ok",
    "valid": 0,
    "duplicate": 0,
@@ -68,7 +68,7 @@
    "below_threshold": 2,
    "duplicate": 10,
    "file": "cheapshark-all.json",
-   "last_ok": "2026-12-11T02:07Z",
+   "last_ok": "2026-12-11T08:19Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
    "expired": 0,
    "rejected_other": 0
@@ -79,7 +79,7 @@
    "raw": 240,
    "duplicate": 38,
    "file": "cheapshark-all.json",
-   "last_ok": "2026-12-11T02:07Z",
+   "last_ok": "2026-12-11T08:19Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
    "expired": 0,
    "below_threshold": 0,
@@ -92,7 +92,7 @@
    "expired": 3,
    "raw": 109,
    "file": "gamerpower-all.json",
-   "last_ok": "2026-12-11T02:07Z",
+   "last_ok": "2026-12-11T08:19Z",
    "fetch_status": "ok",
    "duplicate": 0,
    "below_threshold": 0
@@ -103,7 +103,7 @@
    "raw": 240,
    "duplicate": 45,
    "file": "cheapshark-all.json",
-   "last_ok": "2026-12-11T02:07Z",
+   "last_ok": "2026-12-11T08:19Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
    "expired": 0,
    "below_threshold": 0,
@@ -140,7 +140,7 @@
    "below_threshold": 60,
    "duplicate": 14,
    "file": "cheapshark-all.json",
-   "last_ok": "2026-12-11T02:07Z",
+   "last_ok": "2026-12-11T08:19Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
    "expired": 0,
    "rejected_other": 0
@@ -195,25 +195,25 @@
   },
   {
    "source": "Steam",
-   "valid": 191,
+   "valid": 192,
    "expired": 2,
    "raw": 240,
    "below_threshold": 2,
-   "duplicate": 56,
+   "duplicate": 55,
    "file": "cheapshark-all.json",
-   "last_ok": "2026-12-11T02:07Z",
+   "last_ok": "2026-12-11T08:19Z",
    "fetch_status": "ok (1200 deals, 20 requests)",
    "rejected_other": 0
   },
   {
    "source": "itch.io",
-   "valid": 27,
-   "expired": 2,
+   "valid": 31,
    "file": "itch-on-sale.xml",
-   "last_ok": "2026-12-10T19:55Z",
-   "fetch_status": "FAILED: HTTP Error 429: Too Many Requests",
+   "last_ok": "2026-12-11T08:19Z",
+   "fetch_status": "ok",
    "raw": 0,
    "duplicate": 0,
+   "expired": 0,
    "below_threshold": 0,
    "rejected_other": 0
   }

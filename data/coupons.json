@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T02:08:36.788398+00:00",
+ "generated": "2026-12-11T08:20:16.021754+00:00",
  "coupons": [],
  "sources": [
   {
@@ -9,7 +9,7 @@
    "http": 405,
    "status": "no_lawful_source",
    "reason": "no public coupons API/RSS; terms forbid extraction",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Noon Saudi",
@@ -18,7 +18,7 @@
    "http": null,
    "status": "no_lawful_source",
    "reason": "unreachable from scripts; no public coupons feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Jarir",
@@ -27,7 +27,7 @@
    "http": 200,
    "status": "no_lawful_source",
    "reason": "bot-blocked (403); no public coupons feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Extra",
@@ -36,7 +36,7 @@
    "http": 200,
    "status": "no_lawful_source",
    "reason": "page loads; offers are not coupon codes; terms forbid extraction",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Carrefour Saudi",
@@ -45,7 +45,7 @@
    "http": null,
    "status": "no_lawful_source",
    "reason": "SPA with private API; no public coupons feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Namshi",
@@ -54,7 +54,7 @@
    "http": null,
    "status": "no_lawful_source",
    "reason": "unreachable from scripts; no public coupons feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "HungerStation",
@@ -63,7 +63,7 @@
    "http": 200,
    "status": "no_lawful_source",
    "reason": "vouchers are in-app only; no public feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Jahez",
@@ -72,7 +72,7 @@
    "http": null,
    "status": "no_lawful_source",
    "reason": "unreachable from scripts; app-only offers",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "The Chefz",
@@ -81,7 +81,7 @@
    "http": 200,
    "status": "no_lawful_source",
    "reason": "app-only offers; no public feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Talabat Saudi",
@@ -90,7 +90,7 @@
    "http": 404,
    "status": "no_lawful_source",
    "reason": "bot-blocked (403); vouchers in-app only",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Alsaif Gallery",
@@ -99,7 +99,7 @@
    "http": 404,
    "status": "no_lawful_source",
    "reason": "no public coupons feed found",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Amazon.eg",
@@ -108,7 +108,7 @@
    "http": 405,
    "status": "no_lawful_source",
    "reason": "no public coupons API/RSS; terms forbid extraction",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Noon Egypt",
@@ -117,7 +117,7 @@
    "http": null,
    "status": "no_lawful_source",
    "reason": "unreachable from scripts; no public coupons feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Jumia Egypt",
@@ -126,7 +126,7 @@
    "http": 410,
    "status": "no_lawful_source",
    "reason": "bot-blocked (403); no public coupons feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "B.TECH",
@@ -135,7 +135,7 @@
    "http": 200,
    "status": "no_lawful_source",
    "reason": "page loads; offers are not coupon codes; terms forbid extraction",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Carrefour Egypt",
@@ -144,7 +144,7 @@
    "http": null,
    "status": "no_lawful_source",
    "reason": "page loads; offers are not coupon codes; terms forbid extraction",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Talabat Egypt",
@@ -153,7 +153,7 @@
    "http": 200,
    "status": "no_lawful_source",
    "reason": "bot-blocked (403); vouchers in-app only",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "elmenus",
@@ -162,7 +162,7 @@
    "http": 200,
    "status": "no_lawful_source",
    "reason": "app-only offers; no public feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Rabbit",
@@ -171,7 +171,7 @@
    "http": 200,
    "status": "no_lawful_source",
    "reason": "app-only offers; no public feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   },
   {
    "store": "Breadfast",
@@ -180,7 +180,7 @@
    "http": 200,
    "status": "no_lawful_source",
    "reason": "page loads; no public coupons feed",
-   "checked_at": "2026-12-11T02:08:36.788398+00:00"
+   "checked_at": "2026-12-11T08:20:16.021754+00:00"
   }
  ]
 }
