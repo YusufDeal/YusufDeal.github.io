@@ -2,29 +2,29 @@
  "status": {
   "gamerpower-all.json": "ok",
   "epic-free.json": "ok",
-  "apple-top-paid.json": "ok",
-  "apple-top-paid-sa.json": "FAILED: HTTP Error 502: Bad Gateway",
-  "apple-top-paid-eg.json": "FAILED: HTTP Error 502: Bad Gateway",
+  "apple-top-paid.json": "FAILED: The read operation timed out",
+  "apple-top-paid-sa.json": "ok",
+  "apple-top-paid-eg.json": "FAILED: The read operation timed out",
   "itch-on-sale.xml": "ok",
   "cheapshark-all.json": "ok (1200 deals, 20 requests)",
-  "desc-steam.json": "ok (1369 cached, 9 new, 0 remaining)",
+  "desc-steam.json": "ok (1370 cached, 1 new, 0 remaining)",
   "itunes-lookup.json": "ok",
   "itunes-lookup-sa.json": "ok",
   "itunes-lookup-eg.json": "ok",
   "gpimg": "ok (0 new, 115 total)"
  },
  "last_ok": {
-  "gamerpower-all.json": "2026-12-13T08:27Z",
-  "epic-free.json": "2026-12-13T08:27Z",
+  "gamerpower-all.json": "2026-12-13T13:53Z",
+  "epic-free.json": "2026-12-13T13:53Z",
   "apple-top-paid.json": "2026-12-13T08:27Z",
-  "cheapshark-all.json": "2026-12-13T08:27Z",
-  "itunes-lookup.json": "2026-12-13T08:27Z",
-  "itch-on-sale.xml": "2026-12-13T08:27Z",
-  "gpimg": "2026-12-13T08:27Z",
-  "desc-steam.json": "2026-12-13T08:27Z",
+  "cheapshark-all.json": "2026-12-13T13:53Z",
+  "itunes-lookup.json": "2026-12-13T13:53Z",
+  "itch-on-sale.xml": "2026-12-13T13:53Z",
+  "gpimg": "2026-12-13T13:53Z",
+  "desc-steam.json": "2026-12-13T13:53Z",
   "apple-top-paid-eg.json": "2026-12-13T02:11Z",
-  "itunes-lookup-eg.json": "2026-12-13T08:27Z",
-  "itunes-lookup-sa.json": "2026-12-13T08:27Z",
-  "apple-top-paid-sa.json": "2026-12-13T02:11Z"
+  "itunes-lookup-eg.json": "2026-12-13T13:53Z",
+  "itunes-lookup-sa.json": "2026-12-13T13:53Z",
+  "apple-top-paid-sa.json": "2026-12-13T13:53Z"
  }
 }
