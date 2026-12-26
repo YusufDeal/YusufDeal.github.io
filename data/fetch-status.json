@@ -7,24 +7,24 @@
   "apple-top-paid-eg.json": "ok",
   "itch-on-sale.xml": "ok",
   "cheapshark-all.json": "ok (1200 deals, 20 requests)",
-  "desc-steam.json": "ok (1874 cached, 1 new, 0 remaining)",
+  "desc-steam.json": "ok (1874 cached, 0 new, 0 remaining)",
   "itunes-lookup.json": "ok",
   "itunes-lookup-sa.json": "ok",
   "itunes-lookup-eg.json": "ok",
-  "gpimg": "ok (1 new, 163 total)"
+  "gpimg": "ok (0 new, 163 total)"
  },
  "last_ok": {
-  "gamerpower-all.json": "2026-12-26T07:25Z",
-  "epic-free.json": "2026-12-26T07:25Z",
-  "apple-top-paid.json": "2026-12-26T07:25Z",
-  "cheapshark-all.json": "2026-12-26T07:25Z",
-  "itunes-lookup.json": "2026-12-26T07:25Z",
-  "itch-on-sale.xml": "2026-12-26T07:25Z",
-  "gpimg": "2026-12-26T07:25Z",
-  "desc-steam.json": "2026-12-26T07:25Z",
-  "apple-top-paid-eg.json": "2026-12-26T07:25Z",
-  "itunes-lookup-eg.json": "2026-12-26T07:25Z",
-  "itunes-lookup-sa.json": "2026-12-26T07:25Z",
-  "apple-top-paid-sa.json": "2026-12-26T07:25Z"
+  "gamerpower-all.json": "2026-12-26T13:13Z",
+  "epic-free.json": "2026-12-26T13:13Z",
+  "apple-top-paid.json": "2026-12-26T13:13Z",
+  "cheapshark-all.json": "2026-12-26T13:13Z",
+  "itunes-lookup.json": "2026-12-26T13:13Z",
+  "itch-on-sale.xml": "2026-12-26T13:13Z",
+  "gpimg": "2026-12-26T13:13Z",
+  "desc-steam.json": "2026-12-26T13:13Z",
+  "apple-top-paid-eg.json": "2026-12-26T13:13Z",
+  "itunes-lookup-eg.json": "2026-12-26T13:13Z",
+  "itunes-lookup-sa.json": "2026-12-26T13:13Z",
+  "apple-top-paid-sa.json": "2026-12-26T13:13Z"
  }
 }
